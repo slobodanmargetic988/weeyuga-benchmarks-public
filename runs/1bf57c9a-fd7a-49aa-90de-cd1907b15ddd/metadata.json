@@ -1,0 +1,67 @@
+{
+  "id": "1bf57c9a-fd7a-49aa-90de-cd1907b15ddd",
+  "title": "vps50-gemma-e4b-1 \u2014 gemma on vps50",
+  "date": "2026-05-05",
+  "hardware": "vps50",
+  "engine": "llamacpp",
+  "harness": "vps50-gemma-e4b-1",
+  "model_family": "gemma",
+  "model_sizes": [
+    "gemma-4-e4b"
+  ],
+  "task_kind": null,
+  "headline": "no calls landed",
+  "summary_md_path": null,
+  "raw_jsonl_path": "runs/1bf57c9a-fd7a-49aa-90de-cd1907b15ddd.jsonl",
+  "log_path": "runs/1bf57c9a-fd7a-49aa-90de-cd1907b15ddd.log",
+  "synthesis_doc": null,
+  "cells": [
+    {
+      "cell_id": "vps50:llamacpp:gemma-4-e4b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null
+    }
+  ],
+  "n_calls_total": 0,
+  "n_errors_total": 0,
+  "started_at": "2026-05-05T03:07:13Z",
+  "tags": [
+    "gemma",
+    "vps50"
+  ],
+  "status": "meta-only",
+  "visibility": "draft",
+  "cells_full": [
+    {
+      "cell_id": "vps50:llamacpp:gemma-4-e4b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null,
+      "calls": []
+    }
+  ],
+  "meta_record": {
+    "type": "meta",
+    "benchmark_run_id": "1bf57c9a-fd7a-49aa-90de-cd1907b15ddd",
+    "harness_version": "vps50-gemma-e4b-1",
+    "started_at_utc": "2026-05-05T03:07:13Z",
+    "host": "Slobodans-MacBook-Air.local",
+    "node": "vps50",
+    "engine": "llamacpp",
+    "predator_target_url": "http://81.17.99.14:11436",
+    "purpose": "Sloba 2026-05-05: 'i want the same gemma 4 we have on predator on vps50 so we can compare them'. Direct CPU-vs-GPU comparison vs Predator trio bench 09d8fbde where gemma-4-E4B-it Q4_K_M scored 22.9 t/s warm P-MEDIUM / 23.5 P-HARD on GTX 1060.",
+    "models": [
+      "gemma-4-e4b"
+    ],
+    "ngl": 0,
+    "ctx": 32768
+  },
+  "packaged_at": "2026-05-05T17:43:34Z"
+}

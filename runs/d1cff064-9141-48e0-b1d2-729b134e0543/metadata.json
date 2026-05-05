@@ -1,0 +1,74 @@
+{
+  "id": "d1cff064-9141-48e0-b1d2-729b134e0543",
+  "title": "Predator Qwen rerun \u2014 d1cff064-9141-48e0-b1d2-729b134e0543",
+  "date": "2026-05-04",
+  "hardware": "pavilion",
+  "engine": "llamacpp",
+  "harness": "pavilion-a3b-1",
+  "model_family": "qwen3",
+  "model_sizes": [
+    "qwen3:30b-a3b-iq2xxs"
+  ],
+  "task_kind": null,
+  "headline": "`Answer chars` is `len(message.content)`. Both averaged over the 3 warm runs.",
+  "summary_md_path": "runs/d1cff064-9141-48e0-b1d2-729b134e0543.md",
+  "raw_jsonl_path": "runs/d1cff064-9141-48e0-b1d2-729b134e0543.jsonl",
+  "log_path": "runs/d1cff064-9141-48e0-b1d2-729b134e0543.log",
+  "synthesis_doc": null,
+  "cells": [
+    {
+      "cell_id": "pavilion:llamacpp:qwen3:30b-a3b-iq2xxs-think500",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null
+    }
+  ],
+  "n_calls_total": 0,
+  "n_errors_total": 0,
+  "started_at": "2026-05-04T22:02:28Z",
+  "tags": [
+    "a3b",
+    "iq2",
+    "pavilion",
+    "qwen3"
+  ],
+  "status": "meta-only",
+  "visibility": "draft",
+  "cells_full": [
+    {
+      "cell_id": "pavilion:llamacpp:qwen3:30b-a3b-iq2xxs-think500",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null,
+      "calls": []
+    }
+  ],
+  "meta_record": {
+    "type": "meta",
+    "benchmark_run_id": "d1cff064-9141-48e0-b1d2-729b134e0543",
+    "harness_version": "pavilion-a3b-1",
+    "started_at_utc": "2026-05-04T22:02:28Z",
+    "host": "Slobodans-MacBook-Air.local",
+    "node": "pavilion",
+    "engine": "llamacpp",
+    "pavilion_target_url": "http://10.8.0.3:11437",
+    "purpose": "Sloba 2026-05-04: Qwen3-30B-A3B (MoE) on weaker Pavilion hardware (GTX 1050 4GB / 16GB RAM) for cross-machine A3B comparison",
+    "models": {
+      "qwen3-30b-a3b-pavilion": {
+        "cell_id": "pavilion:llamacpp:qwen3:30b-a3b-iq2xxs-think500",
+        "gguf": "Qwen3-30B-A3B-UD-IQ2_XXS.gguf",
+        "reasoning_budget": 500,
+        "ngl": 12,
+        "ctx": 2048,
+        "note": "30B total / 3B active MoE; 9.9GB IQ2_XXS; partial CPU offload heavy"
+      }
+    }
+  },
+  "packaged_at": "2026-05-05T17:43:34Z"
+}

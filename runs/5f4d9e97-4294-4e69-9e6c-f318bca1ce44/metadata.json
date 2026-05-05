@@ -1,0 +1,74 @@
+{
+  "id": "5f4d9e97-4294-4e69-9e6c-f318bca1ce44",
+  "title": "pavilion-a3b-1 \u2014 qwen3 on pavilion",
+  "date": "2026-05-04",
+  "hardware": "pavilion",
+  "engine": "llamacpp",
+  "harness": "pavilion-a3b-1",
+  "model_family": "qwen3",
+  "model_sizes": [
+    "qwen3:30b-a3b-iq2xxs"
+  ],
+  "task_kind": null,
+  "headline": "no calls landed",
+  "summary_md_path": null,
+  "raw_jsonl_path": "runs/5f4d9e97-4294-4e69-9e6c-f318bca1ce44.jsonl",
+  "log_path": "runs/5f4d9e97-4294-4e69-9e6c-f318bca1ce44.log",
+  "synthesis_doc": null,
+  "cells": [
+    {
+      "cell_id": "pavilion:llamacpp:qwen3:30b-a3b-iq2xxs-think500",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null
+    }
+  ],
+  "n_calls_total": 0,
+  "n_errors_total": 0,
+  "started_at": "2026-05-04T20:38:52Z",
+  "tags": [
+    "a3b",
+    "iq2",
+    "pavilion",
+    "qwen3"
+  ],
+  "status": "meta-only",
+  "visibility": "draft",
+  "cells_full": [
+    {
+      "cell_id": "pavilion:llamacpp:qwen3:30b-a3b-iq2xxs-think500",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null,
+      "calls": []
+    }
+  ],
+  "meta_record": {
+    "type": "meta",
+    "benchmark_run_id": "5f4d9e97-4294-4e69-9e6c-f318bca1ce44",
+    "harness_version": "pavilion-a3b-1",
+    "started_at_utc": "2026-05-04T20:38:52Z",
+    "host": "Slobodans-MacBook-Air.local",
+    "node": "pavilion",
+    "engine": "llamacpp",
+    "pavilion_target_url": "http://10.8.0.3:11437",
+    "purpose": "Sloba 2026-05-04: Qwen3-30B-A3B (MoE) on weaker Pavilion hardware (GTX 1050 4GB / 16GB RAM) for cross-machine A3B comparison",
+    "models": {
+      "qwen3-30b-a3b-pavilion": {
+        "cell_id": "pavilion:llamacpp:qwen3:30b-a3b-iq2xxs-think500",
+        "gguf": "Qwen3-30B-A3B-UD-IQ2_XXS.gguf",
+        "reasoning_budget": 500,
+        "ngl": 12,
+        "ctx": 2048,
+        "note": "30B total / 3B active MoE; 9.9GB IQ2_XXS; partial CPU offload heavy"
+      }
+    }
+  },
+  "packaged_at": "2026-05-05T17:43:34Z"
+}

@@ -1,0 +1,58 @@
+[17:49:01Z] === predator-qwen-rerun run_id=fba9d9b1-cc5d-40bc-9e21-beafbb72c65d ===
+[17:49:01Z] Output: /Users/slobodan/projects/WeeyugaWeb/docs/BENCHMARKS/runs/fba9d9b1-cc5d-40bc-9e21-beafbb72c65d.jsonl
+[17:49:01Z] On-device mirror: predator:D:\WeeyugaBench\runs\fba9d9b1-cc5d-40bc-9e21-beafbb72c65d\
+[17:49:01Z] Creating run-mirror dir on Predator: D:\WeeyugaBench\runs\fba9d9b1-cc5d-40bc-9e21-beafbb72c65d
+[17:49:07Z] >>> MODEL: qwen-9b-think500
+[17:49:07Z] Stopping llama-server on Predator...
+[17:49:12Z] Starting llama-server for qwen-9b-think500 with Qwen3.5-9B-Q4_K_M.gguf...
+[17:49:18Z] Waiting for llama-server (qwen-9b-think500) to come up...
+[17:49:37Z]   llama-server up after 14s
+[17:49:39Z] Running llama-bench for qwen-9b-think500...
+[17:52:06Z] Running prompts for qwen-9b-think500 (cold + 3 warm per prompt)...
+[17:52:06Z]   prompt=hello cold
+[17:52:13Z]   prompt=hello warm 1
+[17:52:17Z]   prompt=hello warm 2
+[17:52:22Z]   prompt=hello warm 3
+[17:52:27Z]   prompt=P-MEDIUM cold
+[17:53:03Z]   prompt=P-MEDIUM warm 1
+[17:53:37Z]   prompt=P-MEDIUM warm 2
+[17:54:11Z]   prompt=P-MEDIUM warm 3
+[17:54:44Z]   prompt=P-HARD cold
+[17:55:38Z]   prompt=P-HARD warm 1
+[17:56:30Z]   prompt=P-HARD warm 2
+[17:57:22Z]   prompt=P-HARD warm 3
+[17:58:13Z] >>> MODEL: qwen-9b-nothink
+[17:58:13Z] Stopping llama-server on Predator...
+[17:58:18Z] Starting llama-server for qwen-9b-nothink with Qwen3.5-9B-Q4_K_M.gguf...
+[17:58:23Z] Waiting for llama-server (qwen-9b-nothink) to come up...
+[17:58:34Z]   llama-server up after 8s
+[17:58:37Z] Running llama-bench for qwen-9b-nothink...
+[18:01:00Z] Running prompts for qwen-9b-nothink (cold + 3 warm per prompt)...
+[18:01:00Z]   prompt=hello cold
+[18:01:03Z]   prompt=hello warm 1
+[18:01:04Z]   prompt=hello warm 2
+[18:01:06Z]   prompt=hello warm 3
+[18:01:07Z]   prompt=P-MEDIUM cold
+[18:01:15Z]   prompt=P-MEDIUM warm 1
+[18:01:23Z]   prompt=P-MEDIUM warm 2
+[18:01:30Z]   prompt=P-MEDIUM warm 3
+[18:01:36Z]   prompt=P-HARD cold
+[18:01:57Z]   prompt=P-HARD warm 1
+[18:02:22Z]   prompt=P-HARD warm 2
+[18:02:46Z]   prompt=P-HARD warm 3
+[18:03:07Z] Checking 14B GGUF availability...
+[18:03:08Z]   14B GGUF ready: 8.38 GB
+[18:03:08Z] >>> MODEL: qwen3-14b
+[18:03:08Z] Stopping llama-server on Predator...
+[18:03:11Z] Starting llama-server for qwen3-14b with Qwen3-14B-Q4_K_M.gguf...
+[18:03:14Z] Waiting for llama-server (qwen3-14b) to come up...
+[18:04:44Z]   llama-server up after 75s
+[18:04:45Z] Running llama-bench for qwen3-14b...
+[18:23:25Z] Running prompts for qwen3-14b (cold + 3 warm per prompt)...
+[18:23:25Z]   prompt=hello cold
+[18:25:03Z]   prompt=hello warm 1
+[18:26:03Z]   prompt=hello warm 2
+[18:27:02Z]   prompt=hello warm 3
+[18:28:01Z]   prompt=P-MEDIUM cold
+[18:33:00Z]   prompt=P-MEDIUM warm 1
+[18:36:31Z]   prompt=P-MEDIUM warm 2

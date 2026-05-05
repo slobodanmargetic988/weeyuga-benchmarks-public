@@ -1,0 +1,72 @@
+{
+  "id": "8ec3c8cb-58a7-4f33-974c-9c1bfb7824ef",
+  "title": "predator-a3b-1 \u2014 qwen3 on predator",
+  "date": "2026-05-04",
+  "hardware": "predator",
+  "engine": "llamacpp",
+  "harness": "predator-a3b-1",
+  "model_family": "qwen3",
+  "model_sizes": [
+    "qwen3:30b-a3b-iq2m"
+  ],
+  "task_kind": null,
+  "headline": "no calls landed",
+  "summary_md_path": null,
+  "raw_jsonl_path": "runs/8ec3c8cb-58a7-4f33-974c-9c1bfb7824ef.jsonl",
+  "log_path": "runs/8ec3c8cb-58a7-4f33-974c-9c1bfb7824ef.log",
+  "synthesis_doc": null,
+  "cells": [
+    {
+      "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null
+    }
+  ],
+  "n_calls_total": 0,
+  "n_errors_total": 0,
+  "started_at": "2026-05-04T21:24:11Z",
+  "tags": [
+    "a3b",
+    "iq2",
+    "predator",
+    "qwen3"
+  ],
+  "status": "meta-only",
+  "visibility": "draft",
+  "cells_full": [
+    {
+      "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_max": null,
+      "calls": []
+    }
+  ],
+  "meta_record": {
+    "type": "meta",
+    "benchmark_run_id": "8ec3c8cb-58a7-4f33-974c-9c1bfb7824ef",
+    "harness_version": "predator-a3b-1",
+    "started_at_utc": "2026-05-04T21:24:11Z",
+    "host": "Slobodans-MacBook-Air.local",
+    "node": "predator",
+    "engine": "llamacpp",
+    "predator_target_url": "http://10.8.0.7:11436",
+    "purpose": "Sloba 2026-05-04: Qwen3-30B-A3B (MoE, 3B active) on GTX 1060 6GB w/ partial offload + reasoning_budget=500",
+    "models": {
+      "qwen3-30b-a3b": {
+        "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500",
+        "gguf": "Qwen3-30B-A3B-UD-IQ2_M.gguf",
+        "reasoning_budget": 500,
+        "note": "30B total / 3B active MoE; 17.7GB Q4_K_M; partial CPU offload via mmap"
+      }
+    }
+  },
+  "packaged_at": "2026-05-05T17:43:34Z"
+}

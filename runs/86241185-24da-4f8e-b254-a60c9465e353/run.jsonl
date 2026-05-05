@@ -1,0 +1,5 @@
+{"type": "meta", "benchmark_run_id": "86241185-24da-4f8e-b254-a60c9465e353", "harness_version": "vps50-cpu-matrix-1", "started_at_utc": "2026-05-05T03:07:15Z", "host": "Slobodans-MacBook-Air.local", "node": "vps50", "engine": "llamacpp", "predator_target_url": "http://81.17.99.14:11436", "node_specs": {"cpu": "AMD EPYC 16 vCPUs", "ram_gb": 62, "free_ram_gb": 57, "gpu": "none"}, "purpose": "Sloba 2026-05-05 ask: bench VPS50 CPU box with the established llama.cpp config; primarily 30B-A3B + 70B-tier Qwen + bigger Gemma-4 + a 'Chinchilla smaller' (Phi-4 14B as proxy)", "models": ["phi-4", "gemma-4-26b-a4b", "qwen3-30b-a3b", "qwen2.5-72b"]}
+{"type": "skipped", "model_key": "phi-4", "reason": "server_did_not_start"}
+{"type": "skipped", "model_key": "gemma-4-26b-a4b", "reason": "server_did_not_start"}
+{"type": "skipped", "model_key": "qwen3-30b-a3b", "reason": "server_did_not_start"}
+{"type": "skipped", "model_key": "qwen2.5-72b", "reason": "server_did_not_start"}
