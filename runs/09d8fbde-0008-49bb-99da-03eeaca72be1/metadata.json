@@ -1,8 +1,11 @@
 {
   "id": "09d8fbde-0008-49bb-99da-03eeaca72be1",
-  "title": "Predator trio bench \u2014 09d8fbde-0008-49bb-99da-03eeaca72be1",
+  "title": "Predator trio bench",
   "date": "2026-05-04",
+  "started_at": "2026-05-04T16:01:52Z",
+  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
   "hardware": "predator",
+  "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
   "engine": "llamacpp",
   "harness": "predator-trio-1",
   "model_family": "gemma/granite/qwen3.5",
@@ -11,44 +14,7 @@
     "gemma-4:e4b-it",
     "qwen3.5:9b"
   ],
-  "task_kind": null,
-  "headline": "includes prefill time, so true generation rate is slightly higher. Use llama-bench's",
-  "summary_md_path": "runs/09d8fbde-0008-49bb-99da-03eeaca72be1.md",
-  "raw_jsonl_path": "runs/09d8fbde-0008-49bb-99da-03eeaca72be1.jsonl",
-  "log_path": "runs/09d8fbde-0008-49bb-99da-03eeaca72be1.log",
-  "synthesis_doc": "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
-  "cells": [
-    {
-      "cell_id": "predator:llamacpp:granite-4.1:8b-q4km",
-      "n_calls": 14,
-      "n_errors": 0,
-      "duration_ms_mean": 8831.33,
-      "duration_ms_p50": 6403.0,
-      "tokens_per_sec_mean": 13.49,
-      "tokens_per_sec_max": 15.75
-    },
-    {
-      "cell_id": "predator:llamacpp:gemma-4:e4b-it-q4km",
-      "n_calls": 14,
-      "n_errors": 0,
-      "duration_ms_mean": 9888.42,
-      "duration_ms_p50": 8199.0,
-      "tokens_per_sec_mean": 21.82,
-      "tokens_per_sec_max": 23.66
-    },
-    {
-      "cell_id": "predator:llamacpp:qwen3.5:9b-q4km",
-      "n_calls": 14,
-      "n_errors": 0,
-      "duration_ms_mean": 37136.33,
-      "duration_ms_p50": 35324.5,
-      "tokens_per_sec_mean": 14.04,
-      "tokens_per_sec_max": 14.57
-    }
-  ],
-  "n_calls_total": 42,
-  "n_errors_total": 0,
-  "started_at": "2026-05-04T16:01:52Z",
+  "task_kind": "chat",
   "tags": [
     "gemma",
     "granite",
@@ -57,6 +23,129 @@
     "qwen3.5",
     "trio"
   ],
+  "headline": "42 calls across 3 cell(s); ~16.5 tok/s mean; p50 9.6s",
+  "janie_blurb_md": null,
+  "janie_blurb_status": "pending",
+  "caveat": null,
+  "caveat_severity": null,
+  "methodology_ref": "A3B_AND_CPU_OVERNIGHT_2026-05-05",
+  "methodology_deviations_md": null,
+  "results_table": [
+    {
+      "label": "granite-4.1:8b-q4km",
+      "cell_id": "predator:llamacpp:granite-4.1:8b-q4km",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 8831.33,
+      "duration_ms_p50": 6403.0,
+      "duration_ms_p95": 19524.25,
+      "tokens_per_sec_mean": 13.49,
+      "tokens_per_sec_p50": 15.16,
+      "tokens_per_sec_p95": 15.73,
+      "tokens_per_sec_max": 15.75,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    },
+    {
+      "label": "gemma-4:e4b-it-q4km",
+      "cell_id": "predator:llamacpp:gemma-4:e4b-it-q4km",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 9888.42,
+      "duration_ms_p50": 8199.0,
+      "duration_ms_p95": 21724.5,
+      "tokens_per_sec_mean": 21.82,
+      "tokens_per_sec_p50": 22.91,
+      "tokens_per_sec_p95": 23.64,
+      "tokens_per_sec_max": 23.66,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    },
+    {
+      "label": "qwen3.5:9b-q4km",
+      "cell_id": "predator:llamacpp:qwen3.5:9b-q4km",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 37136.33,
+      "duration_ms_p50": 35324.5,
+      "duration_ms_p95": 71874.15,
+      "tokens_per_sec_mean": 14.04,
+      "tokens_per_sec_p50": 14.42,
+      "tokens_per_sec_p95": 14.57,
+      "tokens_per_sec_max": 14.57,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    }
+  ],
+  "cells": [
+    {
+      "cell_id": "predator:llamacpp:granite-4.1:8b-q4km",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 8831.33,
+      "duration_ms_p50": 6403.0,
+      "duration_ms_p95": 19524.25,
+      "tokens_per_sec_mean": 13.49,
+      "tokens_per_sec_p50": 15.16,
+      "tokens_per_sec_p95": 15.73,
+      "tokens_per_sec_max": 15.75
+    },
+    {
+      "cell_id": "predator:llamacpp:gemma-4:e4b-it-q4km",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 9888.42,
+      "duration_ms_p50": 8199.0,
+      "duration_ms_p95": 21724.5,
+      "tokens_per_sec_mean": 21.82,
+      "tokens_per_sec_p50": 22.91,
+      "tokens_per_sec_p95": 23.64,
+      "tokens_per_sec_max": 23.66
+    },
+    {
+      "cell_id": "predator:llamacpp:qwen3.5:9b-q4km",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 37136.33,
+      "duration_ms_p50": 35324.5,
+      "duration_ms_p95": 71874.15,
+      "tokens_per_sec_mean": 14.04,
+      "tokens_per_sec_p50": 14.42,
+      "tokens_per_sec_p95": 14.57,
+      "tokens_per_sec_max": 14.57
+    }
+  ],
+  "n_calls_total": 42,
+  "n_errors_total": 0,
+  "chart_spec": {
+    "kind": "bar",
+    "x": "cell",
+    "y": "tokens_per_sec_mean",
+    "series": [
+      "granite-4.1:8b-q4km",
+      "gemma-4:e4b-it-q4km",
+      "qwen3.5:9b-q4km"
+    ],
+    "data_url": "/data/09d8fbde-0008-49bb-99da-03eeaca72be1/run.jsonl"
+  },
+  "site_grade": "flagship",
+  "site_grade_reason": null,
+  "raw_data_urls": {
+    "jsonl": "/data/09d8fbde-0008-49bb-99da-03eeaca72be1/run.jsonl",
+    "log": "/data/09d8fbde-0008-49bb-99da-03eeaca72be1/run.log",
+    "md": "/data/09d8fbde-0008-49bb-99da-03eeaca72be1/run.md",
+    "metadata": "/data/09d8fbde-0008-49bb-99da-03eeaca72be1/metadata.json",
+    "gitea_dir": "https://git.weeyuga.com/slobodanmargetic988/weeyuga-benchmarks-public/src/branch/main/runs/09d8fbde-0008-49bb-99da-03eeaca72be1/"
+  },
+  "synthesis_doc": "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
+  "synthesis_docs_all": [
+    "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
+    "A3B_CROSS_MACHINE_2026-05-05.md"
+  ],
+  "related_ids": [],
   "status": "complete",
   "visibility": "draft",
   "cells_full": [
@@ -66,7 +155,10 @@
       "n_errors": 0,
       "duration_ms_mean": 8831.33,
       "duration_ms_p50": 6403.0,
+      "duration_ms_p95": 19524.25,
       "tokens_per_sec_mean": 13.49,
+      "tokens_per_sec_p50": 15.16,
+      "tokens_per_sec_p95": 15.73,
       "tokens_per_sec_max": 15.75,
       "calls": [
         {
@@ -257,7 +349,10 @@
       "n_errors": 0,
       "duration_ms_mean": 9888.42,
       "duration_ms_p50": 8199.0,
+      "duration_ms_p95": 21724.5,
       "tokens_per_sec_mean": 21.82,
+      "tokens_per_sec_p50": 22.91,
+      "tokens_per_sec_p95": 23.64,
       "tokens_per_sec_max": 23.66,
       "calls": [
         {
@@ -448,7 +543,10 @@
       "n_errors": 0,
       "duration_ms_mean": 37136.33,
       "duration_ms_p50": 35324.5,
+      "duration_ms_p95": 71874.15,
       "tokens_per_sec_mean": 14.04,
+      "tokens_per_sec_p50": 14.42,
+      "tokens_per_sec_p95": 14.57,
       "tokens_per_sec_max": 14.57,
       "calls": [
         {
@@ -658,5 +756,5 @@
     "engine": "llamacpp",
     "predator_target_url": "http://10.8.0.7:11436"
   },
-  "packaged_at": "2026-05-05T17:43:34Z"
+  "packaged_at": "2026-05-06T08:04:27Z"
 }

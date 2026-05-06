@@ -1,73 +1,21 @@
 {
   "id": "cef4b219-6b65-4740-8c3b-5b68aa10cf3f",
-  "title": "vps50-cpu-matrix-1 \u2014 gemma/phi-4/qwen2.5/qwen3 on vps50",
+  "title": "vps50-cpu-matrix-1 \u2014 gemma/phi/qwen2.5/qwen3 on vps50",
   "date": "2026-05-05",
+  "started_at": "2026-05-05T07:00:10Z",
+  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
   "hardware": "vps50",
+  "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
   "engine": "llamacpp",
   "harness": "vps50-cpu-matrix-1",
-  "model_family": "gemma/phi-4/qwen2.5/qwen3",
+  "model_family": "gemma/phi/qwen2.5/qwen3",
   "model_sizes": [
     "phi-4",
     "gemma-4-26b-a4b",
     "qwen3-30b-a3b",
     "qwen2.5-72b"
   ],
-  "task_kind": null,
-  "headline": "6 calls across 5 cell(s); ~0.0 tok/s mean; p50 527.8s",
-  "summary_md_path": null,
-  "raw_jsonl_path": "runs/cef4b219-6b65-4740-8c3b-5b68aa10cf3f.jsonl",
-  "log_path": "runs/cef4b219-6b65-4740-8c3b-5b68aa10cf3f.log",
-  "synthesis_doc": "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
-  "cells": [
-    {
-      "cell_id": "vps50:llamacpp:phi-4",
-      "n_calls": 0,
-      "n_errors": 0,
-      "duration_ms_mean": null,
-      "duration_ms_p50": null,
-      "tokens_per_sec_mean": null,
-      "tokens_per_sec_max": null
-    },
-    {
-      "cell_id": "vps50:llamacpp:gemma-4-26b-a4b",
-      "n_calls": 0,
-      "n_errors": 0,
-      "duration_ms_mean": null,
-      "duration_ms_p50": null,
-      "tokens_per_sec_mean": null,
-      "tokens_per_sec_max": null
-    },
-    {
-      "cell_id": "vps50:llamacpp:qwen3-30b-a3b",
-      "n_calls": 0,
-      "n_errors": 0,
-      "duration_ms_mean": null,
-      "duration_ms_p50": null,
-      "tokens_per_sec_mean": null,
-      "tokens_per_sec_max": null
-    },
-    {
-      "cell_id": "vps50:llamacpp:qwen2.5-72b",
-      "n_calls": 0,
-      "n_errors": 0,
-      "duration_ms_mean": null,
-      "duration_ms_p50": null,
-      "tokens_per_sec_mean": null,
-      "tokens_per_sec_max": null
-    },
-    {
-      "cell_id": "vps50:llamacpp:phi-4-q4km-cpu-ctx32k",
-      "n_calls": 6,
-      "n_errors": 0,
-      "duration_ms_mean": 548939.5,
-      "duration_ms_p50": 527802.5,
-      "tokens_per_sec_mean": 0.02,
-      "tokens_per_sec_max": 0.02
-    }
-  ],
-  "n_calls_total": 6,
-  "n_errors_total": 0,
-  "started_at": "2026-05-05T07:00:10Z",
+  "task_kind": "param-sweep",
   "tags": [
     "a3b",
     "cpu",
@@ -77,6 +25,186 @@
     "qwen3",
     "vps50"
   ],
+  "headline": "6 calls across 5 cell(s); ~0.0 tok/s mean; p50 527.8s",
+  "janie_blurb_md": null,
+  "janie_blurb_status": "pending",
+  "caveat": null,
+  "caveat_severity": null,
+  "methodology_ref": "A3B_AND_CPU_OVERNIGHT_2026-05-05",
+  "methodology_deviations_md": null,
+  "results_table": [
+    {
+      "label": "phi-4",
+      "cell_id": "vps50:llamacpp:phi-4",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    },
+    {
+      "label": "gemma-4-26b-a4b",
+      "cell_id": "vps50:llamacpp:gemma-4-26b-a4b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    },
+    {
+      "label": "qwen3-30b-a3b",
+      "cell_id": "vps50:llamacpp:qwen3-30b-a3b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    },
+    {
+      "label": "qwen2.5-72b",
+      "cell_id": "vps50:llamacpp:qwen2.5-72b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    },
+    {
+      "label": "phi-4-q4km-cpu-ctx32k",
+      "cell_id": "vps50:llamacpp:phi-4-q4km-cpu-ctx32k",
+      "n_calls": 6,
+      "n_errors": 0,
+      "duration_ms_mean": 548939.5,
+      "duration_ms_p50": 527802.5,
+      "duration_ms_p95": 614865.75,
+      "tokens_per_sec_mean": 0.02,
+      "tokens_per_sec_p50": 0.02,
+      "tokens_per_sec_p95": 0.02,
+      "tokens_per_sec_max": 0.02,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    }
+  ],
+  "cells": [
+    {
+      "cell_id": "vps50:llamacpp:phi-4",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null
+    },
+    {
+      "cell_id": "vps50:llamacpp:gemma-4-26b-a4b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null
+    },
+    {
+      "cell_id": "vps50:llamacpp:qwen3-30b-a3b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null
+    },
+    {
+      "cell_id": "vps50:llamacpp:qwen2.5-72b",
+      "n_calls": 0,
+      "n_errors": 0,
+      "duration_ms_mean": null,
+      "duration_ms_p50": null,
+      "duration_ms_p95": null,
+      "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
+      "tokens_per_sec_max": null
+    },
+    {
+      "cell_id": "vps50:llamacpp:phi-4-q4km-cpu-ctx32k",
+      "n_calls": 6,
+      "n_errors": 0,
+      "duration_ms_mean": 548939.5,
+      "duration_ms_p50": 527802.5,
+      "duration_ms_p95": 614865.75,
+      "tokens_per_sec_mean": 0.02,
+      "tokens_per_sec_p50": 0.02,
+      "tokens_per_sec_p95": 0.02,
+      "tokens_per_sec_max": 0.02
+    }
+  ],
+  "n_calls_total": 6,
+  "n_errors_total": 0,
+  "chart_spec": {
+    "kind": "line",
+    "x": "param_value",
+    "y": "tokens_per_sec_mean",
+    "series": [
+      "phi-4",
+      "gemma-4-26b-a4b",
+      "qwen3-30b-a3b",
+      "qwen2.5-72b",
+      "phi-4-q4km-cpu-ctx32k"
+    ],
+    "data_url": "/data/cef4b219-6b65-4740-8c3b-5b68aa10cf3f/run.jsonl"
+  },
+  "site_grade": "standard",
+  "site_grade_reason": null,
+  "raw_data_urls": {
+    "jsonl": "/data/cef4b219-6b65-4740-8c3b-5b68aa10cf3f/run.jsonl",
+    "log": "/data/cef4b219-6b65-4740-8c3b-5b68aa10cf3f/run.log",
+    "md": null,
+    "metadata": "/data/cef4b219-6b65-4740-8c3b-5b68aa10cf3f/metadata.json",
+    "gitea_dir": "https://git.weeyuga.com/slobodanmargetic988/weeyuga-benchmarks-public/src/branch/main/runs/cef4b219-6b65-4740-8c3b-5b68aa10cf3f/"
+  },
+  "synthesis_doc": "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
+  "synthesis_docs_all": [
+    "A3B_AND_CPU_OVERNIGHT_2026-05-05.md"
+  ],
+  "related_ids": [],
   "status": "complete",
   "visibility": "draft",
   "cells_full": [
@@ -86,7 +214,10 @@
       "n_errors": 0,
       "duration_ms_mean": null,
       "duration_ms_p50": null,
+      "duration_ms_p95": null,
       "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
       "calls": []
     },
@@ -96,7 +227,10 @@
       "n_errors": 0,
       "duration_ms_mean": null,
       "duration_ms_p50": null,
+      "duration_ms_p95": null,
       "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
       "calls": []
     },
@@ -106,7 +240,10 @@
       "n_errors": 0,
       "duration_ms_mean": null,
       "duration_ms_p50": null,
+      "duration_ms_p95": null,
       "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
       "calls": []
     },
@@ -116,7 +253,10 @@
       "n_errors": 0,
       "duration_ms_mean": null,
       "duration_ms_p50": null,
+      "duration_ms_p95": null,
       "tokens_per_sec_mean": null,
+      "tokens_per_sec_p50": null,
+      "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
       "calls": []
     },
@@ -126,7 +266,10 @@
       "n_errors": 0,
       "duration_ms_mean": 548939.5,
       "duration_ms_p50": 527802.5,
+      "duration_ms_p95": 614865.75,
       "tokens_per_sec_mean": 0.02,
+      "tokens_per_sec_p50": 0.02,
+      "tokens_per_sec_p95": 0.02,
       "tokens_per_sec_max": 0.02,
       "calls": [
         {
@@ -231,5 +374,5 @@
       "qwen2.5-72b"
     ]
   },
-  "packaged_at": "2026-05-05T17:43:34Z"
+  "packaged_at": "2026-05-06T08:04:27Z"
 }

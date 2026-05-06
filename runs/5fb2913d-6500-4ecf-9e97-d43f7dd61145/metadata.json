@@ -1,20 +1,49 @@
 {
   "id": "5fb2913d-6500-4ecf-9e97-d43f7dd61145",
-  "title": "Predator Qwen rerun \u2014 5fb2913d-6500-4ecf-9e97-d43f7dd61145",
+  "title": "Predator Qwen rerun",
   "date": "2026-05-04",
+  "started_at": "2026-05-04T22:02:17Z",
+  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
   "hardware": "predator",
+  "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
   "engine": "llamacpp",
   "harness": "predator-a3b-1",
   "model_family": "qwen3",
   "model_sizes": [
     "qwen3:30b-a3b-iq2m"
   ],
-  "task_kind": null,
-  "headline": "`Answer chars` is `len(message.content)`. Both averaged over the 3 warm runs.",
-  "summary_md_path": "runs/5fb2913d-6500-4ecf-9e97-d43f7dd61145.md",
-  "raw_jsonl_path": "runs/5fb2913d-6500-4ecf-9e97-d43f7dd61145.jsonl",
-  "log_path": "runs/5fb2913d-6500-4ecf-9e97-d43f7dd61145.log",
-  "synthesis_doc": "A3B_NGL_RETUNE_2026-05-05.md",
+  "task_kind": "chat",
+  "tags": [
+    "a3b",
+    "iq2",
+    "predator",
+    "qwen3"
+  ],
+  "headline": "14 calls across 1 cell(s); ~3.9 tok/s mean; p50 101.9s",
+  "janie_blurb_md": null,
+  "janie_blurb_status": "pending",
+  "caveat": null,
+  "caveat_severity": null,
+  "methodology_ref": "A3B_AND_CPU_OVERNIGHT_2026-05-05",
+  "methodology_deviations_md": null,
+  "results_table": [
+    {
+      "label": "qwen3:30b-a3b-iq2m-think500",
+      "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500",
+      "n_calls": 14,
+      "n_errors": 0,
+      "duration_ms_mean": 107312.08,
+      "duration_ms_p50": 101920.0,
+      "duration_ms_p95": 211459.2,
+      "tokens_per_sec_mean": 3.87,
+      "tokens_per_sec_p50": 3.99,
+      "tokens_per_sec_p95": 4.06,
+      "tokens_per_sec_max": 4.06,
+      "memory_mb": null,
+      "watts_avg": null,
+      "notes": null
+    }
+  ],
   "cells": [
     {
       "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500",
@@ -22,19 +51,40 @@
       "n_errors": 0,
       "duration_ms_mean": 107312.08,
       "duration_ms_p50": 101920.0,
+      "duration_ms_p95": 211459.2,
       "tokens_per_sec_mean": 3.87,
+      "tokens_per_sec_p50": 3.99,
+      "tokens_per_sec_p95": 4.06,
       "tokens_per_sec_max": 4.06
     }
   ],
   "n_calls_total": 14,
   "n_errors_total": 0,
-  "started_at": "2026-05-04T22:02:17Z",
-  "tags": [
-    "a3b",
-    "iq2",
-    "predator",
-    "qwen3"
+  "chart_spec": {
+    "kind": "bar",
+    "x": "cell",
+    "y": "tokens_per_sec_mean",
+    "series": [
+      "qwen3:30b-a3b-iq2m-think500"
+    ],
+    "data_url": "/data/5fb2913d-6500-4ecf-9e97-d43f7dd61145/run.jsonl"
+  },
+  "site_grade": "flagship",
+  "site_grade_reason": null,
+  "raw_data_urls": {
+    "jsonl": "/data/5fb2913d-6500-4ecf-9e97-d43f7dd61145/run.jsonl",
+    "log": "/data/5fb2913d-6500-4ecf-9e97-d43f7dd61145/run.log",
+    "md": "/data/5fb2913d-6500-4ecf-9e97-d43f7dd61145/run.md",
+    "metadata": "/data/5fb2913d-6500-4ecf-9e97-d43f7dd61145/metadata.json",
+    "gitea_dir": "https://git.weeyuga.com/slobodanmargetic988/weeyuga-benchmarks-public/src/branch/main/runs/5fb2913d-6500-4ecf-9e97-d43f7dd61145/"
+  },
+  "synthesis_doc": "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
+  "synthesis_docs_all": [
+    "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
+    "A3B_CROSS_MACHINE_2026-05-05.md",
+    "A3B_NGL_RETUNE_2026-05-05.md"
   ],
+  "related_ids": [],
   "status": "complete",
   "visibility": "draft",
   "cells_full": [
@@ -44,7 +94,10 @@
       "n_errors": 0,
       "duration_ms_mean": 107312.08,
       "duration_ms_p50": 101920.0,
+      "duration_ms_p95": 211459.2,
       "tokens_per_sec_mean": 3.87,
+      "tokens_per_sec_p50": 3.99,
+      "tokens_per_sec_p95": 4.06,
       "tokens_per_sec_max": 4.06,
       "calls": [
         {
@@ -273,5 +326,5 @@
       }
     }
   },
-  "packaged_at": "2026-05-05T17:43:34Z"
+  "packaged_at": "2026-05-06T08:04:27Z"
 }
