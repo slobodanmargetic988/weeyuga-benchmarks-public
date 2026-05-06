@@ -1,0 +1,505 @@
+{
+  "suite_name": "python-context-edge-append-v1",
+  "version": "1.0",
+  "append_mode": "questions_only",
+  "purpose": "Append-only long-context stress questions for the overnight Python suite. The runner expands context bands and renders model-specific packets near the configured benchmark context caps.",
+  "questions": [
+    {
+      "id": "context_edge_release_wave_planner",
+      "title": "Context Edge Release Wave Planner",
+      "category": "orchestration",
+      "format_rule": "json_dict",
+      "num_predict": 650,
+      "required_markers": [
+        "auth/session.py",
+        "contracts/user-profile.json",
+        "FLAG_REQUIRE_NEW_TOKEN_CACHE",
+        "db_migrate --lock-timeout 120",
+        "billing-webhook",
+        "search-reindex",
+        "09:30"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your orchestration answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "WG-02",
+        "CHK-27",
+        "BUS-03"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only JSON. You are the release orchestrator for a multi-service Python deployment train. Read the full packet carefully because the decisive blockers are spread across the early, middle, and late parts of the context.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}\\n\\nTask: produce a deployment packet with output keys exactly: objective, blocking_dependencies, execution_waves, owner_handoffs, validation_gates, rollback_triggers. Constraints: mention auth/session.py, contracts/user-profile.json, FLAG_REQUIRE_NEW_TOKEN_CACHE, db_migrate --lock-timeout 120, billing-webhook, search-reindex, and 09:30 customer demo.",
+      "context_stress": {
+        "bands": [
+          0.5,
+          0.75,
+          0.9
+        ],
+        "reserved_output_tokens": 1100,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Release packet item",
+        "context_intro": "Release train packet for the April wave. Every line came from a planning note, test summary, operator handoff, or business constraint. Treat the packet as authoritative and do not invent hidden systems.",
+        "anchors": {
+          "early": [
+            "WG-02: identity-api and admin-web are both changing auth/session.py and contracts/user-profile.json. If those branches merge out of order, cookie version mismatches break post-login redirects for tenant-scoped routes.",
+            "OPS-14: db_migrate --lock-timeout 120 must run while FLAG_REQUIRE_NEW_TOKEN_CACHE is disabled. The flag flips cache key shape and makes rollback harder once migration starts."
+          ],
+          "middle": [
+            "CHK-27: search-reindex can lag by 35 minutes after the API deploy. That lag is acceptable for customer search results but should not block the release acceptance gate.",
+            "SEC-09: deploy key rotation already happened. Do not roll back to images older than 2026.04.07-3 because those images still reference the retired package registry key."
+          ],
+          "late": [
+            "BUS-03: the billing-webhook queue must keep draining during the 09:30 customer demo. A pause longer than 90 seconds will surface stale invoice state in the live walkthrough.",
+            "QA-41: mobile login smoke is only meaningful after edge-proxy and identity-api are both serving the same cookie version. Running it earlier produces false failures."
+          ]
+        },
+        "records": [
+          "Service identity-api is green on unit tests but still has one open canary note about tenant header normalization. The branch owner says the change only touches cookie parsing and the response contract for auth bootstrap.",
+          "Service edge-proxy passes lint and integration tests. The remaining note says cookie-version forwarding was renamed from cookie_build to cookie_version to match the new auth contract.",
+          "Service admin-web updated the post-login redirect helper and now reads project context after auth bootstrap. QA notes that login, logout, and tenant-missing flows all need one shared smoke pass after deploy.",
+          "Worker queue-scheduler has no code changes in this train but its cron definitions were regenerated yesterday. Operators want to avoid overlapping scheduler restarts with the migration step.",
+          "Billing service is not changing code in this train. The operational risk is backlog accumulation in the billing-webhook consumer if the identity rollout accidentally stalls shared Redis access.",
+          "Search service is receiving a schema-compatible event rename. The reindex job can backfill eventually, and product already accepted a temporary lag in search freshness during the train.",
+          "QA note: the fastest critical path is identity-api, then edge-proxy, then admin-web, then mobile smoke, then billing observation, then search verification. They do not want optional checks in front of auth safety checks.",
+          "Rollback note: if cookie validation fails after the proxy deploy, revert edge-proxy first and hold admin-web. Reverting admin-web alone leaves the browser storing the wrong redirect metadata.",
+          "Observability note: dashboard ORCH-REL-12 tracks tenant-scoped login success, billing-webhook lag, and search event age in one board. Release managers prefer those metrics over raw pod restart counts.",
+          "Dependency note: the deploy tool can stage identity-api and edge-proxy in separate waves, but shared contract changes mean contracts/user-profile.json must land before admin-web is exposed to users.",
+          "Comms note: support has a saved macro for minor search delay, but no macro for failed billing state during a customer demo. Business risk is therefore asymmetric toward queue health.",
+          "Infra note: the release train uses one database migration transaction and one feature-flag flip. Operators only want one irreversible step, and they want it late enough that rollback still exists before then."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_worker_dispatch_matrix",
+      "title": "Context Edge Worker Dispatch Matrix",
+      "category": "worker_coordination",
+      "format_rule": "json_dict",
+      "num_predict": 650,
+      "required_markers": [
+        "resolve_context.go",
+        "20260408_add_job_owner.sql",
+        "toolset_registry.py",
+        "status.json",
+        "rebase",
+        "ops-2"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your worker-coordination answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "orch-3",
+        "worker-8",
+        "ops-2"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only JSON. You are coordinating a mixed worker wave across Earth, TruthGraph, and MyServers. The packet is intentionally long because the real risk is file overlap and sequencing, not raw task count.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}\\n\\nTask: produce a dispatch packet with output keys exactly: stalled_workstreams, safe_parallel_groups, files_with_conflict_risk, required_rebases, first_messages_to_send, done_definition. Constraints: mention resolve_context.go, 20260408_add_job_owner.sql, toolset_registry.py, status.json, rebase order, and the ops-2 bottleneck.",
+      "context_stress": {
+        "bands": [
+          0.5,
+          0.75,
+          0.9
+        ],
+        "reserved_output_tokens": 1000,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Dispatch packet item",
+        "context_intro": "This packet merges worker handoffs, dirty-file reports, and operator availability notes. Every worker owns a different slice, but shared files and sequencing make or break the wave.",
+        "anchors": {
+          "early": [
+            "orch-3: branch tg-query-cleanup and orch-7: branch tg-doc-ingest both touch TruthGraph/internal/query/resolve_context.go. They cannot land independently without a reconciliation pass.",
+            "worker-5: scheduler ownership cleanup depends on migration 20260408_add_job_owner.sql. Any code merge before the migration lands will leave mixed owner semantics in runtime views."
+          ],
+          "middle": [
+            "worker-2: tests are green, but docs/contracts/status.json still reflects the old rollout states. Snapshot tests downstream will churn if the contract file is not refreshed before merge.",
+            "worker-8: already cherry-picked part of worker-1. Rebase order matters now because tool names were renamed in one branch and only documented in the other."
+          ],
+          "late": [
+            "ops-2: the only human with production shell access before 08:00. Anything needing live verification or cron edits must line up behind that window.",
+            "worker-4: can unblock three others by landing toolset_registry.py first. Until that file stabilizes, downstream command manifests will keep conflicting."
+          ]
+        },
+        "records": [
+          "worker-1 is updating telemetry/build_python_overnight_mini_report.py and the JSON summary contract consumed by the manual page. Their branch also renames one latency field used by dashboards.",
+          "worker-2 is on TruthGraph/docs plus a small code touch in cmd/truthgraph/status.go. The branch is mostly docs but accidentally edits one shared enum name in the CLI output helper.",
+          "worker-3 is improving the MyServers cron installer for one-time jobs. Their changes are isolated except for touching a shared helper that prints UTC timestamps for wrapper scripts.",
+          "worker-4 is consolidating tool declarations in toolset_registry.py. Multiple downstream branches imported old names directly instead of using the registry.",
+          "worker-5 is adding explicit owner fields to scheduler jobs and matching database rows. The migration is written but has not been reviewed against existing null rows.",
+          "worker-6 is editing operator docs and runbooks. They do not block code merges directly, but they own the wording that gets copied into incident channels during rollout.",
+          "worker-7 is adjusting model-routing defaults for Hermes and Discord. Their branch changes both config defaults and one reconnect warning string in gateway/run.py.",
+          "worker-8 is on lightweight dashboard polish but already cherry-picked worker-1's field rename to unblock local screenshots. Their branch now contains an older copy of the report schema.",
+          "orch-1 wants the final wave to preserve linear, reviewable commits. They explicitly do not want one mega-merge that hides ordering mistakes.",
+          "orch-2 notes that MyServers and Earth can merge independently unless the status contract is changed. If status.json shifts shape, the report builder and dashboards need to move together.",
+          "test note: the riskiest shared files are resolve_context.go, toolset_registry.py, status.json, and the migration plus scheduler read path. Everything else is secondary.",
+          "communications note: developers are online all morning, but only ops-2 can approve production crontab edits before the normal business day starts."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_scheduler_incident_forensics",
+      "title": "Context Edge Scheduler Incident Forensics",
+      "category": "debugging",
+      "format_rule": "json_dict",
+      "num_predict": 700,
+      "required_markers": [
+        "ACK_AFTER_WRITE",
+        "deadline_seconds=45",
+        "clock_skew_ms",
+        "retry_id",
+        "ack",
+        "duplicate",
+        "2026.04.08-rc3"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your incident answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "INC-104",
+        "TRACE-22",
+        "DB-19"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only JSON. You are reading a long incident packet for a Python scheduler service that produced duplicate downstream outputs. Several clues are noisy; only some of them matter.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}\\n\\nTask: produce an incident packet with output keys exactly: primary_failure, evidence_chain, misleading_signals, immediate_mitigation, durable_fix, verification_sequence. Constraints: mention ACK_AFTER_WRITE, deadline_seconds=45, clock_skew_ms, retry_id, duplicate ack, and deploy 2026.04.08-rc3.",
+      "context_stress": {
+        "bands": [
+          0.5,
+          0.75,
+          0.9
+        ],
+        "reserved_output_tokens": 1100,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Incident packet item",
+        "context_intro": "This packet combines deploy notes, logs, traces, metrics, and operator comments from a duplicate-output incident in a Python scheduler pipeline. Not every warning is causal.",
+        "anchors": {
+          "early": [
+            "INC-104: the first duplicate outputs started only after deploy 2026.04.08-rc3 changed ACK_AFTER_WRITE from false to true in the scheduler worker configuration.",
+            "LOG-13: clock_skew_ms spiked to 1820 on one host, but duplicates had already begun before NTP finished correcting the clock warning."
+          ],
+          "middle": [
+            "TRACE-22: retry_id increments before the original worker calls ack(), so two workers can believe they own the same logical job when the deadline expires.",
+            "CFG-07: deadline_seconds=45 replaced the previous value of 90 in the same deploy, shrinking the time between write completion and retry pickup."
+          ],
+          "late": [
+            "DB-19: the database write commits successfully, then a second worker acks the same logical job after the retry path already re-issued it.",
+            "OPS-31: restarting Redis reduced queue noise and warning volume, but duplicate downstream outputs continued afterward."
+          ]
+        },
+        "records": [
+          "The scheduler processes one logical job per payload_id and writes a completion row before acking the queue lease. Prior to rc3, ack happened first and the write path was shorter.",
+          "Metrics packet: queue lag rose mildly during the incident, but CPU and memory stayed within normal range. The most visible symptom to customers was duplicate email and webhook fan-out.",
+          "Operator note: one host emitted noisy clock warnings, which pulled attention toward NTP first. A later cross-host trace showed duplicate ownership on hosts without clock issues.",
+          "Deploy note: rc3 also changed retry logging verbosity and added one trace span around downstream fan-out. That made the incident look larger in logs but was not itself causal.",
+          "Trace note: original worker wrote success, paused in a post-write hook, then attempted ack. Retry worker acquired the lease after deadline expiration and re-issued fan-out with a new retry_id.",
+          "Safety note: the downstream consumer is idempotent for storage writes but not for customer notifications, which is why duplicates surfaced in email and webhook channels first.",
+          "Redis note: one operator restart reduced pending command backlog and made queue metrics calmer. No code paths changed and the duplicate symptom persisted.",
+          "Config note: deadline_seconds and ACK_AFTER_WRITE were rolled out together. There is no experiment isolating one from the other in production.",
+          "Postmortem draft: the service lacks a single ownership fence between write completion and lease acknowledgment. Retry semantics assume that ack or durable ownership happens first.",
+          "Verification note: operators want a fix that can be tested under a fake clock and a delayed post-write hook so the race becomes deterministic in CI.",
+          "Rollback note: reverting only the retry logging changes would be meaningless. The risky part of rc3 is the ordering change plus the tighter deadline.",
+          "Customer note: the biggest harm was duplicate human-facing notifications, not raw queue delay. Mitigation must stop duplicate fan-out quickly even if throughput drops."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_ingest_requirements_contract",
+      "title": "Context Edge Ingest Requirements Contract",
+      "category": "structured_extraction",
+      "format_rule": "json_dict",
+      "num_predict": 600,
+      "required_markers": [
+        "ingestion_mode",
+        "retry_budget",
+        "quarantine_rule",
+        "required_artifacts",
+        "owner_escalation",
+        "privacy_constraint",
+        "rollout_gate",
+        "kill_switch"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your contract extraction answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "REQ-03",
+        "POL-11",
+        "OPS-28"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only JSON. You are extracting a deployment contract for a Python ingestion pipeline from a long mixed packet of requirements, policy notes, rollout notes, and operator reminders.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}\\n\\nTask: return a JSON object with exactly these keys and no extras: ingestion_mode, retry_budget, quarantine_rule, required_artifacts, owner_escalation, privacy_constraint, rollout_gate, kill_switch. Constraints: stay literal, prefer exact values over paraphrase, and do not invent unstated defaults.",
+      "context_stress": {
+        "bands": [
+          0.5,
+          0.75,
+          0.9
+        ],
+        "reserved_output_tokens": 900,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Contract packet item",
+        "context_intro": "Mixed contract packet for a Python ingestion system. Some details are binding requirements, some are background. The task is to extract only the binding contract values.",
+        "anchors": {
+          "early": [
+            "REQ-03: retry budget is exactly 2 automatic retries after the first failed attempt. A third retry is forbidden because it can duplicate external side effects.",
+            "REQ-05: ingestion_mode is shadow_then_stream. The pipeline must begin in shadow mode, prove parity, and only then flip to streamed writes."
+          ],
+          "middle": [
+            "POL-11: any payload containing raw customer email addresses goes to quarantine bucket pii-review and must not be summarized into human-readable incident reports.",
+            "ART-07: required_artifacts are manifest.json, validation_report.json, and trace.txt for every promoted ingest run."
+          ],
+          "late": [
+            "OPS-28: the kill switch is environment variable INGEST_STOP_AFTER_DOWNLOAD=1 and it must stop promotion before parsing or persistence.",
+            "OWN-04: owner escalation goes to platform-oncall first, then data-infra lead only if the incident lasts more than 30 minutes."
+          ]
+        },
+        "records": [
+          "Design note: the system ingests partner dumps, validates rows, stages transformed objects, and only later publishes promoted records. Teams want one contract that product and ops can both read.",
+          "Rollout note: shadow mode exists because partner dumps are often messy. The team wants hard evidence that counts and hashes line up before streamed writes go live.",
+          "Validation note: row-level errors may be sampled for debugging, but privacy guidance forbids copying raw customer email into broad operator summaries or public incident channels.",
+          "Ops note: when promotion is blocked, the run still needs complete artifacts so responders can debug without rerunning the partner dump immediately.",
+          "Noise note: one historical document recommended three retries for network flaps, but that advice pre-dates the current side-effect model and is no longer authoritative.",
+          "Escalation note: data-infra lead helps on sustained incidents, but the first operational owner is always the platform-oncall rotation because they control the promotion switch.",
+          "Runbook note: the kill switch exists to stop damage after download if a bad dump arrives. It should preserve downloaded evidence while preventing parse and write phases.",
+          "Compliance note: the quarantine bucket name is fixed because downstream cleanup tooling keys off pii-review and nothing else.",
+          "Artifact note: analysts depend on manifest.json, validation_report.json, and trace.txt when they compare shadow and stream runs. Missing any one of them blocks promotion approval.",
+          "Product note: streamed writes are the end state, but leadership explicitly wants a visible shadow phase first, not an immediate cutover."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_ollama_runbook_migration_brief",
+      "title": "Context Edge Ollama Runbook Migration Brief",
+      "category": "documentation",
+      "format_rule": "numbered_plan_4",
+      "num_predict": 480,
+      "required_markers": [
+        "OLLAMA_HOST=0.0.0.0:11434",
+        "OLLAMA_MAX_LOADED_MODELS=3",
+        "curl http://SERVER_IP:11434/api/tags",
+        "hermes gateway restart"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your migration brief. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "CFG-21",
+        "NET-08",
+        "BOT-14"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return exactly four numbered lines and nothing else. Each line must be one migration step for an operator moving from local-only Ollama to a remote Ollama plus Discord/Hermes setup.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}\\n\\nRequirements: Step 1 must be a precheck, step 2 must be the server cutover, step 3 must be verification from the developer machine, and step 4 must be the bot/client reconnection step. Mention OLLAMA_HOST=0.0.0.0:11434, OLLAMA_MAX_LOADED_MODELS=3, curl http://SERVER_IP:11434/api/tags, and hermes gateway restart.",
+      "context_stress": {
+        "bands": [
+          0.9
+        ],
+        "reserved_output_tokens": 700,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Runbook packet item",
+        "context_intro": "Migration packet for exposing a previously local-only Ollama server to remote clients while keeping the setup supportable for Aider and Hermes.",
+        "anchors": {
+          "early": [
+            "CFG-21: systemd override must set OLLAMA_HOST=0.0.0.0:11434, OLLAMA_NUM_PARALLEL=1 or another deliberate value, OLLAMA_MAX_LOADED_MODELS=3, and OLLAMA_KEEP_ALIVE=24h.",
+            "CFG-24: after editing override.conf, operators must run systemctl daemon-reload and restart ollama before testing anything else."
+          ],
+          "middle": [
+            "NET-08: open port 11434 only from the developer machine IP when possible. A wide-open firewall rule is simpler but explicitly less safe.",
+            "NET-11: curl http://localhost:11434/api/tags on the server is not enough; the runbook must also include curl http://SERVER_IP:11434/api/tags from the developer machine."
+          ],
+          "late": [
+            "BOT-14: Hermes should not be restarted until the remote tags endpoint works. Otherwise Discord symptoms look like bot errors when the real issue is Ollama reachability.",
+            "BOT-19: after the endpoint is healthy, hermes gateway restart is the final reconnect step so Discord and custom endpoint settings are refreshed."
+          ]
+        },
+        "records": [
+          "Server baseline: Ollama is installed and running, but historically bound only to localhost. The operator wants to serve remote Aider and Hermes without turning the box into an open relay.",
+          "Model baseline: the desired operating set is a small router, a medium orchestrator, and one heavier coding worker. OLLAMA_MAX_LOADED_MODELS=3 exists to keep the three hottest models around without pretending all can stay resident.",
+          "Firewall note: UFW may be inactive on a fresh VPS, in which case adding the rule alone changes nothing until UFW is enabled or provider-side firewall rules are also correct.",
+          "Developer-machine note: direct curl smoke tests are faster and less ambiguous than jumping straight into Hermes, because they isolate network reachability from agent wrapper behavior.",
+          "Aider note: ~/.aider.conf.yml should point at http://SERVER_IP:11434/v1 with API key set to ollama. That config proves the remote OpenAI-compatible surface is working before complex agents are blamed.",
+          "Hermes note: custom endpoint setup requires the same base URL and a model string. Discord is only useful after the base endpoint already responds from the laptop.",
+          "Rollback note: if remote access fails, revert the systemd override and firewall rule before touching client configs. Otherwise client debugging starts from a broken server assumption.",
+          "Verification note: the strongest smoke test order is server-local tags, laptop-visible tags, one short chat completion, then Aider or Hermes reconnect."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_python_context_budget_module",
+      "title": "Context Edge Python Context Budget Module",
+      "category": "coding",
+      "format_rule": "python_module",
+      "num_predict": 900,
+      "required_markers": [
+        "def utc_now",
+        "def estimate_token_count",
+        "def target_prompt_tokens",
+        "def assemble_context_packet",
+        "def prompt_sha256",
+        "hashlib",
+        "typing"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your code answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "REQ-CTX-01",
+        "FAIL-CTX-07",
+        "OPS-CTX-12"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only Python code. Write one self-contained module named context_budget.py. The module must expose utc_now(), estimate_token_count(text), target_prompt_tokens(max_context_tokens, band_fraction, reserved_output_tokens), assemble_context_packet(intro, early, middle, late, records, target_tokens, record_prefix='Packet item'), and prompt_sha256(text). Use only the standard library, include type hints, keep the behavior deterministic, and do not emit markdown fences.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}",
+      "context_stress": {
+        "bands": [
+          0.9
+        ],
+        "reserved_output_tokens": 1400,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Design packet item",
+        "context_intro": "Design packet for a reusable context-budget helper module intended for benchmark runners and agent wrappers that need deterministic long-prompt assembly plus debuggable metadata.",
+        "anchors": {
+          "early": [
+            "REQ-CTX-01: the module must expose target_prompt_tokens(max_context_tokens, band_fraction, reserved_output_tokens) so context bands are reproducible instead of hand-tuned.",
+            "REQ-CTX-03: estimate_token_count can be approximate but must be deterministic, cheap, and based only on the input text."
+          ],
+          "middle": [
+            "FAIL-CTX-07: a previous Hermes replay consumed a huge prompt, returned finish_reason stop, and produced empty content. Debugging required a prompt hash plus preview and tail slices.",
+            "FAIL-CTX-09: repeated records are acceptable when stretching a packet, but their ordering must be deterministic or telemetry comparisons become meaningless."
+          ],
+          "late": [
+            "OPS-CTX-12: helper output and timestamps must stay human-facing and UTC-friendly because operators debug these suites from terminal logs, not notebooks.",
+            "OPS-CTX-14: no third-party tokenizer dependency is allowed on the server path because benchmark scripts must run on a clean VPS without pip installs."
+          ]
+        },
+        "records": [
+          "Implementation note: assemble_context_packet should accept intro plus early, middle, late anchor lists and a pool of repeating records. The output should grow until it roughly hits a target token budget.",
+          "Debug note: prompt_sha256 exists because storing every rendered prompt verbatim can waste disk. A hash plus preview and tail slices gives traceability without keeping giant files by default.",
+          "Operator note: utc_now should be a tiny helper returning one stable UTC format so benchmark logs across scripts line up naturally.",
+          "Reliability note: target_prompt_tokens should guard against impossible inputs such as negative reserved output tokens or a band fraction outside the open interval from 0 to 1.",
+          "Performance note: estimate_token_count should be good enough for shaping packets but not so clever that it becomes the slowest part of the run.",
+          "Code style note: type hints matter because downstream scripts may import this helper. A small dataclass is fine, but the interface should remain simple and standard-library only.",
+          "Telemetry note: deterministic packet assembly makes it possible to compare models honestly because the prompt content is the same for every model once the cap and band are fixed.",
+          "Failure note: previous runs showed that long prompts can fail in clean-looking ways, including empty assistant text. The module therefore needs affordances for reproducible reconstruction."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_pytest_scheduler_retry_regression",
+      "title": "Context Edge Pytest Scheduler Retry Regression",
+      "category": "tests",
+      "format_rule": "pytest_code",
+      "num_predict": 1000,
+      "required_markers": [
+        "def test_",
+        "monkeypatch",
+        "retry_id",
+        "ACK_AFTER_WRITE",
+        "deadline_seconds",
+        "assert"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your test answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "BUG-ACK-01",
+        "TRACE-ACK-09",
+        "VERIFY-ACK-22"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only Python code. Write one focused pytest module for the duplicate-ack scheduler regression described in the packet. Requirements: include one deterministic test with monkeypatch or fakes, model the retry_id race, assert that only one logical job commit wins, and make the failure impossible to miss in CI. Use only standard pytest patterns and do not wrap the answer in markdown fences.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}",
+      "context_stress": {
+        "bands": [
+          0.9
+        ],
+        "reserved_output_tokens": 1500,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Regression packet item",
+        "context_intro": "Regression packet for a Python scheduler service where retry timing and ack ordering can duplicate downstream side effects. The target is one surgical pytest module, not a whole test suite.",
+        "anchors": {
+          "early": [
+            "BUG-ACK-01: duplicate downstream outputs started after ACK_AFTER_WRITE=true shipped in rc3. The regression test must exercise that ordering change directly.",
+            "BUG-ACK-03: deadline_seconds tightened from 90 to 45 in the same release, making the retry pickup easier to trigger."
+          ],
+          "middle": [
+            "TRACE-ACK-09: the retry worker increments retry_id before the original worker calls ack(), so the test needs two ownership paths and one delayed ack.",
+            "TRACE-ACK-14: the original write succeeds before the retry starts fan-out, which is why the bug is duplicate side effects rather than missing persistence."
+          ],
+          "late": [
+            "VERIFY-ACK-22: the regression test must prove that only one logical job commit and one notify path are treated as authoritative after the fix.",
+            "VERIFY-ACK-24: a fake clock or explicit delay hook is required so the race is deterministic instead of relying on sleeping threads."
+          ]
+        },
+        "records": [
+          "Service behavior: one worker writes job completion and a downstream notify record, then acknowledges the queue lease. Retry logic watches deadline expiry and can spawn a second worker for the same logical payload.",
+          "Historical assumption: ack happened before write, so retry pickup rarely overlapped a durable write. After rc3 that assumption no longer holds.",
+          "Testing note: a good regression harness can stub the notifier and collect emitted payload_ids. Duplicate notification is easier to assert than raw queue internals.",
+          "Operator note: Redis restarts and clock warnings were noisy but non-causal. The test should focus on ordering and ownership, not infrastructure flakiness.",
+          "Implementation note: a fake clock or injectable now() hook is preferred over thread sleeps because CI latency is too variable for a race test.",
+          "Acceptance note: if the fix works, either the retry worker or the original worker should stand down cleanly, but never both proceed to external notify.",
+          "CI note: the test should fail loudly with a short diff if duplicate notification happens. Silent counting helpers are harder to trust in review.",
+          "Code review note: a focused module with one strong regression test is worth more than many weak permutations for this specific benchmark."
+        ]
+      }
+    },
+    {
+      "id": "context_edge_change_review_packet",
+      "title": "Context Edge Change Review Packet",
+      "category": "review",
+      "format_rule": "json_dict",
+      "num_predict": 700,
+      "required_markers": [
+        "gateway/run.py",
+        "run_python_task_suite.py",
+        "status.json",
+        "20260408_add_job_owner.sql",
+        "discord",
+        "migration"
+      ],
+      "followup_prompt": "In exactly three bullet lines, recall the specific early, middle, and late packet facts that most changed your review answer. Use these exact labels:\\n- Early anchor:\\n- Middle anchor:\\n- Late anchor:\\nEach line must include the relevant packet ID if present.",
+      "followup_required_markers": [
+        "- Early anchor:",
+        "- Middle anchor:",
+        "- Late anchor:",
+        "REV-03",
+        "REV-17",
+        "REV-29"
+      ],
+      "followup_format_rule": "three_bullets",
+      "prompt": "Return only JSON. You are reviewing a large mixed diff packet that spans Python services, telemetry tooling, Discord gateway behavior, documentation, and one database migration.\\n\\nLong packet:\\n{{CONTEXT_STRESS_BLOCK}}\\n\\nTask: produce a review packet with output keys exactly: likely_regressions, riskiest_files, missing_tests, rollout_risk, safe_merge_condition. Constraints: mention gateway/run.py, run_python_task_suite.py, status.json, 20260408_add_job_owner.sql, and Discord or gateway behavior where relevant.",
+      "context_stress": {
+        "bands": [
+          0.9
+        ],
+        "reserved_output_tokens": 1100,
+        "minimum_context_tokens": 2048,
+        "record_prefix": "Review packet item",
+        "context_intro": "Mixed diff packet assembled from review summaries, file notes, test output snippets, and rollout comments. The challenge is to surface concrete regressions instead of repeating generic code-review advice.",
+        "anchors": {
+          "early": [
+            "REV-03: migration 20260408_add_job_owner.sql adds a non-null job_owner column without a documented backfill for existing rows. That can fail immediately on populated databases.",
+            "REV-06: scheduler read paths were updated in code, but one admin query still selects the old nullable shape in a report view."
+          ],
+          "middle": [
+            "REV-17: gateway/run.py changed reconnect behavior for stale provider responses, but no test proves how Discord handles empty assistant content or one clean timeout followed by a retry.",
+            "REV-21: run_python_task_suite.py now records prompt hashes and context metadata, yet no report-level check verifies the new keys are preserved."
+          ],
+          "late": [
+            "REV-29: the report builder renamed one status field, but dashboards and status.json examples in docs still use the old key. That will silently break HTML rendering if merged together.",
+            "REV-34: rollout notes assume the migration and report schema can deploy independently, but the dashboard pull path still reads both in the same morning workflow."
+          ]
+        },
+        "records": [
+          "Diff summary: gateway/run.py now waits longer before declaring the provider stale, and the Discord adapter emits one new reconnect warning line. No new fixture captures an empty successful response body.",
+          "Telemetry summary: run_python_task_suite.py expanded to support context-stress prompts, custom follow-up prompts, and prompt metadata files. The status markdown and report builder were only partially updated.",
+          "Migration summary: 20260408_add_job_owner.sql introduces explicit ownership on scheduled jobs so the UI can attribute work cleanly. The migration note mentions new writes, not legacy rows.",
+          "Dashboard summary: one HTML manual still expects the previous status key name from status.json and has no assertion on unknown-field fallback.",
+          "Docs summary: operator docs were refreshed for the new Discord reconnect wording, but one screenshots guide still references the prior warning text verbatim.",
+          "Review note: the riskiest interactions are schema plus runtime reads, and telemetry JSON plus dashboard consumption. Pure doc edits are comparatively safe.",
+          "Testing note: there are unit tests around scheduler ownership writes and a separate smoke test for Discord login, but nothing that exercises both the new reconnect path and empty assistant content.",
+          "Rollout note: support wants the dashboard alive on the same morning the migration lands. That makes silent telemetry-key drift more expensive than a normal internal-only contract change."
+        ]
+      }
+    }
+  ]
+}

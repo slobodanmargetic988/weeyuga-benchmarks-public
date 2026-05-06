@@ -1,0 +1,23 @@
+{
+  "schema_version": "manifest-1.0",
+  "run_id": "00000000-0000-0000-0000-000000000000",
+  "harness_version": "public-1",
+  "submitter_handle": "EXAMPLE",
+  "device_tag": "mac-m1-8gb",
+  "cell_id_prefix": "mac-m1:ollama",
+  "target_url": "http://127.0.0.1:11434",
+  "phases_run": ["hello", "5q", "20q"],
+  "models_run": ["qwen3.5:0.8b"],
+  "canonical_options": {
+    "temperature": 0.1,
+    "num_ctx": 4096,
+    "num_predict": 2048
+  },
+  "canonical_options_overrides": {},
+  "timeout_seconds": 360,
+  "started_at_utc": "2026-05-12T14:32:11Z",
+  "host_hostname_short": "alices-mbp",
+  "platform_system": "Darwin",
+  "platform_release": "23.5.0",
+  "python_version": "3.12.4"
+}

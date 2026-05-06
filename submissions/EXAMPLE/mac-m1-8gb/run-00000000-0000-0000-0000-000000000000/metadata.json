@@ -1,0 +1,58 @@
+{
+  "schema_version": "metadata-1.0",
+  "run_id": "00000000-0000-0000-0000-000000000000",
+  "submitter_handle": "EXAMPLE",
+  "device_tag": "mac-m1-8gb",
+  "computed_at_utc": "2026-05-12T14:48:30Z",
+  "computed_by": "agent (Claude Code 4.6) — see run.md §Methodology",
+  "cells": [
+    {
+      "cell_id": "mac-m1:ollama:qwen3.5:0.8b",
+      "phase": "hello",
+      "n_calls": 1,
+      "n_errors": 0,
+      "duration_ms_p50": 1847,
+      "duration_ms_p95": 1847,
+      "duration_ms_mean": 1847,
+      "tokens_per_sec_p50": 22.74,
+      "tokens_per_sec_p95": 22.74,
+      "tokens_per_sec_mean": 22.74,
+      "tokens_per_sec_max": 22.74,
+      "completion_tokens_total": 42,
+      "format_ok_rate": null,
+      "marker_hit_rate_mean": null
+    },
+    {
+      "cell_id": "mac-m1:ollama:qwen3.5:0.8b",
+      "phase": "5q",
+      "n_calls": 5,
+      "n_errors": 0,
+      "duration_ms_p50": 4210,
+      "duration_ms_p95": 7800,
+      "duration_ms_mean": 4900,
+      "tokens_per_sec_p50": 22.3,
+      "tokens_per_sec_p95": 18.7,
+      "tokens_per_sec_mean": 21.4,
+      "tokens_per_sec_max": 23.1,
+      "completion_tokens_total": 487,
+      "format_ok_rate": 0.8,
+      "marker_hit_rate_mean": 0.92
+    },
+    {
+      "cell_id": "mac-m1:ollama:qwen3.5:0.8b",
+      "phase": "20q",
+      "n_calls": 20,
+      "n_errors": 0,
+      "duration_ms_p50": 9612,
+      "duration_ms_p95": 41200,
+      "duration_ms_mean": 12180,
+      "tokens_per_sec_p50": 20.9,
+      "tokens_per_sec_p95": 7.4,
+      "tokens_per_sec_mean": 17.0,
+      "tokens_per_sec_max": 24.8,
+      "completion_tokens_total": 4280,
+      "format_ok_rate": 0.7,
+      "marker_hit_rate_mean": 0.78
+    }
+  ]
+}
