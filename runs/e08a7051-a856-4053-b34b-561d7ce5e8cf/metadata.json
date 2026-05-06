@@ -3,7 +3,7 @@
   "title": "predator-a3b-ngl-ctx-2d-1 \u2014 qwen3 on predator",
   "date": "2026-05-05",
   "started_at": "2026-05-05T07:43:00Z",
-  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
+  "git_sha": "3ff8bd1808a1df00426d9b447559c774e4704c39",
   "hardware": "predator",
   "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
   "engine": "llamacpp",
@@ -137,7 +137,182 @@
       "tokens_per_sec_mean": 5.48,
       "tokens_per_sec_p50": 5.31,
       "tokens_per_sec_p95": 6.79,
-      "tokens_per_sec_max": 6.8
+      "tokens_per_sec_max": 6.8,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 92828.67,
+          "duration_ms_p50": 110762.0,
+          "tokens_per_sec_mean": 5.4
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 83155.0,
+          "duration_ms_p50": 76258.0,
+          "tokens_per_sec_mean": 5.51
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 18907.5,
+          "duration_ms_p50": 19953.0,
+          "tokens_per_sec_mean": 6.04,
+          "tokens_per_sec_p50": 6.21
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 84750.25,
+          "duration_ms_p50": 78940.0,
+          "tokens_per_sec_mean": 5.3,
+          "tokens_per_sec_p50": 5.32
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 153062.5,
+          "duration_ms_p50": 153912.0,
+          "tokens_per_sec_mean": 5.11,
+          "tokens_per_sec_p50": 5.14
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1193.67,
+        "answer_chars_mean": 809.42
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 25689,
+          "tokens_per_sec": 5.644439254155475,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 10035,
+          "tokens_per_sec": 6.776283009466866,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 15585,
+          "tokens_per_sec": 6.801411613731151,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 24321,
+          "tokens_per_sec": 4.934007647711853,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 110762,
+          "tokens_per_sec": 5.29062313789928,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 76258,
+          "tokens_per_sec": 5.101104146450209,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 70359,
+          "tokens_per_sec": 5.344021376085505,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 81622,
+          "tokens_per_sec": 5.451961480973267,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 142035,
+          "tokens_per_sec": 5.252226563875102,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 150027,
+          "tokens_per_sec": 5.339038972984863,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 162391,
+          "tokens_per_sec": 5.024909015893738,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 157797,
+          "tokens_per_sec": 4.835326400375165,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500-ngl12-ctx96k",
@@ -149,7 +324,182 @@
       "tokens_per_sec_mean": 5.79,
       "tokens_per_sec_p50": 5.75,
       "tokens_per_sec_p95": 6.47,
-      "tokens_per_sec_max": 6.7
+      "tokens_per_sec_max": 6.7,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 65655.0,
+          "duration_ms_p50": 45721.0,
+          "tokens_per_sec_mean": 5.92
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 73856.11,
+          "duration_ms_p50": 59728.0,
+          "tokens_per_sec_mean": 5.75
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 20742.5,
+          "duration_ms_p50": 18111.0,
+          "tokens_per_sec_mean": 5.82,
+          "tokens_per_sec_p50": 5.83
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 66764.5,
+          "duration_ms_p50": 58541.0,
+          "tokens_per_sec_mean": 5.84,
+          "tokens_per_sec_p50": 5.76
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 127910.5,
+          "duration_ms_p50": 132742.5,
+          "tokens_per_sec_mean": 5.71,
+          "tokens_per_sec_p50": 5.72
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1209.5,
+        "answer_chars_mean": 618.75
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 13701,
+          "tokens_per_sec": 5.766002481570688,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 33047,
+          "tokens_per_sec": 4.932369050140709,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 15830,
+          "tokens_per_sec": 6.69614655716993,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 20392,
+          "tokens_per_sec": 5.884660651235779,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 45721,
+          "tokens_per_sec": 6.277203035804117,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 59728,
+          "tokens_per_sec": 5.575274578087329,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 57354,
+          "tokens_per_sec": 5.666562053213377,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 104255,
+          "tokens_per_sec": 5.85103831950506,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 137543,
+          "tokens_per_sec": 5.729117439637059,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 144293,
+          "tokens_per_sec": 5.516553124545196,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 101864,
+          "tokens_per_sec": 5.703683342495877,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 127942,
+          "tokens_per_sec": 5.893295399477889,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500-ngl12-ctx131k",
@@ -161,7 +511,182 @@
       "tokens_per_sec_mean": 5.01,
       "tokens_per_sec_p50": 5.13,
       "tokens_per_sec_p95": 5.97,
-      "tokens_per_sec_max": 6.29
+      "tokens_per_sec_max": 6.29,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 109523.67,
+          "duration_ms_p50": 118125.0,
+          "tokens_per_sec_mean": 4.11
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 92033.67,
+          "duration_ms_p50": 95486.0,
+          "tokens_per_sec_mean": 5.31
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 33574.75,
+          "duration_ms_p50": 31872.5,
+          "tokens_per_sec_mean": 4.73,
+          "tokens_per_sec_p50": 5.19
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 103544.75,
+          "duration_ms_p50": 105842.0,
+          "tokens_per_sec_mean": 5.19,
+          "tokens_per_sec_p50": 5.05
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 152099.0,
+          "duration_ms_p50": 150187.0,
+          "tokens_per_sec_mean": 5.11,
+          "tokens_per_sec_p50": 5.13
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1296.25,
+        "answer_chars_mean": 873.42
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 59744,
+          "tokens_per_sec": 2.259641135511516,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 10810,
+          "tokens_per_sec": 6.290471785383904,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 20002,
+          "tokens_per_sec": 5.049495050494951,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 43743,
+          "tokens_per_sec": 5.326566536360103,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 118125,
+          "tokens_per_sec": 4.960846560846561,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 116198,
+          "tokens_per_sec": 5.146388061756657,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 95486,
+          "tokens_per_sec": 4.932660285277422,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 84370,
+          "tokens_per_sec": 5.71293113665995,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 150702,
+          "tokens_per_sec": 5.122692465926132,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 148897,
+          "tokens_per_sec": 5.131063755481978,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 159125,
+          "tokens_per_sec": 4.788688138256088,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 149672,
+          "tokens_per_sec": 5.378427494788604,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500-ngl24-ctx48k",
@@ -173,7 +698,182 @@
       "tokens_per_sec_mean": 6.6,
       "tokens_per_sec_p50": 6.59,
       "tokens_per_sec_p95": 6.89,
-      "tokens_per_sec_max": 6.91
+      "tokens_per_sec_max": 6.91,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 66671.33,
+          "duration_ms_p50": 58574.0,
+          "tokens_per_sec_mean": 6.36
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 65162.22,
+          "duration_ms_p50": 69317.0,
+          "tokens_per_sec_mean": 6.68
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 16306.0,
+          "duration_ms_p50": 15313.0,
+          "tokens_per_sec_mean": 6.71,
+          "tokens_per_sec_p50": 6.86
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 75223.75,
+          "duration_ms_p50": 74910.0,
+          "tokens_per_sec_mean": 6.61,
+          "tokens_per_sec_p50": 6.59
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 105088.75,
+          "duration_ms_p50": 114731.0,
+          "tokens_per_sec_mean": 6.49,
+          "tokens_per_sec_p50": 6.48
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1152.67,
+        "answer_chars_mean": 769.33
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 19864,
+          "tokens_per_sec": 6.192106322996375,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 14734,
+          "tokens_per_sec": 6.854893443735578,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 15636,
+          "tokens_per_sec": 6.907137375287798,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 14990,
+          "tokens_per_sec": 6.871247498332221,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 58574,
+          "tokens_per_sec": 6.572882166148803,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 89924,
+          "tokens_per_sec": 6.60557804368133,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 92501,
+          "tokens_per_sec": 6.551280526697008,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 59896,
+          "tokens_per_sec": 6.728329103779885,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 121576,
+          "tokens_per_sec": 6.317036257156018,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 69317,
+          "tokens_per_sec": 6.6794581415814305,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 114261,
+          "tokens_per_sec": 6.485152414209573,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 115201,
+          "tokens_per_sec": 6.475638232307012,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500-ngl24-ctx64k",
@@ -185,7 +885,182 @@
       "tokens_per_sec_mean": 6.41,
       "tokens_per_sec_p50": 6.39,
       "tokens_per_sec_p95": 6.88,
-      "tokens_per_sec_max": 6.9
+      "tokens_per_sec_max": 6.9,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 80477.67,
+          "duration_ms_p50": 99471.0,
+          "tokens_per_sec_mean": 5.99
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 68197.56,
+          "duration_ms_p50": 69604.0,
+          "tokens_per_sec_mean": 6.55
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 16514.0,
+          "duration_ms_p50": 16585.0,
+          "tokens_per_sec_mean": 6.53,
+          "tokens_per_sec_p50": 6.84
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 79436.25,
+          "duration_ms_p50": 81054.0,
+          "tokens_per_sec_mean": 6.43,
+          "tokens_per_sec_p50": 6.44
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 117852.5,
+          "duration_ms_p50": 124494.0,
+          "tokens_per_sec_mean": 6.25,
+          "tokens_per_sec_p50": 6.25
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1063.5,
+        "answer_chars_mean": 944.25
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 18535,
+          "tokens_per_sec": 5.557054221742649,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 18478,
+          "tokens_per_sec": 6.873038207598224,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 14692,
+          "tokens_per_sec": 6.806425265450585,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 14351,
+          "tokens_per_sec": 6.898473973939098,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 99471,
+          "tokens_per_sec": 6.2430256054528455,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 56166,
+          "tokens_per_sec": 6.445180358223837,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 92504,
+          "tokens_per_sec": 6.442964628556602,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 69604,
+          "tokens_per_sec": 6.5944485949083385,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 123427,
+          "tokens_per_sec": 6.165587756325601,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 90927,
+          "tokens_per_sec": 6.345749887272207,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 131495,
+          "tokens_per_sec": 6.319631925168257,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 125561,
+          "tokens_per_sec": 6.188227236164095,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "predator:llamacpp:qwen3:30b-a3b-iq2m-think500-ngl24-ctx96k",
@@ -197,7 +1072,182 @@
       "tokens_per_sec_mean": 6.08,
       "tokens_per_sec_p50": 6.44,
       "tokens_per_sec_p95": 6.68,
-      "tokens_per_sec_max": 6.69
+      "tokens_per_sec_max": 6.69,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 78350.33,
+          "duration_ms_p50": 72290.0,
+          "tokens_per_sec_mean": 4.93
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 66282.56,
+          "duration_ms_p50": 64420.0,
+          "tokens_per_sec_mean": 6.47
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 25171.0,
+          "duration_ms_p50": 25926.5,
+          "tokens_per_sec_mean": 5.49,
+          "tokens_per_sec_p50": 6.3
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 73270.5,
+          "duration_ms_p50": 68355.0,
+          "tokens_per_sec_mean": 6.39,
+          "tokens_per_sec_p50": 6.46
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 109457.0,
+          "duration_ms_p50": 117967.0,
+          "tokens_per_sec_mean": 6.37,
+          "tokens_per_sec_p50": 6.4
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1185.42,
+        "answer_chars_mean": 741.92
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 35465,
+          "tokens_per_sec": 2.7068941209643307,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 27111,
+          "tokens_per_sec": 6.1598613109070115,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 24742,
+          "tokens_per_sec": 6.668822245574327,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 13366,
+          "tokens_per_sec": 6.43423612150232,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 72290,
+          "tokens_per_sec": 5.97593028081339,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 92055,
+          "tokens_per_sec": 6.474390310140676,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 64317,
+          "tokens_per_sec": 6.436867391202949,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 64420,
+          "tokens_per_sec": 6.690468798509779,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 127296,
+          "tokens_per_sec": 6.1038838612368025,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 123105,
+          "tokens_per_sec": 6.344177734454328,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 74598,
+          "tokens_per_sec": 6.568540711547227,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 112829,
+          "tokens_per_sec": 6.45224188816705,
+          "error": null
+        }
+      ]
     }
   ],
   "n_calls_total": 90,
@@ -227,7 +1277,8 @@
   },
   "synthesis_doc": "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
   "synthesis_docs_all": [
-    "A3B_AND_CPU_OVERNIGHT_2026-05-05.md"
+    "A3B_AND_CPU_OVERNIGHT_2026-05-05.md",
+    "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md"
   ],
   "related_ids": [],
   "status": "complete",
@@ -244,6 +1295,181 @@
       "tokens_per_sec_p50": 5.31,
       "tokens_per_sec_p95": 6.79,
       "tokens_per_sec_max": 6.8,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 92828.67,
+          "duration_ms_p50": 110762.0,
+          "tokens_per_sec_mean": 5.4
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 83155.0,
+          "duration_ms_p50": 76258.0,
+          "tokens_per_sec_mean": 5.51
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 18907.5,
+          "duration_ms_p50": 19953.0,
+          "tokens_per_sec_mean": 6.04,
+          "tokens_per_sec_p50": 6.21
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 84750.25,
+          "duration_ms_p50": 78940.0,
+          "tokens_per_sec_mean": 5.3,
+          "tokens_per_sec_p50": 5.32
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 153062.5,
+          "duration_ms_p50": 153912.0,
+          "tokens_per_sec_mean": 5.11,
+          "tokens_per_sec_p50": 5.14
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1193.67,
+        "answer_chars_mean": 809.42
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 25689,
+          "tokens_per_sec": 5.644439254155475,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 10035,
+          "tokens_per_sec": 6.776283009466866,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 15585,
+          "tokens_per_sec": 6.801411613731151,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 24321,
+          "tokens_per_sec": 4.934007647711853,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 110762,
+          "tokens_per_sec": 5.29062313789928,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 76258,
+          "tokens_per_sec": 5.101104146450209,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 70359,
+          "tokens_per_sec": 5.344021376085505,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 81622,
+          "tokens_per_sec": 5.451961480973267,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 142035,
+          "tokens_per_sec": 5.252226563875102,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 150027,
+          "tokens_per_sec": 5.339038972984863,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 162391,
+          "tokens_per_sec": 5.024909015893738,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 157797,
+          "tokens_per_sec": 4.835326400375165,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -498,6 +1724,181 @@
       "tokens_per_sec_p50": 5.75,
       "tokens_per_sec_p95": 6.47,
       "tokens_per_sec_max": 6.7,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 65655.0,
+          "duration_ms_p50": 45721.0,
+          "tokens_per_sec_mean": 5.92
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 73856.11,
+          "duration_ms_p50": 59728.0,
+          "tokens_per_sec_mean": 5.75
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 20742.5,
+          "duration_ms_p50": 18111.0,
+          "tokens_per_sec_mean": 5.82,
+          "tokens_per_sec_p50": 5.83
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 66764.5,
+          "duration_ms_p50": 58541.0,
+          "tokens_per_sec_mean": 5.84,
+          "tokens_per_sec_p50": 5.76
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 127910.5,
+          "duration_ms_p50": 132742.5,
+          "tokens_per_sec_mean": 5.71,
+          "tokens_per_sec_p50": 5.72
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1209.5,
+        "answer_chars_mean": 618.75
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 13701,
+          "tokens_per_sec": 5.766002481570688,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 33047,
+          "tokens_per_sec": 4.932369050140709,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 15830,
+          "tokens_per_sec": 6.69614655716993,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 20392,
+          "tokens_per_sec": 5.884660651235779,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 45721,
+          "tokens_per_sec": 6.277203035804117,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 59728,
+          "tokens_per_sec": 5.575274578087329,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 57354,
+          "tokens_per_sec": 5.666562053213377,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 104255,
+          "tokens_per_sec": 5.85103831950506,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 137543,
+          "tokens_per_sec": 5.729117439637059,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 144293,
+          "tokens_per_sec": 5.516553124545196,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 101864,
+          "tokens_per_sec": 5.703683342495877,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 127942,
+          "tokens_per_sec": 5.893295399477889,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -752,6 +2153,181 @@
       "tokens_per_sec_p50": 5.13,
       "tokens_per_sec_p95": 5.97,
       "tokens_per_sec_max": 6.29,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 109523.67,
+          "duration_ms_p50": 118125.0,
+          "tokens_per_sec_mean": 4.11
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 92033.67,
+          "duration_ms_p50": 95486.0,
+          "tokens_per_sec_mean": 5.31
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 33574.75,
+          "duration_ms_p50": 31872.5,
+          "tokens_per_sec_mean": 4.73,
+          "tokens_per_sec_p50": 5.19
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 103544.75,
+          "duration_ms_p50": 105842.0,
+          "tokens_per_sec_mean": 5.19,
+          "tokens_per_sec_p50": 5.05
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 152099.0,
+          "duration_ms_p50": 150187.0,
+          "tokens_per_sec_mean": 5.11,
+          "tokens_per_sec_p50": 5.13
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1296.25,
+        "answer_chars_mean": 873.42
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 59744,
+          "tokens_per_sec": 2.259641135511516,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 10810,
+          "tokens_per_sec": 6.290471785383904,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 20002,
+          "tokens_per_sec": 5.049495050494951,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 43743,
+          "tokens_per_sec": 5.326566536360103,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 118125,
+          "tokens_per_sec": 4.960846560846561,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 116198,
+          "tokens_per_sec": 5.146388061756657,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 95486,
+          "tokens_per_sec": 4.932660285277422,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 84370,
+          "tokens_per_sec": 5.71293113665995,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 150702,
+          "tokens_per_sec": 5.122692465926132,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 148897,
+          "tokens_per_sec": 5.131063755481978,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 159125,
+          "tokens_per_sec": 4.788688138256088,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 149672,
+          "tokens_per_sec": 5.378427494788604,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -1006,6 +2582,181 @@
       "tokens_per_sec_p50": 6.59,
       "tokens_per_sec_p95": 6.89,
       "tokens_per_sec_max": 6.91,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 66671.33,
+          "duration_ms_p50": 58574.0,
+          "tokens_per_sec_mean": 6.36
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 65162.22,
+          "duration_ms_p50": 69317.0,
+          "tokens_per_sec_mean": 6.68
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 16306.0,
+          "duration_ms_p50": 15313.0,
+          "tokens_per_sec_mean": 6.71,
+          "tokens_per_sec_p50": 6.86
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 75223.75,
+          "duration_ms_p50": 74910.0,
+          "tokens_per_sec_mean": 6.61,
+          "tokens_per_sec_p50": 6.59
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 105088.75,
+          "duration_ms_p50": 114731.0,
+          "tokens_per_sec_mean": 6.49,
+          "tokens_per_sec_p50": 6.48
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1152.67,
+        "answer_chars_mean": 769.33
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 19864,
+          "tokens_per_sec": 6.192106322996375,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 14734,
+          "tokens_per_sec": 6.854893443735578,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 15636,
+          "tokens_per_sec": 6.907137375287798,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 14990,
+          "tokens_per_sec": 6.871247498332221,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 58574,
+          "tokens_per_sec": 6.572882166148803,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 89924,
+          "tokens_per_sec": 6.60557804368133,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 92501,
+          "tokens_per_sec": 6.551280526697008,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 59896,
+          "tokens_per_sec": 6.728329103779885,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 121576,
+          "tokens_per_sec": 6.317036257156018,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 69317,
+          "tokens_per_sec": 6.6794581415814305,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 114261,
+          "tokens_per_sec": 6.485152414209573,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 115201,
+          "tokens_per_sec": 6.475638232307012,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -1260,6 +3011,181 @@
       "tokens_per_sec_p50": 6.39,
       "tokens_per_sec_p95": 6.88,
       "tokens_per_sec_max": 6.9,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 80477.67,
+          "duration_ms_p50": 99471.0,
+          "tokens_per_sec_mean": 5.99
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 68197.56,
+          "duration_ms_p50": 69604.0,
+          "tokens_per_sec_mean": 6.55
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 16514.0,
+          "duration_ms_p50": 16585.0,
+          "tokens_per_sec_mean": 6.53,
+          "tokens_per_sec_p50": 6.84
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 79436.25,
+          "duration_ms_p50": 81054.0,
+          "tokens_per_sec_mean": 6.43,
+          "tokens_per_sec_p50": 6.44
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 117852.5,
+          "duration_ms_p50": 124494.0,
+          "tokens_per_sec_mean": 6.25,
+          "tokens_per_sec_p50": 6.25
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1063.5,
+        "answer_chars_mean": 944.25
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 18535,
+          "tokens_per_sec": 5.557054221742649,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 18478,
+          "tokens_per_sec": 6.873038207598224,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 14692,
+          "tokens_per_sec": 6.806425265450585,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 14351,
+          "tokens_per_sec": 6.898473973939098,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 99471,
+          "tokens_per_sec": 6.2430256054528455,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 56166,
+          "tokens_per_sec": 6.445180358223837,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 92504,
+          "tokens_per_sec": 6.442964628556602,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 69604,
+          "tokens_per_sec": 6.5944485949083385,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 123427,
+          "tokens_per_sec": 6.165587756325601,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 90927,
+          "tokens_per_sec": 6.345749887272207,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 131495,
+          "tokens_per_sec": 6.319631925168257,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 125561,
+          "tokens_per_sec": 6.188227236164095,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -1514,6 +3440,181 @@
       "tokens_per_sec_p50": 6.44,
       "tokens_per_sec_p95": 6.68,
       "tokens_per_sec_max": 6.69,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 3,
+          "duration_ms_mean": 78350.33,
+          "duration_ms_p50": 72290.0,
+          "tokens_per_sec_mean": 4.93
+        },
+        "warm": {
+          "n_calls": 9,
+          "duration_ms_mean": 66282.56,
+          "duration_ms_p50": 64420.0,
+          "tokens_per_sec_mean": 6.47
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 3,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        },
+        "hello": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 25171.0,
+          "duration_ms_p50": 25926.5,
+          "tokens_per_sec_mean": 5.49,
+          "tokens_per_sec_p50": 6.3
+        },
+        "P-MEDIUM": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 73270.5,
+          "duration_ms_p50": 68355.0,
+          "tokens_per_sec_mean": 6.39,
+          "tokens_per_sec_p50": 6.46
+        },
+        "P-HARD": {
+          "n_calls": 4,
+          "n_errors": 0,
+          "duration_ms_mean": 109457.0,
+          "duration_ms_p50": 117967.0,
+          "tokens_per_sec_mean": 6.37,
+          "tokens_per_sec_p50": 6.4
+        }
+      },
+      "chars_split": {
+        "has_thinking": true,
+        "reasoning_chars_mean": 1185.42,
+        "answer_chars_mean": 741.92
+      },
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 35465,
+          "tokens_per_sec": 2.7068941209643307,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 27111,
+          "tokens_per_sec": 6.1598613109070115,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 24742,
+          "tokens_per_sec": 6.668822245574327,
+          "error": null
+        },
+        {
+          "prompt_id": "hello",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 13366,
+          "tokens_per_sec": 6.43423612150232,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 72290,
+          "tokens_per_sec": 5.97593028081339,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 92055,
+          "tokens_per_sec": 6.474390310140676,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 64317,
+          "tokens_per_sec": 6.436867391202949,
+          "error": null
+        },
+        {
+          "prompt_id": "P-MEDIUM",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 64420,
+          "tokens_per_sec": 6.690468798509779,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 0,
+          "phase": "cold",
+          "duration_ms": 127296,
+          "tokens_per_sec": 6.1038838612368025,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 1,
+          "phase": "warm",
+          "duration_ms": 123105,
+          "tokens_per_sec": 6.344177734454328,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 2,
+          "phase": "warm",
+          "duration_ms": 74598,
+          "tokens_per_sec": 6.568540711547227,
+          "error": null
+        },
+        {
+          "prompt_id": "P-HARD",
+          "run_idx": 3,
+          "phase": "warm",
+          "duration_ms": 112829,
+          "tokens_per_sec": 6.45224188816705,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -1807,5 +3908,5 @@
     },
     "methodology_notes": "Sloba 2026-05-05: 'max tokens should be bigger than reasoning budget'. Prior bench had hello max_tokens=256 < reasoning_budget=500 \u2192 content_chars=0. Bumped to 512/1024/2048 so reasoning + answer both fit."
   },
-  "packaged_at": "2026-05-06T08:04:27Z"
+  "packaged_at": "2026-05-06T12:28:24Z"
 }

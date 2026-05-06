@@ -312,7 +312,50 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 2,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 2,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "5q",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:35b-a3b-uncensored-iq1m",
@@ -324,7 +367,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:35b-a3b-iq2s",
@@ -336,7 +414,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:9b-q6k",
@@ -348,7 +461,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:9b-q4km",
@@ -360,7 +508,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:2b",
@@ -372,7 +555,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:0.8b",
@@ -384,7 +602,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3.5:9b",
@@ -396,7 +649,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen2.5-coder:14b",
@@ -408,7 +696,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": "TimeoutError('timed out')"
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen2.5-coder:3b",
@@ -420,7 +743,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3:14b",
@@ -432,7 +790,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": "TimeoutError('timed out')"
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3:8b",
@@ -444,7 +837,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": "TimeoutError('timed out')"
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen3:4b",
@@ -456,7 +884,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen2.5:3b",
@@ -468,7 +931,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen2.5-coder:1.5b",
@@ -480,7 +978,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     },
     {
       "cell_id": "pavilion:weeyuga:qwen2.5-coder:0.5b",
@@ -492,7 +1025,42 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     }
   ],
   "n_calls_total": 17,
@@ -533,6 +1101,7 @@
   "synthesis_doc": "PAVILION_WEEYUGA_v1.md",
   "synthesis_docs_all": [
     "PAVILION_WEEYUGA_v1.md",
+    "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md",
     "PAVILION_LLAMACPP_VS_OLLAMA_v0_INCOMPLETE.md"
   ],
   "related_ids": [],
@@ -550,6 +1119,49 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 2,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 2,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "5q",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -623,6 +1235,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -662,6 +1309,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -701,6 +1383,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -740,6 +1457,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -779,6 +1531,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -818,6 +1605,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -857,6 +1679,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -896,6 +1753,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": "TimeoutError('timed out')"
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -935,6 +1827,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -974,6 +1901,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": "TimeoutError('timed out')"
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -1013,6 +1975,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": "TimeoutError('timed out')"
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -1052,6 +2049,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -1091,6 +2123,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -1130,6 +2197,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -1169,6 +2271,41 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": {
+        "cold": {
+          "n_calls": 1,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        },
+        "warm": {
+          "n_calls": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null
+        }
+      },
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 1,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": 0,
+          "phase": "hello",
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "call",
@@ -1243,5 +2380,5 @@
     "env_inference_route": null,
     "env_llamacpp_url": null
   },
-  "packaged_at": "2026-05-06T08:04:27Z"
+  "packaged_at": "2026-05-06T12:28:24Z"
 }

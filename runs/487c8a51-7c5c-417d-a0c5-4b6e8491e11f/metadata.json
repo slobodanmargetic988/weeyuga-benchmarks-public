@@ -3,7 +3,7 @@
   "title": "Predator Qwen rerun",
   "date": "2026-05-04",
   "started_at": "2026-05-04T21:24:10Z",
-  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
+  "git_sha": "3ff8bd1808a1df00426d9b447559c774e4704c39",
   "hardware": "pavilion",
   "hardware_label": "Pavilion \u00b7 HP laptop \u00b7 GTX 1050 4 GB \u00b7 16 GB RAM \u00b7 i7-9750H",
   "engine": "llamacpp",
@@ -24,7 +24,7 @@
   "janie_blurb_status": "pending",
   "caveat": null,
   "caveat_severity": null,
-  "methodology_ref": "HARNESS#pavilion-a3b-1",
+  "methodology_ref": "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06",
   "methodology_deviations_md": null,
   "results_table": [
     {
@@ -55,7 +55,11 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": null,
+      "per_prompt": null,
+      "chars_split": null,
+      "timeline": []
     }
   ],
   "n_calls_total": 0,
@@ -78,8 +82,10 @@
     "metadata": "/data/487c8a51-7c5c-417d-a0c5-4b6e8491e11f/metadata.json",
     "gitea_dir": "https://git.weeyuga.com/slobodanmargetic988/weeyuga-benchmarks-public/src/branch/main/runs/487c8a51-7c5c-417d-a0c5-4b6e8491e11f/"
   },
-  "synthesis_doc": null,
-  "synthesis_docs_all": [],
+  "synthesis_doc": "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md",
+  "synthesis_docs_all": [
+    "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md"
+  ],
   "related_ids": [],
   "status": "meta-only",
   "visibility": "draft",
@@ -95,6 +101,10 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": null,
+      "per_prompt": null,
+      "chars_split": null,
+      "timeline": [],
       "calls": []
     }
   ],
@@ -119,5 +129,5 @@
       }
     }
   },
-  "packaged_at": "2026-05-06T08:04:27Z"
+  "packaged_at": "2026-05-06T12:28:24Z"
 }

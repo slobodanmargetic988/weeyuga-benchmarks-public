@@ -3,7 +3,7 @@
   "title": "predator-a3b-1 \u2014 qwen3 on predator",
   "date": "2026-05-04",
   "started_at": "2026-05-04T18:50:19Z",
-  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
+  "git_sha": "3ff8bd1808a1df00426d9b447559c774e4704c39",
   "hardware": "predator",
   "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
   "engine": "llamacpp",
@@ -23,7 +23,7 @@
   "janie_blurb_status": "pending",
   "caveat": null,
   "caveat_severity": null,
-  "methodology_ref": "HARNESS#predator-a3b-1",
+  "methodology_ref": "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06",
   "methodology_deviations_md": null,
   "results_table": [
     {
@@ -54,7 +54,37 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": null,
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 2,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ]
     }
   ],
   "n_calls_total": 2,
@@ -68,8 +98,8 @@
     ],
     "data_url": "/data/fe4fa289-67a9-48e8-8a80-d5d88c875208/run.jsonl"
   },
-  "site_grade": "archive-only",
-  "site_grade_reason": "no documented method (no synthesis doc and no run.md)",
+  "site_grade": "standard",
+  "site_grade_reason": null,
   "raw_data_urls": {
     "jsonl": "/data/fe4fa289-67a9-48e8-8a80-d5d88c875208/run.jsonl",
     "log": "/data/fe4fa289-67a9-48e8-8a80-d5d88c875208/run.log",
@@ -77,8 +107,10 @@
     "metadata": "/data/fe4fa289-67a9-48e8-8a80-d5d88c875208/metadata.json",
     "gitea_dir": "https://git.weeyuga.com/slobodanmargetic988/weeyuga-benchmarks-public/src/branch/main/runs/fe4fa289-67a9-48e8-8a80-d5d88c875208/"
   },
-  "synthesis_doc": null,
-  "synthesis_docs_all": [],
+  "synthesis_doc": "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md",
+  "synthesis_docs_all": [
+    "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md"
+  ],
   "related_ids": [],
   "status": "complete",
   "visibility": "draft",
@@ -94,6 +126,36 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": null,
+      "per_prompt": {
+        "unknown": {
+          "n_calls": 2,
+          "n_errors": 0,
+          "duration_ms_mean": null,
+          "duration_ms_p50": null,
+          "tokens_per_sec_mean": null,
+          "tokens_per_sec_p50": null
+        }
+      },
+      "chars_split": null,
+      "timeline": [
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        },
+        {
+          "prompt_id": null,
+          "run_idx": null,
+          "phase": null,
+          "duration_ms": null,
+          "tokens_per_sec": null,
+          "error": null
+        }
+      ],
       "calls": [
         {
           "type": "vram_snapshot",
@@ -129,5 +191,5 @@
       }
     }
   },
-  "packaged_at": "2026-05-06T08:04:27Z"
+  "packaged_at": "2026-05-06T12:28:24Z"
 }

@@ -3,7 +3,7 @@
   "title": "vps50-gemma-e4b-1 \u2014 gemma on vps50",
   "date": "2026-05-04",
   "started_at": "2026-05-04T23:53:09Z",
-  "git_sha": "f06800254dfd046e154c94f663fb7f9f66c79ae3",
+  "git_sha": "3ff8bd1808a1df00426d9b447559c774e4704c39",
   "hardware": "vps50",
   "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
   "engine": "llamacpp",
@@ -22,7 +22,7 @@
   "janie_blurb_status": "pending",
   "caveat": null,
   "caveat_severity": null,
-  "methodology_ref": "HARNESS#vps50-gemma-e4b-1",
+  "methodology_ref": "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06",
   "methodology_deviations_md": null,
   "results_table": [
     {
@@ -53,7 +53,11 @@
       "tokens_per_sec_mean": null,
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
-      "tokens_per_sec_max": null
+      "tokens_per_sec_max": null,
+      "cold_warm_split": null,
+      "per_prompt": null,
+      "chars_split": null,
+      "timeline": []
     }
   ],
   "n_calls_total": 0,
@@ -76,8 +80,10 @@
     "metadata": "/data/b54c61c0-b6b8-44ac-bc3e-a515df0f0499/metadata.json",
     "gitea_dir": "https://git.weeyuga.com/slobodanmargetic988/weeyuga-benchmarks-public/src/branch/main/runs/b54c61c0-b6b8-44ac-bc3e-a515df0f0499/"
   },
-  "synthesis_doc": null,
-  "synthesis_docs_all": [],
+  "synthesis_doc": "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md",
+  "synthesis_docs_all": [
+    "SITE_DATA_AUDIT_AND_MIGRATION_PLAN_2026-05-06.md"
+  ],
   "related_ids": [],
   "status": "meta-only",
   "visibility": "draft",
@@ -93,6 +99,10 @@
       "tokens_per_sec_p50": null,
       "tokens_per_sec_p95": null,
       "tokens_per_sec_max": null,
+      "cold_warm_split": null,
+      "per_prompt": null,
+      "chars_split": null,
+      "timeline": [],
       "calls": []
     }
   ],
@@ -112,5 +122,5 @@
     "ngl": 0,
     "ctx": 32768
   },
-  "packaged_at": "2026-05-06T08:04:27Z"
+  "packaged_at": "2026-05-06T12:28:24Z"
 }
