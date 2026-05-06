@@ -1,0 +1,23 @@
+# Enables the "Sponsor" button on the GitHub repo page.
+#
+# `github` lights up the GitHub Sponsors button — requires Sloba's
+# GitHub Sponsors profile to be active at https://github.com/sponsors/slobodanmargetic988
+# (one-time enrollment, separate from this repo).
+#
+# `custom` lets you point at any external sponsorship URL too — e.g. a
+# Stripe Checkout, Buy Me A Coffee, or a Weeyuga-hosted donations page.
+# Add or remove platforms as you go; YAML keys are case-sensitive.
+
+github: [slobodanmargetic988]
+
+# When you have an active sponsorship URL elsewhere, uncomment + edit:
+# custom: ["https://weeyuga.com/sponsor"]
+
+# Other supported platforms (add as needed; comment with key=value):
+# patreon: <username>
+# open_collective: <project>
+# ko_fi: <username>
+# tidelift: <platform>/<package>
+# liberapay: <username>
+# issuehunt: <username>
+# polar: <username>
