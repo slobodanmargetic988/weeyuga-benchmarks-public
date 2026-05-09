@@ -1,0 +1,29 @@
+{
+  "schema_version": "hardware-1.0",
+  "device_tag": "gtx-1060-6gb",
+  "manufacturer_model": "Acer Predator G5-793 (gaming laptop, mid-2017)",
+  "os": {"name": "Windows", "version": "10", "kernel": "10.0.19045"},
+  "cpu": {
+    "name": "Intel Core i7-7700HQ",
+    "cores": 4,
+    "threads": 8,
+    "max_ghz": 3.8,
+    "arch": "x86_64",
+    "isa": ["SSE4.2", "AVX", "AVX2"]
+  },
+  "memory_gb_total": 28,
+  "memory_gb_available_at_run_start": 21.0,
+  "gpu": [
+    {
+      "name": "NVIDIA GeForce GTX 1060 (mobile, 6 GB)",
+      "kind": "discrete",
+      "vram_gb": 6,
+      "driver": "NVIDIA 566.x",
+      "compute_cap": "6.1"
+    }
+  ],
+  "storage": {"kind": "ssd", "free_gb_at_run_start": 637},
+  "thermal_or_power_notes": "On AC power; supervisor-managed services running concurrently (gemma-4 E4B llama-server on 11437, ollama on 11434, weeyuga serve on 11435) but idle during the bench window. Test llama-server on 11439.",
+  "network_used_for_model_fetch": "WireGuard 10.8.0.7 mesh + residential 100mbps internet for HF download (only used to pull GGUFs to D: before the bench; not on the timing path)",
+  "container_or_vm": null
+}
