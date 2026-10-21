@@ -1,0 +1,211 @@
+{
+  "id": "pf-img100-01-t5-s42",
+  "label": "Fox crossing a forest creek",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 42,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.\n\nBuild a convincing moment rather than a posed animal portrait. The fox looks toward its next foothold, with its nose angled a little downward and its ears tracking forward. The tail counterbalances the step and passes behind the rear legs, without merging into them. Keep all visible joints and toes connected in plausible positions. Its fur changes naturally from orange along the back to darker lower legs, while the pale cheek remains distinct from the throat. Include one slender reed crossing the foreground near the lower edge, away from the face. A curled copper leaf floats downstream beside a small wake; a second leaf rests partly underwater against a stone. Their scale should agree with the animal. Reflected tree trunks break into irregular fragments where the current bends, while the quieter water near the bank gives softer, longer reflections. A mossy log recedes diagonally on the far side, guiding attention back toward the fox without cutting through its silhouette. Preserve a photographic range of textures: coarse bark, spongy moss, smooth wet rock, and fine fur. Use restrained saturation and subtle atmospheric separation, with enough shadow detail to inspect the legs. The overall image should feel like a patient wildlife photographer caught one careful step in an undisturbed forest. Render a horizontal composition suitable for viewing the complete animal and its immediate environment.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.\n\nBuild a convincing moment rather than a posed animal portrait. The fox looks toward its next foothold, with its nose angled a little downward and its ears tracking forward. The tail counterbalances the step and passes behind the rear legs, without merging into them. Keep all visible joints and toes connected in plausible positions. Its fur changes naturally from orange along the back to darker lower legs, while the pale cheek remains distinct from the throat. Include one slender reed crossing the foreground near the lower edge, away from the face. A curled copper leaf floats downstream beside a small wake; a second leaf rests partly underwater against a stone. Their scale should agree with the animal. Reflected tree trunks break into irregular fragments where the current bends, while the quieter water near the bank gives softer, longer reflections. A mossy log recedes diagonally on the far side, guiding attention back toward the fox without cutting through its silhouette. Preserve a photographic range of textures: coarse bark, spongy moss, smooth wet rock, and fine fur. Use restrained saturation and subtle atmospheric separation, with enough shadow detail to inspect the legs. The overall image should feel like a patient wildlife photographer caught one careful step in an undisturbed forest. Render a horizontal composition suitable for viewing the complete animal and its immediate environment.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.\n\nBuild a convincing moment rather than a posed animal portrait. The fox looks toward its next foothold, with its nose angled a little downward and its ears tracking forward. The tail counterbalances the step and passes behind the rear legs, without merging into them. Keep all visible joints and toes connected in plausible positions. Its fur changes naturally from orange along the back to darker lower legs, while the pale cheek remains distinct from the throat. Include one slender reed crossing the foreground near the lower edge, away from the face. A curled copper leaf floats downstream beside a small wake; a second leaf rests partly underwater against a stone. Their scale should agree with the animal. Reflected tree trunks break into irregular fragments where the current bends, while the quieter water near the bank gives softer, longer reflections. A mossy log recedes diagonally on the far side, guiding attention back toward the fox without cutting through its silhouette. Preserve a photographic range of textures: coarse bark, spongy moss, smooth wet rock, and fine fur. Use restrained saturation and subtle atmospheric separation, with enough shadow detail to inspect the legs. The overall image should feel like a patient wildlife photographer caught one careful step in an undisturbed forest. Render a horizontal composition suitable for viewing the complete animal and its immediate environment.",
+    "scene_id": "fox-creek",
+    "scene_title": "Fox crossing a forest creek",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 439,
+    "requested_traits": [
+      "Recognizable red fox",
+      "Lifted front paw over shallow water",
+      "Autumn woodland",
+      "Eye level wildlife photograph",
+      "Plausible ears, muzzle, tail and legs",
+      "Wet fur and water reflections",
+      "Readable stepping contact and ripples",
+      "Depth from foreground bank to distant trees",
+      "Coherent limb connections and tail placement",
+      "Distinct bark, moss, rock and fur",
+      "Floating leaf has consistent scale"
+    ],
+    "prompt_case_id": "pf-img100-01-t5",
+    "arm": "first"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 99.673211,
+    "comfy_server_seconds": 97.733,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "positive_encoding_observer_seconds": 53.59399999998277
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": false,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 50,
+    "inflight_sample_count": 49,
+    "minimum_ram_available_bytes": 7773249536,
+    "minimum_commit_available_bytes": 19361423360,
+    "minimum_system_drive_free_bytes": 20279472128,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-01-t5-s42.png",
+      "mime_type": "image/png",
+      "size_bytes": 552538,
+      "sha256": "a391cabbff6837a961a6c903a3d3fb3551525e0e7d27c513cc038a61323022ee",
+      "source_sha256": "2f5e928f32dcd7d5550f0e9608a3a61ba861e72f5198a7803fa9b61edcd3592f",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "3d2a963620e760bea598f515eb3d30927cb812c363cc27015e29719a1ec31f11",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "3a63487adeb22afbc977c7f4874ad7d5409c752dd13261dd871f72e06865e422",
+        "text_characters": 2793,
+        "text_utf8_bytes": 2793,
+        "text_words": 450,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              560
+            ],
+            "total_padded_token_slots": 560
+          }
+        },
+        "tokenization_seconds": 0.061999999976251274,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            560,
+            20480
+          ]
+        ],
+        "encoding_seconds": 53.59399999998277,
+        "recorded_at": "2026-10-21T00:43:21.335326+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": false,
+    "token_probe_may_be_reused_from_cached_encoding": false,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-01-t5-s42.json",
+  "workflow_sha256": "1df2ea3eff67a6aa66efb15db8f2e2355765c5841643eeb368456153772da23d",
+  "source_workflow_canonical_sha256": "9282a1a7f74fbe85564788f8931e25446f12ad281e00d83ae4ec97a580f3fbcd"
+}

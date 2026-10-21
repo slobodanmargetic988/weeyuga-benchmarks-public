@@ -1,0 +1,47 @@
+{
+  "id": "yue2-cpu-cancelled",
+  "label": "YuE2 · cancelled CPU semanticgeneration probe",
+  "group": "yue2-cpu-probe",
+  "kind": "audio",
+  "model_id": "yue2",
+  "model": "Comfy-Org/YuE2:int8-convrot",
+  "seed": 42,
+  "status": "cancelled",
+  "accepted_result": false,
+  "prompt": "Gentle acoustic folk, warm vocals, soft guitar and piano, relaxed morning atmosphere.",
+  "prompt_details": {
+    "actual_positive_text": "Create one music clip from the supplied musical style description.\n\nSource generation_brief:\nGentle acoustic folk, warm vocals, soft guitar and piano, relaxed morning atmosphere.",
+    "lyrics": "[Verse]\nMorning sunlight fills the room\nLittle flowers start to bloom\n[Chorus]\nTake a breath and start again\nLet the daylight wander in"
+  },
+  "parameters": {
+    "max_duration_seconds": 15,
+    "nar_steps": 32,
+    "semantic_execution": "CPU"
+  },
+  "timing": {
+    "factory_trace_seconds": 698.101266,
+    "last_observer_elapsed_seconds": 834.844,
+    "stages_seconds": {},
+    "limits": "Closedcancelledattempttrace(11:35:19.587812–11:46:57.689078UTC), not completedmusicgenerationtime. Last native observer834.844s continued aftertraceclosure."
+  },
+  "cache": {
+    "second_request_submitted": false
+  },
+  "resources": {
+    "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+  },
+  "verification": {
+    "full_decode": false,
+    "checksum": false,
+    "acknowledged": false,
+    "trace_attachment": false,
+    "native_experiment": true,
+    "quality_scope": "No audio output."
+  },
+  "findings": [
+    "Cancelled incompleteCPUprobe at observed47/375 semantic tokens. Later successfulGPUAR pair is separate. Expected lease_lost after intentionalcancellation is not evidence of a freshnetworkfailure."
+  ],
+  "media": [],
+  "workflow_path": "workflows/yue2-cpu-cancelled.json",
+  "workflow_sha256": "d55b45fe9f441376981c34ff1890e3956cb945cd72c19a6a430df379cb4235fc"
+}

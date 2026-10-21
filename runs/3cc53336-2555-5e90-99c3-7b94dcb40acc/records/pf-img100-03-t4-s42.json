@@ -1,0 +1,207 @@
+{
+  "id": "pf-img100-03-t4-s42",
+  "label": "A botanical library with a spiral stair",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 42,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.\n\nShow the interior from a broad doorway at ground level. A glazed roof admits afternoon light, climbing vines soften the upper rail, and two empty desks invite quiet reading.\n\nThe staircase rises from the center toward a circular mezzanine. Each tread connects to its central support, and the handrail follows the same spiral. Warm oak shelves hold books in varied muted colors. Broad leaves catch translucent green highlights near the roof. Make the stone floor slightly worn and matte, with soft shadows that reveal the library structure without becoming harsh decorative stripes.\n\nCreate a clear route from the doorway to the stair and from the stair onto the mezzanine. The desks sit on opposite sides of that route, each with a simple chair, closed book, and small reading lamp. Bookcases follow the walls and stop at a consistent height beneath the upper gallery. Use visible vertical supports so the mezzanine appears structurally plausible. Glass roof panels form a restrained grid with matching perspective. A tall potted fern near the right foreground establishes scale, while a distant arched opening leads to another quiet room. Avoid shelves that terminate inside columns or stair treads that merge into the railing.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.\n\nShow the interior from a broad doorway at ground level. A glazed roof admits afternoon light, climbing vines soften the upper rail, and two empty desks invite quiet reading.\n\nThe staircase rises from the center toward a circular mezzanine. Each tread connects to its central support, and the handrail follows the same spiral. Warm oak shelves hold books in varied muted colors. Broad leaves catch translucent green highlights near the roof. Make the stone floor slightly worn and matte, with soft shadows that reveal the library structure without becoming harsh decorative stripes.\n\nCreate a clear route from the doorway to the stair and from the stair onto the mezzanine. The desks sit on opposite sides of that route, each with a simple chair, closed book, and small reading lamp. Bookcases follow the walls and stop at a consistent height beneath the upper gallery. Use visible vertical supports so the mezzanine appears structurally plausible. Glass roof panels form a restrained grid with matching perspective. A tall potted fern near the right foreground establishes scale, while a distant arched opening leads to another quiet room. Avoid shelves that terminate inside columns or stair treads that merge into the railing.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.\n\nShow the interior from a broad doorway at ground level. A glazed roof admits afternoon light, climbing vines soften the upper rail, and two empty desks invite quiet reading.\n\nThe staircase rises from the center toward a circular mezzanine. Each tread connects to its central support, and the handrail follows the same spiral. Warm oak shelves hold books in varied muted colors. Broad leaves catch translucent green highlights near the roof. Make the stone floor slightly worn and matte, with soft shadows that reveal the library structure without becoming harsh decorative stripes.\n\nCreate a clear route from the doorway to the stair and from the stair onto the mezzanine. The desks sit on opposite sides of that route, each with a simple chair, closed book, and small reading lamp. Bookcases follow the walls and stop at a consistent height beneath the upper gallery. Use visible vertical supports so the mezzanine appears structurally plausible. Glass roof panels form a restrained grid with matching perspective. A tall potted fern near the right foreground establishes scale, while a distant arched opening leads to another quiet room. Avoid shelves that terminate inside columns or stair treads that merge into the railing.",
+    "scene_id": "botanical-library",
+    "scene_title": "A botanical library with a spiral stair",
+    "tier": 4,
+    "tier_name": "elaborate",
+    "word_count": 214,
+    "requested_traits": [
+      "Library, plants and spiral staircase",
+      "Doorway viewpoint",
+      "Glazed roof and two desks",
+      "Continuous stair rail and connected treads",
+      "Oak and matte stone",
+      "Navigable circulation",
+      "Mezzanine supported by columns"
+    ],
+    "prompt_case_id": "pf-img100-03-t4",
+    "arm": "first"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 81.696329,
+    "comfy_server_seconds": 78.656,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "positive_encoding_observer_seconds": 38.32799999997951
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": false,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 41,
+    "inflight_sample_count": 40,
+    "minimum_ram_available_bytes": 8009494528,
+    "minimum_commit_available_bytes": 19412590592,
+    "minimum_system_drive_free_bytes": 20279992320,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-03-t4-s42.png",
+      "mime_type": "image/png",
+      "size_bytes": 544873,
+      "sha256": "a3adb9f82f156192b2fa89c29feb4e6519380041a6482df5046b7f042819e6a9",
+      "source_sha256": "3c19b3f75dbd59f3992a4a2dfc5b6a296c957f08ed69c1276aadde01031c1da7",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "a92fa6765eb8be863a4ff6b20bdef81e1f12e4ec8238ce7d51cd42cd276ab572",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "cfe9dd8bd0219fd5672a80ad1bec2537d76ea5aaf8aa6dbb74c63273a01ec741",
+        "text_characters": 1431,
+        "text_utf8_bytes": 1431,
+        "text_words": 225,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              320
+            ],
+            "total_padded_token_slots": 320
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            320,
+            20480
+          ]
+        ],
+        "encoding_seconds": 38.32799999997951,
+        "recorded_at": "2026-10-21T00:22:33.596339+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": false,
+    "token_probe_may_be_reused_from_cached_encoding": false,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-03-t4-s42.json",
+  "workflow_sha256": "8365bb5f4116c64274843ed67a160677595395e0c95836f6fc66469226e2962a",
+  "source_workflow_canonical_sha256": "73d12cd0a34bc4c12901cc2fcfac1939070bcd3c210b500e6f7503eb5d7653b3"
+}

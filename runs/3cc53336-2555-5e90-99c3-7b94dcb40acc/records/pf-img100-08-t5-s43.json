@@ -1,0 +1,210 @@
+{
+  "id": "pf-img100-08-t5-s43",
+  "label": "Night Garden jazz poster",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "Design a midnight blue jazz poster titled NIGHT GARDEN, featuring three musicians surrounded by stylized leaves.\n\nUse original geometric illustration with a warm cream title and coral accents. Show a trumpet player, upright bassist, and drummer. Place the title at the top and the performers across the lower half.\n\nThe exact headline is NIGHT GARDEN in large uppercase letters. Under it, set the smaller line LIVE JAZZ. Keep both phrases clearly separated from the instruments and foliage. Use flat screen printed shapes with a slight grain texture, strong negative space, and a limited palette of midnight blue, cream, coral, and muted green. The three musicians are anonymous invented figures with simplified faces and distinct poses.\n\nArrange the trumpet player on the left, facing inward; the bassist in the center, holding an upright bass vertically; and the drummer on the right, seated behind a compact kit. Instruments must remain recognizable even in the geometric style. Leaf shapes curve around the outer edges and stop before the headline. The poster has a narrow cream border and a small centered circle near the bottom containing a simple leaf symbol. Align the typography on a clear central axis, with the main title spanning two lines if necessary. Maintain enough contrast for comfortable reading, and reserve breathing room around every letter rather than filling the entire page with decoration.\n\nTreat this as a finished cultural poster with deliberate hierarchy and controlled printing texture. NIGHT GARDEN should be the largest element, followed by the three musician silhouettes and then LIVE JAZZ. Do not add dates, venues, sponsor marks, or any other words. The headline can use a sturdy condensed serif style with modest variations in letter width, but each letter should have a clean interior shape and remain legible. Give the trumpet a flared bell aimed toward the center and attach it naturally to the musician’s hands and mouth. The upright bass has one continuous neck, a curved body, bridge, and four suggested strings; the bassist’s bow or plucking hand should not cut through the instrument. The drummer holds two separate sticks above a snare and one cymbal, with a small kick drum visible below. Their simplified limbs should remain intentional and connected. Use coral for a few instrument highlights and clothing panels, while cream defines faces, hands, and select leaf edges. Keep green leaves visually subordinate to the performers. Apply grain as a fine variation inside printed shapes, without eroding letterforms or adding random scratches across faces. A few slight registration offsets can suggest traditional printing, but the title should stay crisp. The result should work as a single portrait oriented sheet, balancing lively music energy with a calm nocturnal botanical identity.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nDesign a midnight blue jazz poster titled NIGHT GARDEN, featuring three musicians surrounded by stylized leaves.\n\nUse original geometric illustration with a warm cream title and coral accents. Show a trumpet player, upright bassist, and drummer. Place the title at the top and the performers across the lower half.\n\nThe exact headline is NIGHT GARDEN in large uppercase letters. Under it, set the smaller line LIVE JAZZ. Keep both phrases clearly separated from the instruments and foliage. Use flat screen printed shapes with a slight grain texture, strong negative space, and a limited palette of midnight blue, cream, coral, and muted green. The three musicians are anonymous invented figures with simplified faces and distinct poses.\n\nArrange the trumpet player on the left, facing inward; the bassist in the center, holding an upright bass vertically; and the drummer on the right, seated behind a compact kit. Instruments must remain recognizable even in the geometric style. Leaf shapes curve around the outer edges and stop before the headline. The poster has a narrow cream border and a small centered circle near the bottom containing a simple leaf symbol. Align the typography on a clear central axis, with the main title spanning two lines if necessary. Maintain enough contrast for comfortable reading, and reserve breathing room around every letter rather than filling the entire page with decoration.\n\nTreat this as a finished cultural poster with deliberate hierarchy and controlled printing texture. NIGHT GARDEN should be the largest element, followed by the three musician silhouettes and then LIVE JAZZ. Do not add dates, venues, sponsor marks, or any other words. The headline can use a sturdy condensed serif style with modest variations in letter width, but each letter should have a clean interior shape and remain legible. Give the trumpet a flared bell aimed toward the center and attach it naturally to the musician’s hands and mouth. The upright bass has one continuous neck, a curved body, bridge, and four suggested strings; the bassist’s bow or plucking hand should not cut through the instrument. The drummer holds two separate sticks above a snare and one cymbal, with a small kick drum visible below. Their simplified limbs should remain intentional and connected. Use coral for a few instrument highlights and clothing panels, while cream defines faces, hands, and select leaf edges. Keep green leaves visually subordinate to the performers. Apply grain as a fine variation inside printed shapes, without eroding letterforms or adding random scratches across faces. A few slight registration offsets can suggest traditional printing, but the title should stay crisp. The result should work as a single portrait oriented sheet, balancing lively music energy with a calm nocturnal botanical identity.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nDesign a midnight blue jazz poster titled NIGHT GARDEN, featuring three musicians surrounded by stylized leaves.\n\nUse original geometric illustration with a warm cream title and coral accents. Show a trumpet player, upright bassist, and drummer. Place the title at the top and the performers across the lower half.\n\nThe exact headline is NIGHT GARDEN in large uppercase letters. Under it, set the smaller line LIVE JAZZ. Keep both phrases clearly separated from the instruments and foliage. Use flat screen printed shapes with a slight grain texture, strong negative space, and a limited palette of midnight blue, cream, coral, and muted green. The three musicians are anonymous invented figures with simplified faces and distinct poses.\n\nArrange the trumpet player on the left, facing inward; the bassist in the center, holding an upright bass vertically; and the drummer on the right, seated behind a compact kit. Instruments must remain recognizable even in the geometric style. Leaf shapes curve around the outer edges and stop before the headline. The poster has a narrow cream border and a small centered circle near the bottom containing a simple leaf symbol. Align the typography on a clear central axis, with the main title spanning two lines if necessary. Maintain enough contrast for comfortable reading, and reserve breathing room around every letter rather than filling the entire page with decoration.\n\nTreat this as a finished cultural poster with deliberate hierarchy and controlled printing texture. NIGHT GARDEN should be the largest element, followed by the three musician silhouettes and then LIVE JAZZ. Do not add dates, venues, sponsor marks, or any other words. The headline can use a sturdy condensed serif style with modest variations in letter width, but each letter should have a clean interior shape and remain legible. Give the trumpet a flared bell aimed toward the center and attach it naturally to the musician’s hands and mouth. The upright bass has one continuous neck, a curved body, bridge, and four suggested strings; the bassist’s bow or plucking hand should not cut through the instrument. The drummer holds two separate sticks above a snare and one cymbal, with a small kick drum visible below. Their simplified limbs should remain intentional and connected. Use coral for a few instrument highlights and clothing panels, while cream defines faces, hands, and select leaf edges. Keep green leaves visually subordinate to the performers. Apply grain as a fine variation inside printed shapes, without eroding letterforms or adding random scratches across faces. A few slight registration offsets can suggest traditional printing, but the title should stay crisp. The result should work as a single portrait oriented sheet, balancing lively music energy with a calm nocturnal botanical identity.",
+    "scene_id": "night-garden-poster",
+    "scene_title": "Night Garden jazz poster",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 447,
+    "requested_traits": [
+      "Headline NIGHT GARDEN",
+      "Three jazz musicians and leaves",
+      "Trumpet, bass and drums",
+      "Cream title on midnight blue",
+      "Exact secondary text LIVE JAZZ",
+      "Limited screen print palette",
+      "Readable type hierarchy",
+      "Recognizable separate instruments",
+      "No extra words or sponsor marks",
+      "Hands connect to instruments",
+      "Grain does not damage lettering"
+    ],
+    "prompt_case_id": "pf-img100-08-t5",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 45.411395,
+    "comfy_server_seconds": 44.261,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 24,
+    "inflight_sample_count": 23,
+    "minimum_ram_available_bytes": 8211214336,
+    "minimum_commit_available_bytes": 19360567296,
+    "minimum_system_drive_free_bytes": 20276584448,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-08-t5-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 504260,
+      "sha256": "be26c9bdf28b88322a03a97646c46744a9cd018c13af73ed947e7925e86fa24f",
+      "source_sha256": "f3fd6f26793bf93aa42854ec3debb278305ab88fd68ab6082ed83ba3a36a0349",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "e10510cc30bf709f28044effa9c016e2d96f9604295a0b3a318d7f9154835d7b",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "663b061450c847d546b7e9dd0018532a6789b9fa0bd86974f80f617994950344",
+        "text_characters": 2918,
+        "text_utf8_bytes": 2922,
+        "text_words": 458,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              560
+            ],
+            "total_padded_token_slots": 560
+          }
+        },
+        "tokenization_seconds": 0.01600000000325963,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            560,
+            20480
+          ]
+        ],
+        "encoding_seconds": 53.01500000001397,
+        "recorded_at": "2026-10-21T01:01:40.371921+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-08-t5-s43.json",
+  "workflow_sha256": "9f3e1743ca3c3a9887b4c996a96354b6628e28bacb5a7349fcafc552a800c392",
+  "source_workflow_canonical_sha256": "7b9edd686311fcebd062dc4f602a5774f44517b133a0f987b55097238646d197"
+}

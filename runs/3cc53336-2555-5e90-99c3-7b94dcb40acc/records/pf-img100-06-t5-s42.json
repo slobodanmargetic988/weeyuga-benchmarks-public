@@ -1,0 +1,210 @@
+{
+  "id": "pf-img100-06-t5-s42",
+  "label": "A miniature woodland mushroom market",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 42,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A tiny woodland market gathers beneath red mushrooms, where clothed mice trade berries beside a miniature stall.\n\nPaint a friendly storybook scene in opaque gouache. Three mice wear simple aprons and carry woven baskets. Oversized fern fronds frame the market, and a mossy root supports the stall.\n\nThe largest mushroom acts as a canopy, with its red cap and cream spots clearly above the stall. A smaller mushroom stands behind the mice. Arrange blackberries, acorns, and little wrapped parcels on the counter. Fur, fabric, bark, and painted mushroom gills should remain distinct. Use warm scattered sunlight with cool green shadows, and leave gentle brush texture visible in the background rather than smoothing every mark.\n\nGive each mouse a clear role and silhouette: one stands behind the counter, one offers a berry from its basket, and one waits on a small wooden stepping stone. Their paws should connect naturally to the objects they hold, with no extra limbs. Keep the basket weave simple enough to read at miniature scale. A shallow puddle beside the root reflects part of the mushroom cap, while two pebbles provide a believable path through the moss. Place the stall left of center, leaving the right side for the waiting customer and the curve of the path. The mood is bustling but peaceful, with no crowd hiding the main interaction.\n\nLet the illustration tell one small everyday story through spatial relationships. The shopkeeper leans slightly forward to receive the offered berry, while the waiting mouse looks toward a neat stack of acorns. The offered berry is large enough to be a meaningful object at their scale, yet still fits between two small paws. Clothing should be practical and simple: a blue apron for the shopkeeper, a rust scarf for the customer, and a pale green vest for the waiting mouse. Each has two round ears, a pointed muzzle, and a thin tail that follows a separate readable path behind its body. Avoid merging tails into roots or basket handles. The mushroom canopy attaches to a solid central stem behind the counter, leaving enough headroom for the mice. Its underside has radiating pale gills, suggested with economical brushwork. Use a few dewdrops along the fern edges, some tiny clover leaves near the path, and a curled dry leaf tucked against the root. These details should reinforce the scale rather than compete for attention. Paint the nearer moss with small broken strokes and the distant woodland as broader washes, keeping the central exchange crisp. A soft patch of gold light falls on the berry and the counter, linking the two interacting characters. The composition should remain legible as a storybook spread, with tactile painted surfaces, warm personalities, and a coherent miniature world.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA tiny woodland market gathers beneath red mushrooms, where clothed mice trade berries beside a miniature stall.\n\nPaint a friendly storybook scene in opaque gouache. Three mice wear simple aprons and carry woven baskets. Oversized fern fronds frame the market, and a mossy root supports the stall.\n\nThe largest mushroom acts as a canopy, with its red cap and cream spots clearly above the stall. A smaller mushroom stands behind the mice. Arrange blackberries, acorns, and little wrapped parcels on the counter. Fur, fabric, bark, and painted mushroom gills should remain distinct. Use warm scattered sunlight with cool green shadows, and leave gentle brush texture visible in the background rather than smoothing every mark.\n\nGive each mouse a clear role and silhouette: one stands behind the counter, one offers a berry from its basket, and one waits on a small wooden stepping stone. Their paws should connect naturally to the objects they hold, with no extra limbs. Keep the basket weave simple enough to read at miniature scale. A shallow puddle beside the root reflects part of the mushroom cap, while two pebbles provide a believable path through the moss. Place the stall left of center, leaving the right side for the waiting customer and the curve of the path. The mood is bustling but peaceful, with no crowd hiding the main interaction.\n\nLet the illustration tell one small everyday story through spatial relationships. The shopkeeper leans slightly forward to receive the offered berry, while the waiting mouse looks toward a neat stack of acorns. The offered berry is large enough to be a meaningful object at their scale, yet still fits between two small paws. Clothing should be practical and simple: a blue apron for the shopkeeper, a rust scarf for the customer, and a pale green vest for the waiting mouse. Each has two round ears, a pointed muzzle, and a thin tail that follows a separate readable path behind its body. Avoid merging tails into roots or basket handles. The mushroom canopy attaches to a solid central stem behind the counter, leaving enough headroom for the mice. Its underside has radiating pale gills, suggested with economical brushwork. Use a few dewdrops along the fern edges, some tiny clover leaves near the path, and a curled dry leaf tucked against the root. These details should reinforce the scale rather than compete for attention. Paint the nearer moss with small broken strokes and the distant woodland as broader washes, keeping the central exchange crisp. A soft patch of gold light falls on the berry and the counter, linking the two interacting characters. The composition should remain legible as a storybook spread, with tactile painted surfaces, warm personalities, and a coherent miniature world.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA tiny woodland market gathers beneath red mushrooms, where clothed mice trade berries beside a miniature stall.\n\nPaint a friendly storybook scene in opaque gouache. Three mice wear simple aprons and carry woven baskets. Oversized fern fronds frame the market, and a mossy root supports the stall.\n\nThe largest mushroom acts as a canopy, with its red cap and cream spots clearly above the stall. A smaller mushroom stands behind the mice. Arrange blackberries, acorns, and little wrapped parcels on the counter. Fur, fabric, bark, and painted mushroom gills should remain distinct. Use warm scattered sunlight with cool green shadows, and leave gentle brush texture visible in the background rather than smoothing every mark.\n\nGive each mouse a clear role and silhouette: one stands behind the counter, one offers a berry from its basket, and one waits on a small wooden stepping stone. Their paws should connect naturally to the objects they hold, with no extra limbs. Keep the basket weave simple enough to read at miniature scale. A shallow puddle beside the root reflects part of the mushroom cap, while two pebbles provide a believable path through the moss. Place the stall left of center, leaving the right side for the waiting customer and the curve of the path. The mood is bustling but peaceful, with no crowd hiding the main interaction.\n\nLet the illustration tell one small everyday story through spatial relationships. The shopkeeper leans slightly forward to receive the offered berry, while the waiting mouse looks toward a neat stack of acorns. The offered berry is large enough to be a meaningful object at their scale, yet still fits between two small paws. Clothing should be practical and simple: a blue apron for the shopkeeper, a rust scarf for the customer, and a pale green vest for the waiting mouse. Each has two round ears, a pointed muzzle, and a thin tail that follows a separate readable path behind its body. Avoid merging tails into roots or basket handles. The mushroom canopy attaches to a solid central stem behind the counter, leaving enough headroom for the mice. Its underside has radiating pale gills, suggested with economical brushwork. Use a few dewdrops along the fern edges, some tiny clover leaves near the path, and a curled dry leaf tucked against the root. These details should reinforce the scale rather than compete for attention. Paint the nearer moss with small broken strokes and the distant woodland as broader washes, keeping the central exchange crisp. A soft patch of gold light falls on the berry and the counter, linking the two interacting characters. The composition should remain legible as a storybook spread, with tactile painted surfaces, warm personalities, and a coherent miniature world.",
+    "scene_id": "mushroom-market",
+    "scene_title": "A miniature woodland mushroom market",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 453,
+    "requested_traits": [
+      "Clothed mice and mushroom market",
+      "Exactly three mice",
+      "Gouache and woven baskets",
+      "Red canopy cap and visible gills",
+      "Berries and acorns on counter",
+      "Three distinct character roles",
+      "Paws hold objects plausibly",
+      "Separate tails, roots and handles",
+      "Readable berry exchange",
+      "Consistent miniature scale"
+    ],
+    "prompt_case_id": "pf-img100-06-t5",
+    "arm": "first"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 102.809605,
+    "comfy_server_seconds": 101.049,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "positive_encoding_observer_seconds": 56.29700000002049
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": false,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 51,
+    "inflight_sample_count": 50,
+    "minimum_ram_available_bytes": 7727296512,
+    "minimum_commit_available_bytes": 18751074304,
+    "minimum_system_drive_free_bytes": 20275945472,
+    "maximum_sampled_device_gpu_used_mib": 2435
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-06-t5-s42.png",
+      "mime_type": "image/png",
+      "size_bytes": 550398,
+      "sha256": "08865bf86f1856bfec5b77bf43702c1e3fe255254a8af2f005054e426065871b",
+      "source_sha256": "6319da1a0e23ac07ae1ee1ebab6e4552bf08debd93be2ec6653892c2ea492dd1",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "0f89f2da05d3275298c2c0ce8f1d4e1f658575d75257cc536f8faf42d1b06cbe",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "b1e443fd6b4eb9bb6e424d36a45922e34949fc88a045829c9fdbc41418cbabd2",
+        "text_characters": 2840,
+        "text_utf8_bytes": 2840,
+        "text_words": 464,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              640
+            ],
+            "total_padded_token_slots": 640
+          }
+        },
+        "tokenization_seconds": 0.01600000000325963,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            640,
+            20480
+          ]
+        ],
+        "encoding_seconds": 56.29700000002049,
+        "recorded_at": "2026-10-21T00:58:38.504562+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": false,
+    "token_probe_may_be_reused_from_cached_encoding": false,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-06-t5-s42.json",
+  "workflow_sha256": "f605d02cabb52b01adfce3b16e5d1a1a67be429037ed263fb52e5a6f3bf57c7e",
+  "source_workflow_canonical_sha256": "d80675eff974426c03800f2cd7e5c7bc5c5916739728fa116856494fbd80a275"
+}

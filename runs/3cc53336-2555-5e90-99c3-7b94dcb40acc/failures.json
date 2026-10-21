@@ -1,0 +1,370 @@
+[
+  {
+    "id": "wan-failure-01",
+    "label": "Wan2.1 T2V 1.3B · cancelled",
+    "group": "wan21-small-v1",
+    "kind": "video",
+    "model_id": "wan",
+    "model": "Wan-AI/Wan2.1-T2V-1.3B",
+    "seed": 43,
+    "status": "cancelled",
+    "accepted_result": false,
+    "prompt": null,
+    "prompt_details": {
+      "last_known_brief_description": "A blue ceramic fox figurine on a desk beside a plant, with requested camera movement.",
+      "exact_request_text_verified": false,
+      "source": "Retained baseline discussion/approved template; exact submitted manifest not available in the local evidence projection."
+    },
+    "parameters": {
+      "width": 512,
+      "height": 320,
+      "frames": 81,
+      "fps": 16,
+      "template": "wan21-13b-text-v1",
+      "steps": 20,
+      "cfg": 5,
+      "sampler": "uni_pc",
+      "scheduler": "simple",
+      "math": "FP32",
+      "generator_storage": "BF16 source checkpoint",
+      "placement": "low-VRAM generator, CPU encoder and decoder"
+    },
+    "timing": {
+      "factory_trace_seconds": null,
+      "stages_seconds": {},
+      "limits": "No completed output or completed duration; completed stage observations do not establish delivered video."
+    },
+    "cache": {
+      "immediate_warm_claim": false
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": false,
+      "quality_scope": "No accepted media."
+    },
+    "findings": [
+      "User cancelled the slow FP32 baseline repeat and requested Q8 next."
+    ],
+    "media": []
+  },
+  {
+    "id": "ltx-failure-01",
+    "label": "LTX-Video 2B 0.9.8 distilled Q8_0 · cancelled",
+    "group": "ltxv2b-q8-text-v1",
+    "kind": "video",
+    "model_id": "ltx",
+    "model": "Lightricks/LTX-Video:2B-0.9.8-distilled-Q8_0",
+    "seed": 42,
+    "status": "cancelled",
+    "accepted_result": false,
+    "prompt": "A realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous five-second shot, no cuts, no text.",
+    "prompt_details": {
+      "source": "Saved submitted-run ledger."
+    },
+    "parameters": {
+      "width": 512,
+      "height": 320,
+      "frames": 121,
+      "fps": 24,
+      "template": "ltxv2b-q8-text-v1",
+      "steps": 8,
+      "cfg": 1,
+      "sampler": "euler",
+      "sigmas": "1.0,0.9937,0.9875,0.9812,0.975,0.9094,0.725,0.4219,0.0",
+      "math": "FP32"
+    },
+    "timing": {
+      "factory_trace_seconds": null,
+      "stages_seconds": {
+        "generation_stage_seconds": 79.98499999998603,
+        "decoder_stage_seconds": 46.48399999999674,
+        "text_encoder": 44.578
+      },
+      "limits": "No completed output or completed duration; completed stage observations do not establish delivered video."
+    },
+    "cache": {
+      "immediate_warm_claim": null
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": false,
+      "quality_scope": "No accepted media."
+    },
+    "findings": [
+      "system drive free below6GiB; overlappingCPUCogloaderpreflight also active; avoid overlapping setup in retry"
+    ],
+    "media": []
+  },
+  {
+    "id": "ltx-failure-02",
+    "label": "LTX-Video 2B 0.9.8 distilled Q8_0 · cancelled",
+    "group": "ltxv2b-q8-text-v2",
+    "kind": "video",
+    "model_id": "ltx",
+    "model": "Lightricks/LTX-Video:2B-0.9.8-distilled-Q8_0",
+    "seed": 42,
+    "status": "cancelled",
+    "accepted_result": false,
+    "prompt": "A realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous five-second shot, no cuts, no text.",
+    "prompt_details": {
+      "source": "Saved submitted-run ledger."
+    },
+    "parameters": {
+      "width": 512,
+      "height": 320,
+      "frames": 121,
+      "fps": 24,
+      "template": "ltxv2b-q8-text-v1",
+      "steps": 8,
+      "cfg": 1,
+      "sampler": "euler",
+      "sigmas": "1.0,0.9937,0.9875,0.9812,0.975,0.9094,0.725,0.4219,0.0",
+      "math": "FP32"
+    },
+    "timing": {
+      "factory_trace_seconds": null,
+      "stages_seconds": {
+        "generation_stage_seconds": 79.71900000004098,
+        "decoder_stage_seconds": 44.46899999998277,
+        "text_encoder": 34.719
+      },
+      "limits": "No completed output or completed duration; completed stage observations do not establish delivered video."
+    },
+    "cache": {
+      "immediate_warm_claim": null
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": false,
+      "quality_scope": "No accepted media."
+    },
+    "findings": [
+      "C drive free below6GiB again, without CPU preflight overlap; D scratch and Windows paging capacity configured afterward"
+    ],
+    "media": []
+  },
+  {
+    "id": "cog-failure-01",
+    "label": "CogVideoX 2B local Q8_0 · failed",
+    "group": "cogvideox2b-q8-text-v1",
+    "kind": "video",
+    "model_id": "cog",
+    "model": "zai-org/CogVideoX-2b:Q8_0",
+    "seed": 42,
+    "status": "failed",
+    "accepted_result": false,
+    "prompt": "A realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous six-second shot, no cuts, no text.",
+    "prompt_details": {
+      "source": "Saved submitted-run ledger."
+    },
+    "parameters": {
+      "width": 512,
+      "height": 320,
+      "frames": 49,
+      "fps": 8,
+      "template": "cogvideox2b-q8-text-v1",
+      "steps": 30,
+      "cfg": 6,
+      "attention": "native split-attention allocation path"
+    },
+    "timing": {
+      "factory_trace_seconds": null,
+      "stages_seconds": {},
+      "limits": "No completed output or completed duration; completed stage observations do not establish delivered video."
+    },
+    "cache": {
+      "immediate_warm_claim": null
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": false,
+      "quality_scope": "No accepted media."
+    },
+    "findings": [
+      "native split-attention CUDA OOM allocating8.16GiB; no result",
+      "Requested8.16GiB attention allocation exceeded availableGPU memory; no result saved."
+    ],
+    "media": []
+  },
+  {
+    "id": "h3-legacy-failure",
+    "label": "MiniMax H3 · legacy loader failure",
+    "group": "h3-legacy",
+    "kind": "video",
+    "model_id": "h3",
+    "model": "Comfy-Org/MiniMax-H3:W6A8",
+    "seed": 42,
+    "status": "failed",
+    "accepted_result": false,
+    "prompt": "A small red ceramic fox figurine sits on a pale wooden desk beside a green potted plant against a plain cream wall. The camera slowly arcs from left to right around the figurine. Soft morning light enters from the left, with subtle room ambience. Realistic ceramic texture, smooth continuous camera movement, no text.",
+    "prompt_details": {
+      "actual_positive_text": "Create one video clip from the supplied scene description.\n\nSource generation_brief:\nA small red ceramic fox figurine sits on a pale wooden desk beside a green potted plant against a plain cream wall. The camera slowly arcs from left to right around the figurine. Soft morning light enters from the left, with subtle room ambience. Realistic ceramic texture, smooth continuous camera movement, no text."
+    },
+    "parameters": {
+      "width": 384,
+      "height": 256,
+      "frames": 124,
+      "fps": 24,
+      "steps": 20,
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "generator_storage": "W6A8",
+      "text_encoder": "Qwen3VL32B INT8ConvRot CPU",
+      "video_decoder": "INT8ConvRot CPU",
+      "audio_decoder": "FP32 CPU",
+      "math": "FP32",
+      "memory_mode": "legacy"
+    },
+    "timing": {
+      "factory_trace_seconds": 5.234758,
+      "stages_seconds": {},
+      "limits": "Legacy5.234758s is failedattempt trace, not generation time. Dynamic completiontime unknown because cancelled."
+    },
+    "cache": {
+      "second_request_submitted": false
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": true,
+      "quality_scope": "No generated video/audio output."
+    },
+    "findings": [
+      "WindowsOSerror1455(pagingfile too small) while legacy CLIPLoader opened encoder; zero media outputs."
+    ],
+    "media": [],
+    "workflow_path": "workflows/h3-legacy-failure.json",
+    "workflow_sha256": "5c7fd74009dedf7cb5dc21d0a58b9f7ccf81c8bb08d27134601299659c3034a3"
+  },
+  {
+    "id": "h3-dynamic-failure",
+    "label": "MiniMax H3 · dynamic cancelled",
+    "group": "h3-dynamic",
+    "kind": "video",
+    "model_id": "h3",
+    "model": "Comfy-Org/MiniMax-H3:W6A8",
+    "seed": 42,
+    "status": "cancelled",
+    "accepted_result": false,
+    "prompt": "A small red ceramic fox figurine sits on a pale wooden desk beside a green potted plant against a plain cream wall. The camera slowly arcs from left to right around the figurine. Soft morning light enters from the left, with subtle room ambience. Realistic ceramic texture, smooth continuous camera movement, no text.",
+    "prompt_details": {
+      "actual_positive_text": "Create one video clip from the supplied scene description.\n\nSource generation_brief:\nA small red ceramic fox figurine sits on a pale wooden desk beside a green potted plant against a plain cream wall. The camera slowly arcs from left to right around the figurine. Soft morning light enters from the left, with subtle room ambience. Realistic ceramic texture, smooth continuous camera movement, no text."
+    },
+    "parameters": {
+      "width": 384,
+      "height": 256,
+      "frames": 124,
+      "fps": 24,
+      "steps": 20,
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "generator_storage": "W6A8",
+      "text_encoder": "Qwen3VL32B INT8ConvRot CPU",
+      "video_decoder": "INT8ConvRot CPU",
+      "audio_decoder": "FP32 CPU",
+      "math": "FP32",
+      "memory_mode": "dynamic"
+    },
+    "timing": {
+      "factory_trace_seconds": null,
+      "stages_seconds": {},
+      "limits": "Legacy5.234758s is failedattempt trace, not generation time. Dynamic completiontime unknown because cancelled."
+    },
+    "cache": {
+      "second_request_submitted": false
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": false,
+      "quality_scope": "No generated video/audio output."
+    },
+    "findings": [
+      "Dynamic loader passed prior failure point, but user aborted during slow sampling because anticipated runtime was impractical. No output, no secondrequest."
+    ],
+    "media": [],
+    "workflow_path": "workflows/h3-dynamic-failure.json",
+    "workflow_sha256": "5c7fd74009dedf7cb5dc21d0a58b9f7ccf81c8bb08d27134601299659c3034a3"
+  },
+  {
+    "id": "yue2-cpu-cancelled",
+    "label": "YuE2 · cancelled CPU semanticgeneration probe",
+    "group": "yue2-cpu-probe",
+    "kind": "audio",
+    "model_id": "yue2",
+    "model": "Comfy-Org/YuE2:int8-convrot",
+    "seed": 42,
+    "status": "cancelled",
+    "accepted_result": false,
+    "prompt": "Gentle acoustic folk, warm vocals, soft guitar and piano, relaxed morning atmosphere.",
+    "prompt_details": {
+      "actual_positive_text": "Create one music clip from the supplied musical style description.\n\nSource generation_brief:\nGentle acoustic folk, warm vocals, soft guitar and piano, relaxed morning atmosphere.",
+      "lyrics": "[Verse]\nMorning sunlight fills the room\nLittle flowers start to bloom\n[Chorus]\nTake a breath and start again\nLet the daylight wander in"
+    },
+    "parameters": {
+      "max_duration_seconds": 15,
+      "nar_steps": 32,
+      "semantic_execution": "CPU"
+    },
+    "timing": {
+      "factory_trace_seconds": 698.101266,
+      "last_observer_elapsed_seconds": 834.844,
+      "stages_seconds": {},
+      "limits": "Closedcancelledattempttrace(11:35:19.587812–11:46:57.689078UTC), not completedmusicgenerationtime. Last native observer834.844s continued aftertraceclosure."
+    },
+    "cache": {
+      "second_request_submitted": false
+    },
+    "resources": {
+      "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+    },
+    "verification": {
+      "full_decode": false,
+      "checksum": false,
+      "acknowledged": false,
+      "trace_attachment": false,
+      "native_experiment": true,
+      "quality_scope": "No audio output."
+    },
+    "findings": [
+      "Cancelled incompleteCPUprobe at observed47/375 semantic tokens. Later successfulGPUAR pair is separate. Expected lease_lost after intentionalcancellation is not evidence of a freshnetworkfailure."
+    ],
+    "media": [],
+    "workflow_path": "workflows/yue2-cpu-cancelled.json",
+    "workflow_sha256": "d55b45fe9f441376981c34ff1890e3956cb945cd72c19a6a430df379cb4235fc"
+  }
+]

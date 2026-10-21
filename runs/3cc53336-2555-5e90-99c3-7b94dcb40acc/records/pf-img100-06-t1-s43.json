@@ -1,0 +1,200 @@
+{
+  "id": "pf-img100-06-t1-s43",
+  "label": "A miniature woodland mushroom market",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A tiny woodland market gathers beneath red mushrooms, where clothed mice trade berries beside a miniature stall.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA tiny woodland market gathers beneath red mushrooms, where clothed mice trade berries beside a miniature stall.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA tiny woodland market gathers beneath red mushrooms, where clothed mice trade berries beside a miniature stall.",
+    "scene_id": "mushroom-market",
+    "scene_title": "A miniature woodland mushroom market",
+    "tier": 1,
+    "tier_name": "minimal",
+    "word_count": 17,
+    "requested_traits": [
+      "Clothed mice and mushroom market"
+    ],
+    "prompt_case_id": "pf-img100-06-t1",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 39.273643,
+    "comfy_server_seconds": 36.896,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 21,
+    "inflight_sample_count": 20,
+    "minimum_ram_available_bytes": 7809662976,
+    "minimum_commit_available_bytes": 19475763200,
+    "minimum_system_drive_free_bytes": 20250824704,
+    "maximum_sampled_device_gpu_used_mib": 1873
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails depict recognizable requested scene families.",
+    "No colored-noise, blank or error-text output observed in these50thumbnails.",
+    "Different prompt tiers and seeds visibly change compositions and style.",
+    "Some poster samples contain extra or malformed lettering; exact lettering and fine anatomy need full-resolution review."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-06-t1-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 503486,
+      "sha256": "2539e8cb8d8ee547611c749759dc13bd444f864c460ae7d9b9743c1b43d8a044",
+      "source_sha256": "b06e2a0db35dab2f4d2b4c1d6d563259feed3e7ad29687638fd774c36a295b5a",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "43c59d1c5f3518e907be7ece44427d518c1f3c8755aa53cd1ce36ee1c1e17a29",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "0494c9388fb96aa5441d6a69c2b5cd6766d3e233ad92cb03d3f6570b11d97b27",
+        "text_characters": 197,
+        "text_utf8_bytes": 197,
+        "text_words": 28,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.01600000000325963,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 28.06199999997625,
+        "recorded_at": "2026-10-20T23:14:25.549238+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-06-t1-s43.json",
+  "workflow_sha256": "ed0eb2c0c565ad3429ace95fcbd96d5cb638a4c961ad5a99de81e6d680b2a962",
+  "source_workflow_canonical_sha256": "657b6dee395fddac52e6ea749683d66bbbbe89edacacbf65c29a46f519620e56"
+}

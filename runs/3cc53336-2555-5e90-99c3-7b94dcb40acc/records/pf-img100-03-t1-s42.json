@@ -1,0 +1,201 @@
+{
+  "id": "pf-img100-03-t1-s42",
+  "label": "A botanical library with a spiral stair",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 42,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.",
+    "scene_id": "botanical-library",
+    "scene_title": "A botanical library with a spiral stair",
+    "tier": 1,
+    "tier_name": "minimal",
+    "word_count": 17,
+    "requested_traits": [
+      "Library, plants and spiral staircase"
+    ],
+    "prompt_case_id": "pf-img100-03-t1",
+    "arm": "first"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 66.634658,
+    "comfy_server_seconds": 64.767,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "positive_encoding_observer_seconds": 27.73399999999674
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": false,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 34,
+    "inflight_sample_count": 33,
+    "minimum_ram_available_bytes": 7279087616,
+    "minimum_commit_available_bytes": 19514003456,
+    "minimum_system_drive_free_bytes": 20253745152,
+    "maximum_sampled_device_gpu_used_mib": 1727
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails depict recognizable requested scene families.",
+    "No colored-noise, blank or error-text output observed in these50thumbnails.",
+    "Different prompt tiers and seeds visibly change compositions and style.",
+    "Some poster samples contain extra or malformed lettering; exact lettering and fine anatomy need full-resolution review."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-03-t1-s42.png",
+      "mime_type": "image/png",
+      "size_bytes": 583757,
+      "sha256": "f81df06cabf652c8d82a2df2777f05e57240c80b8db7bcc30d60ab507beaf820",
+      "source_sha256": "5e715567c3e1f5a4ae0b9ea25c11eba96207d2516cc2a3f1771d6373642db215",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "0ed24d25b356c35227bdfc2eb30956d6e0e73240ebbcf3004d77a22c3f824b14",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "f3fcb13bdc568afee5c16235f6d6ef9999b4ec28b9aabe26527bcc13ce4d5ef9",
+        "text_characters": 201,
+        "text_utf8_bytes": 201,
+        "text_words": 28,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 27.73399999999674,
+        "recorded_at": "2026-10-20T23:07:12.035322+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": false,
+    "token_probe_may_be_reused_from_cached_encoding": false,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-03-t1-s42.json",
+  "workflow_sha256": "df842b7f64af75ed37c864c6789b63cc2f7f2cf5cccfc6f7380f6fa311bf5933",
+  "source_workflow_canonical_sha256": "9cc497aa94cc35ea62c758e90ec2e5256f2a9a53bc92cd72b04d40bcfae239d1"
+}

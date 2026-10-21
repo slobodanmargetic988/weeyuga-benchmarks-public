@@ -1,0 +1,202 @@
+{
+  "id": "pf-img100-05-t2-s43",
+  "label": "A greenhouse on the moon",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.",
+    "scene_id": "lunar-greenhouse",
+    "scene_title": "A greenhouse on the moon",
+    "tier": 2,
+    "tier_name": "short",
+    "word_count": 46,
+    "requested_traits": [
+      "Lunar greenhouse with visible crops",
+      "One rover",
+      "Earth above gray mountains"
+    ],
+    "prompt_case_id": "pf-img100-05-t2",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 39.320333,
+    "comfy_server_seconds": 37.041,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 21,
+    "inflight_sample_count": 20,
+    "minimum_ram_available_bytes": 8253620224,
+    "minimum_commit_available_bytes": 19803389952,
+    "minimum_system_drive_free_bytes": 20284641280,
+    "maximum_sampled_device_gpu_used_mib": 1895
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails depict recognizable requested scene families.",
+    "No colored-noise, blank or error-text output observed in these50thumbnails.",
+    "Different prompt tiers and seeds visibly change compositions and style.",
+    "Some poster samples contain extra or malformed lettering; exact lettering and fine anatomy need full-resolution review."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-05-t2-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 435178,
+      "sha256": "b88067882a5645f862ccf7f0c9f61fe03d967faab0b9b20d9a236ee7951b30dd",
+      "source_sha256": "b4201f04a5dcdb2831c3f717806732da623dc6425d33a2e40ffbbf9e4bb35793",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "5331bf2f19c1a800872040c8b1d7d5965baf1c67e74784fce0657ee757779091",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "c4b089456609ec0f845bc234f0f01f6d5999c1bec0d70331fd2370530f8144f9",
+        "text_characters": 367,
+        "text_utf8_bytes": 367,
+        "text_words": 57,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 28.125,
+        "recorded_at": "2026-10-20T23:36:46.116104+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-05-t2-s43.json",
+  "workflow_sha256": "5a887229d45496dd6c18c08c21f57b03b93a4186098c932f2ffabc8eec3baa3d",
+  "source_workflow_canonical_sha256": "54da53bec048b073d401c0d0ba34b24ef162bc8b7347a93435d88a9156d83598"
+}

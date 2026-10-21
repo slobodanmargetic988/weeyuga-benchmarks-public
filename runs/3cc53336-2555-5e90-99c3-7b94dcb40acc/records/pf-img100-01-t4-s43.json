@@ -1,0 +1,207 @@
+{
+  "id": "pf-img100-01-t4-s43",
+  "label": "Fox crossing a forest creek",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.",
+    "scene_id": "fox-creek",
+    "scene_title": "Fox crossing a forest creek",
+    "tier": 4,
+    "tier_name": "elaborate",
+    "word_count": 217,
+    "requested_traits": [
+      "Recognizable red fox",
+      "Lifted front paw over shallow water",
+      "Autumn woodland",
+      "Eye level wildlife photograph",
+      "Plausible ears, muzzle, tail and legs",
+      "Wet fur and water reflections",
+      "Readable stepping contact and ripples",
+      "Depth from foreground bank to distant trees"
+    ],
+    "prompt_case_id": "pf-img100-01-t4",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 42.349654,
+    "comfy_server_seconds": 40.46,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 22,
+    "inflight_sample_count": 21,
+    "minimum_ram_available_bytes": 7749070848,
+    "minimum_commit_available_bytes": 19360882688,
+    "minimum_system_drive_free_bytes": 20281266176,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-01-t4-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 528972,
+      "sha256": "2fb4ab887090b381ac0dbe8c2d7b53fcfb1f3efe702ecc7074459a4e6ea844e0",
+      "source_sha256": "9e8f0cd5d5dbddaabb25582f3a7ed883d0038a4382ebc5d3001ca290f2487510",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "de18cacfe5440d961190514d9a6270ebcaf1d4d960ba60765fcb3aa6523a74a8",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "722b1a6ce9e51714db62c34a45c25d53d5f2e2cbcd58f86b81d0a3163684c4fc",
+        "text_characters": 1376,
+        "text_utf8_bytes": 1376,
+        "text_words": 228,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              320
+            ],
+            "total_padded_token_slots": 320
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            320,
+            20480
+          ]
+        ],
+        "encoding_seconds": 37.73399999999674,
+        "recorded_at": "2026-10-21T00:17:22.163741+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-01-t4-s43.json",
+  "workflow_sha256": "40c851bffaab0347ec646d06b7f7ac58cdaac3b45d1f3bdcb844ce776573289b",
+  "source_workflow_canonical_sha256": "e027681f72650150aa6dd2114d55e796200fbf9482585b90f64b30dea19db6cb"
+}

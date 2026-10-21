@@ -1,0 +1,54 @@
+{
+  "id": "wan-failure-01",
+  "label": "Wan2.1 T2V 1.3B · cancelled",
+  "group": "wan21-small-v1",
+  "kind": "video",
+  "model_id": "wan",
+  "model": "Wan-AI/Wan2.1-T2V-1.3B",
+  "seed": 43,
+  "status": "cancelled",
+  "accepted_result": false,
+  "prompt": null,
+  "prompt_details": {
+    "last_known_brief_description": "A blue ceramic fox figurine on a desk beside a plant, with requested camera movement.",
+    "exact_request_text_verified": false,
+    "source": "Retained baseline discussion/approved template; exact submitted manifest not available in the local evidence projection."
+  },
+  "parameters": {
+    "width": 512,
+    "height": 320,
+    "frames": 81,
+    "fps": 16,
+    "template": "wan21-13b-text-v1",
+    "steps": 20,
+    "cfg": 5,
+    "sampler": "uni_pc",
+    "scheduler": "simple",
+    "math": "FP32",
+    "generator_storage": "BF16 source checkpoint",
+    "placement": "low-VRAM generator, CPU encoder and decoder"
+  },
+  "timing": {
+    "factory_trace_seconds": null,
+    "stages_seconds": {},
+    "limits": "No completed output or completed duration; completed stage observations do not establish delivered video."
+  },
+  "cache": {
+    "immediate_warm_claim": false
+  },
+  "resources": {
+    "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+  },
+  "verification": {
+    "full_decode": false,
+    "checksum": false,
+    "acknowledged": false,
+    "trace_attachment": false,
+    "native_experiment": false,
+    "quality_scope": "No accepted media."
+  },
+  "findings": [
+    "User cancelled the slow FP32 baseline repeat and requested Q8 next."
+  ],
+  "media": []
+}

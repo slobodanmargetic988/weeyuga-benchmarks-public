@@ -1,0 +1,210 @@
+{
+  "id": "pf-img100-02-t5-s43",
+  "label": "Tea poured beside a rainy window",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A ceramic teapot pours amber tea into a glass cup beside a rain streaked kitchen window.\n\nCompose a close still life with the pot entering from the upper left and the cup resting on a linen cloth. Outside, a softly blurred garden appears through gray morning rain.\n\nThe stream of tea connects the spout to the liquid surface inside the cup. Give the glass a thin rim, transparent handle, and believable thickness along its base. The teapot has a warm ivory glaze with a few tiny speckles. Soft window light reveals the weave of the cloth, and a narrow reflection traces the glass. Place a small lemon wedge behind the cup, partly out of focus.\n\nUse a modest wooden kitchen table rather than a seamless studio background. The cup sits near the lower right third, leaving enough space above it to read the entire pouring arc. Tea creates a small circular disturbance and a few delicate bubbles where it lands. Keep the cup handle clearly separate from the teapot and the background window frame. A single folded corner of linen exposes the table grain beneath it. Water droplets cling to the exterior window, with gravity consistent downward streaks. Let the garden dissolve into cool greens while the tea and cream ceramic remain the warm visual focus. Preserve realistic object sizes throughout.\n\nConcentrate on how different surfaces respond to one broad source of daylight. The ceramic body should carry a wide soft highlight, the glass should show narrow bright edges and subtle refraction, and the tea should deepen in color where the liquid is thicker. Objects seen through the cup should shift slightly rather than disappear. Steam rises in two faint irregular wisps and fades before it reaches the pot; it should not resemble heavy smoke. The cup is only partly full, leaving visible space below the rim for the incoming tea. Keep the pouring stream continuous and narrow enough to come naturally from the spout, without impossible sideways branches. The pot may be supported outside the frame, so no detached or ambiguous hand is required. Add a teaspoon resting diagonally behind the cup, its bowl catching a restrained reflection of the window. It must not intersect the lemon or the handle. A few darker damp spots on the cloth establish everyday use without making the scene untidy. Frame a portion of the window sill across the upper background, but avoid rigid lines passing directly through the cup rim. Use gentle depth of field: the stream, cup, and nearest teapot surface remain readable, while the garden is clearly distant. The finished photograph should convey a quiet morning ritual, with physically consistent transparency, liquid flow, perspective, and soft household light.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA ceramic teapot pours amber tea into a glass cup beside a rain streaked kitchen window.\n\nCompose a close still life with the pot entering from the upper left and the cup resting on a linen cloth. Outside, a softly blurred garden appears through gray morning rain.\n\nThe stream of tea connects the spout to the liquid surface inside the cup. Give the glass a thin rim, transparent handle, and believable thickness along its base. The teapot has a warm ivory glaze with a few tiny speckles. Soft window light reveals the weave of the cloth, and a narrow reflection traces the glass. Place a small lemon wedge behind the cup, partly out of focus.\n\nUse a modest wooden kitchen table rather than a seamless studio background. The cup sits near the lower right third, leaving enough space above it to read the entire pouring arc. Tea creates a small circular disturbance and a few delicate bubbles where it lands. Keep the cup handle clearly separate from the teapot and the background window frame. A single folded corner of linen exposes the table grain beneath it. Water droplets cling to the exterior window, with gravity consistent downward streaks. Let the garden dissolve into cool greens while the tea and cream ceramic remain the warm visual focus. Preserve realistic object sizes throughout.\n\nConcentrate on how different surfaces respond to one broad source of daylight. The ceramic body should carry a wide soft highlight, the glass should show narrow bright edges and subtle refraction, and the tea should deepen in color where the liquid is thicker. Objects seen through the cup should shift slightly rather than disappear. Steam rises in two faint irregular wisps and fades before it reaches the pot; it should not resemble heavy smoke. The cup is only partly full, leaving visible space below the rim for the incoming tea. Keep the pouring stream continuous and narrow enough to come naturally from the spout, without impossible sideways branches. The pot may be supported outside the frame, so no detached or ambiguous hand is required. Add a teaspoon resting diagonally behind the cup, its bowl catching a restrained reflection of the window. It must not intersect the lemon or the handle. A few darker damp spots on the cloth establish everyday use without making the scene untidy. Frame a portion of the window sill across the upper background, but avoid rigid lines passing directly through the cup rim. Use gentle depth of field: the stream, cup, and nearest teapot surface remain readable, while the garden is clearly distant. The finished photograph should convey a quiet morning ritual, with physically consistent transparency, liquid flow, perspective, and soft household light.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA ceramic teapot pours amber tea into a glass cup beside a rain streaked kitchen window.\n\nCompose a close still life with the pot entering from the upper left and the cup resting on a linen cloth. Outside, a softly blurred garden appears through gray morning rain.\n\nThe stream of tea connects the spout to the liquid surface inside the cup. Give the glass a thin rim, transparent handle, and believable thickness along its base. The teapot has a warm ivory glaze with a few tiny speckles. Soft window light reveals the weave of the cloth, and a narrow reflection traces the glass. Place a small lemon wedge behind the cup, partly out of focus.\n\nUse a modest wooden kitchen table rather than a seamless studio background. The cup sits near the lower right third, leaving enough space above it to read the entire pouring arc. Tea creates a small circular disturbance and a few delicate bubbles where it lands. Keep the cup handle clearly separate from the teapot and the background window frame. A single folded corner of linen exposes the table grain beneath it. Water droplets cling to the exterior window, with gravity consistent downward streaks. Let the garden dissolve into cool greens while the tea and cream ceramic remain the warm visual focus. Preserve realistic object sizes throughout.\n\nConcentrate on how different surfaces respond to one broad source of daylight. The ceramic body should carry a wide soft highlight, the glass should show narrow bright edges and subtle refraction, and the tea should deepen in color where the liquid is thicker. Objects seen through the cup should shift slightly rather than disappear. Steam rises in two faint irregular wisps and fades before it reaches the pot; it should not resemble heavy smoke. The cup is only partly full, leaving visible space below the rim for the incoming tea. Keep the pouring stream continuous and narrow enough to come naturally from the spout, without impossible sideways branches. The pot may be supported outside the frame, so no detached or ambiguous hand is required. Add a teaspoon resting diagonally behind the cup, its bowl catching a restrained reflection of the window. It must not intersect the lemon or the handle. A few darker damp spots on the cloth establish everyday use without making the scene untidy. Frame a portion of the window sill across the upper background, but avoid rigid lines passing directly through the cup rim. Use gentle depth of field: the stream, cup, and nearest teapot surface remain readable, while the garden is clearly distant. The finished photograph should convey a quiet morning ritual, with physically consistent transparency, liquid flow, perspective, and soft household light.",
+    "scene_id": "tea-window",
+    "scene_title": "Tea poured beside a rainy window",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 448,
+    "requested_traits": [
+      "Teapot pours into glass cup",
+      "Rainy kitchen window",
+      "Amber tea and linen cloth",
+      "Cool garden outside",
+      "Connected liquid stream",
+      "Transparent glass and speckled ceramic",
+      "Cup partly filled with landing ripples",
+      "Separate handle and background",
+      "Consistent glass refraction",
+      "Fine steam rather than smoke",
+      "Plausible pouring and household scale"
+    ],
+    "prompt_case_id": "pf-img100-02-t5",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 45.374693,
+    "comfy_server_seconds": 44.319,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 24,
+    "inflight_sample_count": 23,
+    "minimum_ram_available_bytes": 7861334016,
+    "minimum_commit_available_bytes": 19371544576,
+    "minimum_system_drive_free_bytes": 20278550528,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-02-t5-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 427762,
+      "sha256": "071d4e45bfdeb6d582c9ad9e7069bab68623c7df6f0467659838b3720552cb57",
+      "source_sha256": "0c3929995154f7b805875b0e499a114fdf8fac0cf6bdc43d2c078d41caba896b",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "5396f17bc6efc859fdb02a701963cfa934a8344262a9fb0a8f0370fcc94449d1",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "02148fde093e12de52a4de6b1ca27984a7e6db179e7bdb70e1d73ff80933b2a1",
+        "text_characters": 2783,
+        "text_utf8_bytes": 2783,
+        "text_words": 459,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              560
+            ],
+            "total_padded_token_slots": 560
+          }
+        },
+        "tokenization_seconds": 0.01600000000325963,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            560,
+            20480
+          ]
+        ],
+        "encoding_seconds": 52.84400000004098,
+        "recorded_at": "2026-10-21T00:46:26.450999+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-02-t5-s43.json",
+  "workflow_sha256": "38403ace19dad13b80cdedf5b80e7df1287ded371ec09ddf141f7b9b5b605169",
+  "source_workflow_canonical_sha256": "8f10f0c976c0d7d3e321063bdb7a4f21f9566ef813f7828426e0bb35bdf4571a"
+}

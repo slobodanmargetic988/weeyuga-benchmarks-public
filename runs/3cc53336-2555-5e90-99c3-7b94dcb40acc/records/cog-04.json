@@ -1,0 +1,137 @@
+{
+  "id": "cog-04",
+  "label": "CogVideoX 2B local Q8_0 · seed 43",
+  "group": "cogvideox2b-q8-reference-ddim-text-v1",
+  "kind": "video",
+  "model_id": "cog",
+  "model": "zai-org/CogVideoX-2b:Q8_0",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous six-second shot, no cuts, no text.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.positive": "Create one video clip from the supplied scene description.\n\nSource generation_brief:\nA realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous six-second shot, no cuts, no text.",
+      "4.negative": "motionless animal, frozen pose, static image, slideshow, distorted anatomy, blurry, flickering, subtitles, watermark"
+    },
+    "actual_positive_text": "Create one video clip from the supplied scene description.\n\nSource generation_brief:\nA realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous six-second shot, no cuts, no text."
+  },
+  "parameters": {
+    "2 CLIPLoaderGGUF": {
+      "clip_name": "t5-v1_1-xxl-encoder-Q4_K_M.gguf",
+      "type": "cogvideox"
+    },
+    "3 VAELoader": {
+      "vae_name": "cogvideox-2b-vae.safetensors"
+    },
+    "7 EmptyHunyuanLatentVideo": {
+      "width": 512,
+      "height": 320,
+      "length": 49,
+      "batch_size": 1
+    },
+    "8 PFCogWholeStageReferenceDDIMSampler": {
+      "seed": 43,
+      "steps": 30,
+      "cfg": 6.0
+    },
+    "90 PFWholeStageDecode": {
+      "tile_size": 256,
+      "overlap": 64,
+      "temporal_size": 32,
+      "temporal_overlap": 8
+    },
+    "91 CreateVideo": {
+      "fps": 8.0
+    },
+    "92 SaveVideo": {
+      "format": "mp4",
+      "format.codec": "h264"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 2393.862082,
+    "comfy_server_seconds": 2390.252,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "generator": 2274.4220000000205,
+      "video_decoder": 109.92099999997299
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "2",
+      "4",
+      "1",
+      "3",
+      "7"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "idle_gap_after_previous_server_seconds": 46.902
+  },
+  "resources": {
+    "sample_count": 1165,
+    "scope": "Sampled values; GPU use is device-wide, not continuous per-process physical residency.",
+    "minimum_ram_available_bytes": 9643405312,
+    "minimum_commit_available_bytes": 14991953920,
+    "minimum_system_drive_free_bytes": 20270510080,
+    "maximum_gpu_total_used_mib": 5935
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "Coherent snow and background with a recognizable fox in the three-quarter sample.",
+    "Four of five inspected samples contain only empty snow.",
+    "The fox is strongly cropped at the bottom, without a full-body view or visible four-leg walk.",
+    "Requested continuous full-body walk and end head-turn are not established."
+  ],
+  "media": [
+    {
+      "path": "media/cog-04.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 186525,
+      "sha256": "190985d4238c7e0e5c51490fe700b18c67e7cfca80bce4cbd7e50ddac7dd7648",
+      "source_sha256": "117e009968ec1f69ad15f789a64b68999749c14c707e2d270c52d5608945c897",
+      "metadata_handling": "Container metadata stripped with stream copy; encoded audio/video streams not re-encoded.",
+      "width": 512,
+      "height": 320,
+      "duration_seconds": 6.125,
+      "frames": 49,
+      "fps": 8.0,
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Encodedstream hashes identical aftermetadata-only remux"
+    }
+  ],
+  "workflow_path": "workflows/cog-04.json",
+  "workflow_sha256": "4dc8d577d94aafb5f5ea7f0aff9d9f256281509f31dec8bc8c3167742bd34042",
+  "contact_sheet": "media/cog-04-contact.jpg",
+  "stage_observations": [
+    {
+      "stage": "generator",
+      "event": "complete",
+      "seconds": 2274.4220000000205,
+      "torch_peak_allocated_bytes": 2925896192,
+      "torch_peak_reserved_bytes": 3265265664,
+      "cpu_execution_fallback": false
+    },
+    {
+      "stage": "video_decoder",
+      "event": "complete",
+      "seconds": 109.92099999997299,
+      "torch_peak_allocated_bytes": 5270681088,
+      "torch_peak_reserved_bytes": 8076132352,
+      "cpu_execution_fallback": false
+    }
+  ],
+  "source_workflow_canonical_sha256": "ab6c1546ca57009496c946973c7c6bdf9cf3359119cd420cfe00cb42ad4a606e"
+}

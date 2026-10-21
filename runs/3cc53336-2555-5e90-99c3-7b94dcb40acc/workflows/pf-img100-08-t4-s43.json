@@ -1,0 +1,103 @@
+{
+  "1": {
+    "class_type": "UnetLoaderGGUFAdvanced",
+    "inputs": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nDesign a midnight blue jazz poster titled NIGHT GARDEN, featuring three musicians surrounded by stylized leaves.\n\nUse original geometric illustration with a warm cream title and coral accents. Show a trumpet player, upright bassist, and drummer. Place the title at the top and the performers across the lower half.\n\nThe exact headline is NIGHT GARDEN in large uppercase letters. Under it, set the smaller line LIVE JAZZ. Keep both phrases clearly separated from the instruments and foliage. Use flat screen printed shapes with a slight grain texture, strong negative space, and a limited palette of midnight blue, cream, coral, and muted green. The three musicians are anonymous invented figures with simplified faces and distinct poses.\n\nArrange the trumpet player on the left, facing inward; the bassist in the center, holding an upright bass vertically; and the drummer on the right, seated behind a compact kit. Instruments must remain recognizable even in the geometric style. Leaf shapes curve around the outer edges and stop before the headline. The poster has a narrow cream border and a small centered circle near the bottom containing a simple leaf symbol. Align the typography on a clear central axis, with the main title spanning two lines if necessary. Maintain enough contrast for comfortable reading, and reserve breathing room around every letter rather than filling the entire page with decoration."
+    }
+  },
+  "5": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": ""
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "PacketFoundryFlux3Smoke"
+    }
+  }
+}

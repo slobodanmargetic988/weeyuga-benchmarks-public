@@ -1,0 +1,198 @@
+{
+  "id": "pf-img100-01-t1-s42",
+  "label": "Fox crossing a forest creek",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 42,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A red fox steps across a shallow forest creek, one front paw lifted above clear water.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.",
+    "scene_id": "fox-creek",
+    "scene_title": "Fox crossing a forest creek",
+    "tier": 1,
+    "tier_name": "minimal",
+    "word_count": 16,
+    "requested_traits": [
+      "Recognizable red fox",
+      "Lifted front paw over shallow water"
+    ],
+    "prompt_case_id": "pf-img100-01-t1",
+    "arm": "first"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 242.338818,
+    "comfy_server_seconds": 241.398,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "positive_encoding_observer_seconds": 27.73399999999674,
+      "negative_encoding_observer_seconds": 107.25
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [],
+    "same_runtime_retained": null,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": false,
+    "negative_encoder_cached": false
+  },
+  "resources": {
+    "sample_count": 119,
+    "inflight_sample_count": 118,
+    "minimum_ram_available_bytes": 4880519168,
+    "minimum_commit_available_bytes": 19680362496,
+    "minimum_system_drive_free_bytes": 20255055872,
+    "maximum_sampled_device_gpu_used_mib": 1511
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "Recognizable red fox standing/stepping in shallow creek.",
+    "All50thumbnails depict recognizable requested scene families.",
+    "No colored-noise, blank or error-text output observed in these50thumbnails.",
+    "Different prompt tiers and seeds visibly change compositions and style.",
+    "Some poster samples contain extra or malformed lettering; exact lettering and fine anatomy need full-resolution review."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-01-t1-s42.png",
+      "mime_type": "image/png",
+      "size_bytes": 496139,
+      "sha256": "4d011862443f564d1ce85ff0b28114c308eec185babae44a0b2228ad675ef68c",
+      "source_sha256": "3868520ac0d2c8e80adfcd176d1e0facb075a93df1d650d0d49ea8c1c76f5069",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "34bf27db27cfba8713d74fdc2a6446a2886f00c9ad479dc571293011c038522f",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "392c1537a2d924cac399bfeeb8bea6dfa87dab8f7af00dd1831f7fda4d7c3f81",
+        "text_characters": 171,
+        "text_utf8_bytes": 171,
+        "text_words": 27,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 27.73399999999674,
+        "recorded_at": "2026-10-20T23:01:47.166768+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": false,
+    "token_probe_may_be_reused_from_cached_encoding": false,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-01-t1-s42.json",
+  "workflow_sha256": "69192e8663227d662cccd273fa854b5f250b1fcf9b11d641c64c6e6a22d8f109",
+  "source_workflow_canonical_sha256": "5030c979b93887f0ecf8aefb8d07a6f21977b455b7a9ee188e29e8ab00d96a3b"
+}

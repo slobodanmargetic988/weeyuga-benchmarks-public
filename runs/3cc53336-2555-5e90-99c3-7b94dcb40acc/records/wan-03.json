@@ -1,0 +1,125 @@
+{
+  "id": "wan-03",
+  "label": "Wan2.1 T2V 1.3B · seed 43",
+  "group": "wan21-q8-whole-stage-v1",
+  "kind": "video",
+  "model_id": "wan",
+  "model": "Wan-AI/Wan2.1-T2V-1.3B:Q8_0",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous five-second shot, no cuts, no text.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.positive": "Create one video clip from the supplied scene description.\n\nSource generation_brief:\nA realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous five-second shot, no cuts, no text.",
+      "4.negative": "static shot with no subject movement, motionless animal, frozen pose, slideshow, blurry, low quality, distorted anatomy, flickering, subtitles, watermark"
+    },
+    "actual_positive_text": "Create one video clip from the supplied scene description.\n\nSource generation_brief:\nA realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous five-second shot, no cuts, no text."
+  },
+  "parameters": {
+    "2 CLIPLoaderGGUF": {
+      "clip_name": "umt5-xxl-encoder-Q4_K_M.gguf",
+      "type": "wan"
+    },
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "Wan2.1-T2V-1.3B-Q8_0.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "3 VAELoader": {
+      "vae_name": "wan_2.1_vae.safetensors"
+    },
+    "6 ModelSamplingSD3": {
+      "shift": 8.0
+    },
+    "7 EmptyHunyuanLatentVideo": {
+      "width": 512,
+      "height": 320,
+      "length": 81,
+      "batch_size": 1
+    },
+    "8 PFWholeStageSampler": {
+      "seed": 43,
+      "steps": 20,
+      "cfg": 5.0,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "denoise": 1.0
+    },
+    "90 PFWholeStageDecode": {
+      "tile_size": 256,
+      "overlap": 64,
+      "temporal_size": 32,
+      "temporal_overlap": 8
+    },
+    "91 CreateVideo": {
+      "fps": 16.0
+    },
+    "92 SaveVideo": {
+      "format": "mp4",
+      "format.codec": "h264"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 2055.921594,
+    "comfy_server_seconds": null,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "generator": 1955.375
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": null,
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "context": "Approximately50minute idle gap; actual conditioning cached. Not an immediate warm benchmark.",
+    "cached_nodes_source": "Encoder cache reported by retained native follow-up evidence; exactnode list omitted fromthisprojection.",
+    "encoder_cached": true
+  },
+  "resources": {
+    "measurement_gap": "No per-request resource summary extracted into this public projection. Model-stage allocator observations, when retained, are listed separately."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [],
+  "media": [
+    {
+      "path": "media/wan-03.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 262786,
+      "sha256": "7735cf2a321e43ef8248a36eb2f363c1d37e938ce9a2f9b140efeca506b4334c",
+      "source_sha256": "c5e917c9a4471ce12db1a6e2020c0c7562b22d48be7ca3953745b601c11736d6",
+      "metadata_handling": "Container metadata stripped with stream copy; encoded audio/video streams not re-encoded.",
+      "width": 512,
+      "height": 320,
+      "duration_seconds": 5.0625,
+      "frames": 81,
+      "fps": 16.0,
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Encodedstream hashes identical aftermetadata-only remux"
+    }
+  ],
+  "workflow_path": "workflows/wan-03.json",
+  "workflow_sha256": "fe66a989e0b9bf1f1a0911db2da109b76ff81b62e9952d1541bee0fd69cb34db",
+  "contact_sheet": "media/wan-03-contact.jpg",
+  "stage_observations": [
+    {
+      "stage": "generator",
+      "event": "complete",
+      "seconds": 1955.375,
+      "torch_peak_allocated_bytes": 3587875840,
+      "torch_peak_reserved_bytes": 3661627392,
+      "cpu_execution_fallback": false
+    }
+  ],
+  "source_workflow_canonical_sha256": "d4a3fbb06c301906344e3cfca99584dc0251b301dc8e4db1ba42609954f07db5"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "pf-img100-04-t5-s43",
+  "label": "Origami boats on a paper ocean",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "Three folded paper boats sail across a layered blue paper ocean beneath a large orange paper sun.\n\nMake the scene a photographed handmade diorama. The nearest boat is white, the middle boat pale yellow, and the far boat coral. Curved paper waves cast soft shadows on one another.\n\nEvery element should retain a visible paper edge or fold. Build the sea from overlapping bands of deep blue, turquoise, and muted aqua cardstock. The boats have crisp triangular peaks and open folded hulls. Suspend two tiny white paper clouds near the sun, using clean negative space between them. Side lighting reveals slight fiber texture, imperfect cut edges, and the real thickness of the layered material.\n\nPlace the white boat low on the left, larger than the other two, with its bow angled toward the right. The yellow boat sits near the center and the coral boat close to the horizon. Their decreasing size establishes distance inside the shallow set. Arrange the wave bands in smooth rhythmic curves with small variations in height rather than a repeated identical pattern. A dark blue backboard forms the sky above the horizon, and the orange sun overlaps it as a separate circular cutout. Keep all shadows consistent with one light from the upper left. Show enough of the tabletop setting to suggest an actual crafted object.\n\nUse a straight on camera position with a slight downward view so the hollow folded interiors of the boats remain visible. Their paper should bend naturally at creases and stay flat between folds; do not turn the boats into smooth plastic or real timber vessels. Give the nearest white hull a tiny off white seam where two folds meet, and let one corner curl just enough to catch a highlight. The second boat has a narrow cream fold along its base, while the distant coral boat remains simpler because of its scale. The waves are stacked on concealed spacers, producing real gaps and narrow soft shadows without revealing distracting construction hardware. Add three small pale foam shapes cut from thin paper near the front wave, each with a different irregular contour. They should sit on the wave rather than float as unrelated symbols. The sun is large enough to act as a compositional counterweight to the closest boat, with an unbroken circular silhouette. A faint shadow behind it confirms its separation from the sky board. Choose a cheerful but restrained palette, keeping blue variations distinct under the warm lamp. The tabletop can appear only as a narrow neutral strip at the bottom edge. Preserve tactile detail across the front half and allow slight softness toward the back, as in a carefully lit macro photograph of a real diorama. The result should celebrate folded geometry, layered depth, and a playful sense of travel.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nThree folded paper boats sail across a layered blue paper ocean beneath a large orange paper sun.\n\nMake the scene a photographed handmade diorama. The nearest boat is white, the middle boat pale yellow, and the far boat coral. Curved paper waves cast soft shadows on one another.\n\nEvery element should retain a visible paper edge or fold. Build the sea from overlapping bands of deep blue, turquoise, and muted aqua cardstock. The boats have crisp triangular peaks and open folded hulls. Suspend two tiny white paper clouds near the sun, using clean negative space between them. Side lighting reveals slight fiber texture, imperfect cut edges, and the real thickness of the layered material.\n\nPlace the white boat low on the left, larger than the other two, with its bow angled toward the right. The yellow boat sits near the center and the coral boat close to the horizon. Their decreasing size establishes distance inside the shallow set. Arrange the wave bands in smooth rhythmic curves with small variations in height rather than a repeated identical pattern. A dark blue backboard forms the sky above the horizon, and the orange sun overlaps it as a separate circular cutout. Keep all shadows consistent with one light from the upper left. Show enough of the tabletop setting to suggest an actual crafted object.\n\nUse a straight on camera position with a slight downward view so the hollow folded interiors of the boats remain visible. Their paper should bend naturally at creases and stay flat between folds; do not turn the boats into smooth plastic or real timber vessels. Give the nearest white hull a tiny off white seam where two folds meet, and let one corner curl just enough to catch a highlight. The second boat has a narrow cream fold along its base, while the distant coral boat remains simpler because of its scale. The waves are stacked on concealed spacers, producing real gaps and narrow soft shadows without revealing distracting construction hardware. Add three small pale foam shapes cut from thin paper near the front wave, each with a different irregular contour. They should sit on the wave rather than float as unrelated symbols. The sun is large enough to act as a compositional counterweight to the closest boat, with an unbroken circular silhouette. A faint shadow behind it confirms its separation from the sky board. Choose a cheerful but restrained palette, keeping blue variations distinct under the warm lamp. The tabletop can appear only as a narrow neutral strip at the bottom edge. Preserve tactile detail across the front half and allow slight softness toward the back, as in a carefully lit macro photograph of a real diorama. The result should celebrate folded geometry, layered depth, and a playful sense of travel.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nThree folded paper boats sail across a layered blue paper ocean beneath a large orange paper sun.\n\nMake the scene a photographed handmade diorama. The nearest boat is white, the middle boat pale yellow, and the far boat coral. Curved paper waves cast soft shadows on one another.\n\nEvery element should retain a visible paper edge or fold. Build the sea from overlapping bands of deep blue, turquoise, and muted aqua cardstock. The boats have crisp triangular peaks and open folded hulls. Suspend two tiny white paper clouds near the sun, using clean negative space between them. Side lighting reveals slight fiber texture, imperfect cut edges, and the real thickness of the layered material.\n\nPlace the white boat low on the left, larger than the other two, with its bow angled toward the right. The yellow boat sits near the center and the coral boat close to the horizon. Their decreasing size establishes distance inside the shallow set. Arrange the wave bands in smooth rhythmic curves with small variations in height rather than a repeated identical pattern. A dark blue backboard forms the sky above the horizon, and the orange sun overlaps it as a separate circular cutout. Keep all shadows consistent with one light from the upper left. Show enough of the tabletop setting to suggest an actual crafted object.\n\nUse a straight on camera position with a slight downward view so the hollow folded interiors of the boats remain visible. Their paper should bend naturally at creases and stay flat between folds; do not turn the boats into smooth plastic or real timber vessels. Give the nearest white hull a tiny off white seam where two folds meet, and let one corner curl just enough to catch a highlight. The second boat has a narrow cream fold along its base, while the distant coral boat remains simpler because of its scale. The waves are stacked on concealed spacers, producing real gaps and narrow soft shadows without revealing distracting construction hardware. Add three small pale foam shapes cut from thin paper near the front wave, each with a different irregular contour. They should sit on the wave rather than float as unrelated symbols. The sun is large enough to act as a compositional counterweight to the closest boat, with an unbroken circular silhouette. A faint shadow behind it confirms its separation from the sky board. Choose a cheerful but restrained palette, keeping blue variations distinct under the warm lamp. The tabletop can appear only as a narrow neutral strip at the bottom edge. Preserve tactile detail across the front half and allow slight softness toward the back, as in a carefully lit macro photograph of a real diorama. The result should celebrate folded geometry, layered depth, and a playful sense of travel.",
+    "scene_id": "paper-ocean",
+    "scene_title": "Origami boats on a paper ocean",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 463,
+    "requested_traits": [
+      "Three paper boats",
+      "Blue layered ocean and orange sun",
+      "White, yellow and coral boats",
+      "Handmade diorama medium",
+      "Paper edges and folded hulls",
+      "Consistent side lighting",
+      "Three distinct distance planes",
+      "Visible layered wave shadows",
+      "Folded interiors remain paper",
+      "Sun is a separate circular cutout",
+      "No material change into plastic or real water"
+    ],
+    "prompt_case_id": "pf-img100-04-t5",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 45.381522,
+    "comfy_server_seconds": 44.162,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 24,
+    "inflight_sample_count": 23,
+    "minimum_ram_available_bytes": 7791169536,
+    "minimum_commit_available_bytes": 19358687232,
+    "minimum_system_drive_free_bytes": 20276858880,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-04-t5-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 378906,
+      "sha256": "2ea4b06e4bb8127a61d49b3401f0824ab45162dad7681755aa59bee62c05b7df",
+      "source_sha256": "6081d6016a9fc008790fb481bcbcf721125359b445825d3a7d4c50e8eb7bac75",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "61cbebb9d42d17f335a8a664632e8d1a380724ee18af1fd91f7b7be9992b0fb9",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "fc8bb4e96063fb4ac11da61dea6894e82f42a0092c8d9beae2aa1177b90da9aa",
+        "text_characters": 2843,
+        "text_utf8_bytes": 2843,
+        "text_words": 474,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              560
+            ],
+            "total_padded_token_slots": 560
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            560,
+            20480
+          ]
+        ],
+        "encoding_seconds": 52.75,
+        "recorded_at": "2026-10-21T00:52:24.257237+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-04-t5-s43.json",
+  "workflow_sha256": "703b3002b92bd728c2ecc1d64609d76408fbe6f8ea726bc8caa7e25c7e2ed716",
+  "source_workflow_canonical_sha256": "79a2394c2cf0d81d0df58f3bb2897eb472c07a06aa7935672b13978c325abbe9"
+}

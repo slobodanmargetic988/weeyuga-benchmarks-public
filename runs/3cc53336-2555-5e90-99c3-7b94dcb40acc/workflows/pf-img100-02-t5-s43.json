@@ -1,0 +1,103 @@
+{
+  "1": {
+    "class_type": "UnetLoaderGGUFAdvanced",
+    "inputs": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA ceramic teapot pours amber tea into a glass cup beside a rain streaked kitchen window.\n\nCompose a close still life with the pot entering from the upper left and the cup resting on a linen cloth. Outside, a softly blurred garden appears through gray morning rain.\n\nThe stream of tea connects the spout to the liquid surface inside the cup. Give the glass a thin rim, transparent handle, and believable thickness along its base. The teapot has a warm ivory glaze with a few tiny speckles. Soft window light reveals the weave of the cloth, and a narrow reflection traces the glass. Place a small lemon wedge behind the cup, partly out of focus.\n\nUse a modest wooden kitchen table rather than a seamless studio background. The cup sits near the lower right third, leaving enough space above it to read the entire pouring arc. Tea creates a small circular disturbance and a few delicate bubbles where it lands. Keep the cup handle clearly separate from the teapot and the background window frame. A single folded corner of linen exposes the table grain beneath it. Water droplets cling to the exterior window, with gravity consistent downward streaks. Let the garden dissolve into cool greens while the tea and cream ceramic remain the warm visual focus. Preserve realistic object sizes throughout.\n\nConcentrate on how different surfaces respond to one broad source of daylight. The ceramic body should carry a wide soft highlight, the glass should show narrow bright edges and subtle refraction, and the tea should deepen in color where the liquid is thicker. Objects seen through the cup should shift slightly rather than disappear. Steam rises in two faint irregular wisps and fades before it reaches the pot; it should not resemble heavy smoke. The cup is only partly full, leaving visible space below the rim for the incoming tea. Keep the pouring stream continuous and narrow enough to come naturally from the spout, without impossible sideways branches. The pot may be supported outside the frame, so no detached or ambiguous hand is required. Add a teaspoon resting diagonally behind the cup, its bowl catching a restrained reflection of the window. It must not intersect the lemon or the handle. A few darker damp spots on the cloth establish everyday use without making the scene untidy. Frame a portion of the window sill across the upper background, but avoid rigid lines passing directly through the cup rim. Use gentle depth of field: the stream, cup, and nearest teapot surface remain readable, while the garden is clearly distant. The finished photograph should convey a quiet morning ritual, with physically consistent transparency, liquid flow, perspective, and soft household light."
+    }
+  },
+  "5": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": ""
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "PacketFoundryFlux3Smoke"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cog-failure-01",
+  "label": "CogVideoX 2B local Q8_0 · failed",
+  "group": "cogvideox2b-q8-text-v1",
+  "kind": "video",
+  "model_id": "cog",
+  "model": "zai-org/CogVideoX-2b:Q8_0",
+  "seed": 42,
+  "status": "failed",
+  "accepted_result": false,
+  "prompt": "A realistic red fox walks steadily across a snowy clearing from the left side of the frame to the right. Show the fox in full body from the side. Its four legs visibly alternate with each walking step, its body advances across the ground, and its bushy tail swings gently. Near the end the fox stops walking and turns its head toward the camera. The camera stays completely fixed in one wide shot. Continuous visible animal movement throughout the walk. Natural daylight, realistic anatomy, one continuous six-second shot, no cuts, no text.",
+  "prompt_details": {
+    "source": "Saved submitted-run ledger."
+  },
+  "parameters": {
+    "width": 512,
+    "height": 320,
+    "frames": 49,
+    "fps": 8,
+    "template": "cogvideox2b-q8-text-v1",
+    "steps": 30,
+    "cfg": 6,
+    "attention": "native split-attention allocation path"
+  },
+  "timing": {
+    "factory_trace_seconds": null,
+    "stages_seconds": {},
+    "limits": "No completed output or completed duration; completed stage observations do not establish delivered video."
+  },
+  "cache": {
+    "immediate_warm_claim": null
+  },
+  "resources": {
+    "measurement_gap": "No complete per-request RAM/VRAM extrema summary retained in this public projection; failure-specific allocation/guard limits appear in findings."
+  },
+  "verification": {
+    "full_decode": false,
+    "checksum": false,
+    "acknowledged": false,
+    "trace_attachment": false,
+    "native_experiment": false,
+    "quality_scope": "No accepted media."
+  },
+  "findings": [
+    "native split-attention CUDA OOM allocating8.16GiB; no result",
+    "Requested8.16GiB attention allocation exceeded availableGPU memory; no result saved."
+  ],
+  "media": []
+}

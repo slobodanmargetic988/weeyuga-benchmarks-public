@@ -1,0 +1,206 @@
+{
+  "id": "pf-img100-05-t4-s43",
+  "label": "A greenhouse on the moon",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.\n\nThe greenhouse has a ribbed metal frame, transparent segmented glazing, and a low protective base buried partly in regolith. Warm grow lights illuminate orderly rows of vegetables inside. Outside, crisp wheel tracks connect the rover to the entrance. Use a quiet palette of pale gray dust, dark blue space, warm amber interiors, and restrained green foliage. Keep the distant Earth recognizable but smaller than the building.\n\nBuild a believable connection between the greenhouse and a squat cylindrical service module on the right. A short sealed corridor joins them, with a single airlock door facing the rover. Solar panels stand on low supports farther back, angled consistently rather than scattered at random. The greenhouse glazing reveals planting benches separated by a central walkway. Metal ribs cast narrow shadows onto the crops. The rover has four clearly attached wheels, a modest camera mast, and a cargo tray holding two plain equipment boxes. Frame the habitat from a low three quarter angle so the curved front, side corridor, and landscape depth can all be understood.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.\n\nThe greenhouse has a ribbed metal frame, transparent segmented glazing, and a low protective base buried partly in regolith. Warm grow lights illuminate orderly rows of vegetables inside. Outside, crisp wheel tracks connect the rover to the entrance. Use a quiet palette of pale gray dust, dark blue space, warm amber interiors, and restrained green foliage. Keep the distant Earth recognizable but smaller than the building.\n\nBuild a believable connection between the greenhouse and a squat cylindrical service module on the right. A short sealed corridor joins them, with a single airlock door facing the rover. Solar panels stand on low supports farther back, angled consistently rather than scattered at random. The greenhouse glazing reveals planting benches separated by a central walkway. Metal ribs cast narrow shadows onto the crops. The rover has four clearly attached wheels, a modest camera mast, and a cargo tray holding two plain equipment boxes. Frame the habitat from a low three quarter angle so the curved front, side corridor, and landscape depth can all be understood.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.\n\nThe greenhouse has a ribbed metal frame, transparent segmented glazing, and a low protective base buried partly in regolith. Warm grow lights illuminate orderly rows of vegetables inside. Outside, crisp wheel tracks connect the rover to the entrance. Use a quiet palette of pale gray dust, dark blue space, warm amber interiors, and restrained green foliage. Keep the distant Earth recognizable but smaller than the building.\n\nBuild a believable connection between the greenhouse and a squat cylindrical service module on the right. A short sealed corridor joins them, with a single airlock door facing the rover. Solar panels stand on low supports farther back, angled consistently rather than scattered at random. The greenhouse glazing reveals planting benches separated by a central walkway. Metal ribs cast narrow shadows onto the crops. The rover has four clearly attached wheels, a modest camera mast, and a cargo tray holding two plain equipment boxes. Frame the habitat from a low three quarter angle so the curved front, side corridor, and landscape depth can all be understood.",
+    "scene_id": "lunar-greenhouse",
+    "scene_title": "A greenhouse on the moon",
+    "tier": 4,
+    "tier_name": "elaborate",
+    "word_count": 218,
+    "requested_traits": [
+      "Lunar greenhouse with visible crops",
+      "One rover",
+      "Earth above gray mountains",
+      "Ribbed glazing and interior planting rows",
+      "Dust tracks and restrained palette",
+      "Connected airlock and service module",
+      "Four attached rover wheels"
+    ],
+    "prompt_case_id": "pf-img100-05-t4",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 42.357349,
+    "comfy_server_seconds": 40.51,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 22,
+    "inflight_sample_count": 21,
+    "minimum_ram_available_bytes": 7964884992,
+    "minimum_commit_available_bytes": 19445866496,
+    "minimum_system_drive_free_bytes": 20283449344,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-05-t4-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 485073,
+      "sha256": "4748cbf7e6b1f1c3e7efa9c312ce0104b5fb818e2c62a5ccb4dd1c46ee47bce1",
+      "source_sha256": "876f3100a3b68d00647c9d37073e2d9a7410de41c3922e3584765553659e331b",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "a1f0bce4d52dc80b318fd5e92a97c097e8aa23639ce5226200d2a5091b56432d",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "1883b1b01d9c4c1d2c6d04e7ba7341dbe0226e93799eb4c04eda57663a0cc382",
+        "text_characters": 1457,
+        "text_utf8_bytes": 1457,
+        "text_words": 229,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              320
+            ],
+            "total_padded_token_slots": 320
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            320,
+            20480
+          ]
+        ],
+        "encoding_seconds": 38.09400000004098,
+        "recorded_at": "2026-10-21T00:27:42.495316+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-05-t4-s43.json",
+  "workflow_sha256": "068b40a65074c864cb27a2cd14e2c37a835b63f6ba6142f28f09bf4797f30eaa",
+  "source_workflow_canonical_sha256": "5d24ac6fe10e596aefa7d2ad49d5b432de6c7b6c8fbf028982987205b648fc8b"
+}

@@ -1,0 +1,103 @@
+{
+  "1": {
+    "class_type": "UnetLoaderGGUFAdvanced",
+    "inputs": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA red fox steps across a shallow forest creek, one front paw lifted above clear water.\n\nPhotograph the fox at eye level on an overcast autumn morning. Amber leaves line the banks, wet stones interrupt the current, and a dark fallen branch frames the distant trees.\n\nThe fox has a narrow muzzle, two alert ears, a white throat, and a full tail held behind its body. Show separate damp guard hairs around its ankles. The lifted paw is sharp while the stream carries a gentle directional blur. Muted green moss and rusty foliage complement the warm fur without competing with the face. Reflections follow the water surface rather than appearing painted onto the stones.\n\nPlace the fox slightly left of center, moving toward an open patch on the right. Its other front paw rests on a broad submerged stone, making the step physically believable. A few small ripples spread from that contact point. Use a low viewpoint that reveals both the near bank and a softly layered woodland behind the animal. Keep nearby roots and fern tips detailed, then reduce contrast with distance. Cloud cover produces broad highlights on wet fur and rocks, with no hard spotlight. The creek should remain shallow enough to see rounded pebbles through its brownish clear water, preserving a quiet natural atmosphere.\n\nBuild a convincing moment rather than a posed animal portrait. The fox looks toward its next foothold, with its nose angled a little downward and its ears tracking forward. The tail counterbalances the step and passes behind the rear legs, without merging into them. Keep all visible joints and toes connected in plausible positions. Its fur changes naturally from orange along the back to darker lower legs, while the pale cheek remains distinct from the throat. Include one slender reed crossing the foreground near the lower edge, away from the face. A curled copper leaf floats downstream beside a small wake; a second leaf rests partly underwater against a stone. Their scale should agree with the animal. Reflected tree trunks break into irregular fragments where the current bends, while the quieter water near the bank gives softer, longer reflections. A mossy log recedes diagonally on the far side, guiding attention back toward the fox without cutting through its silhouette. Preserve a photographic range of textures: coarse bark, spongy moss, smooth wet rock, and fine fur. Use restrained saturation and subtle atmospheric separation, with enough shadow detail to inspect the legs. The overall image should feel like a patient wildlife photographer caught one careful step in an undisturbed forest. Render a horizontal composition suitable for viewing the complete animal and its immediate environment."
+    }
+  },
+  "5": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": ""
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "PacketFoundryFlux3Smoke"
+    }
+  }
+}

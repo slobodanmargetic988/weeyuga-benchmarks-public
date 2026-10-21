@@ -1,0 +1,209 @@
+{
+  "id": "pf-img100-05-t5-s43",
+  "label": "A greenhouse on the moon",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.\n\nThe greenhouse has a ribbed metal frame, transparent segmented glazing, and a low protective base buried partly in regolith. Warm grow lights illuminate orderly rows of vegetables inside. Outside, crisp wheel tracks connect the rover to the entrance. Use a quiet palette of pale gray dust, dark blue space, warm amber interiors, and restrained green foliage. Keep the distant Earth recognizable but smaller than the building.\n\nBuild a believable connection between the greenhouse and a squat cylindrical service module on the right. A short sealed corridor joins them, with a single airlock door facing the rover. Solar panels stand on low supports farther back, angled consistently rather than scattered at random. The greenhouse glazing reveals planting benches separated by a central walkway. Metal ribs cast narrow shadows onto the crops. The rover has four clearly attached wheels, a modest camera mast, and a cargo tray holding two plain equipment boxes. Frame the habitat from a low three quarter angle so the curved front, side corridor, and landscape depth can all be understood.\n\nTreat the scene as a considered near future installation rather than a collection of unrelated futuristic ornaments. The habitat rests on broad foundation pads that distribute its weight into the soil, with a gentle berm around the lower wall. Its transparent panels have consistent thickness and slight reflections, while remaining clear enough to inspect the plants. Use repeated structural bays of equal width, following the curve of the dome without impossible intersections. Exterior conduits run along sheltered ribs and enter the service module through sealed fittings. Leave the central walkway inside the greenhouse clear, with planting trays supported by visible legs. Different rows contain broad leafy greens and smaller seedlings, each at a plausible scale. A folded maintenance ladder leans securely inside the service area, visible through one side window. Outside, the rover tracks compress the fine dust and curve naturally toward its stopped position. Keep the ground free of vegetation and standing water. Light comes primarily from the low sun outside the frame, producing long consistent shadows, with the warm greenhouse interior providing a softer local glow near the entrance. The distant Earth shows broad cloud bands and a subtle illuminated limb, without becoming a second sun. A sparse star field is acceptable in the darkest sky but should not overwhelm the exposed landscape. Emphasize isolation, useful engineering, and the vivid contrast between healthy plants and the barren lunar surroundings.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.\n\nThe greenhouse has a ribbed metal frame, transparent segmented glazing, and a low protective base buried partly in regolith. Warm grow lights illuminate orderly rows of vegetables inside. Outside, crisp wheel tracks connect the rover to the entrance. Use a quiet palette of pale gray dust, dark blue space, warm amber interiors, and restrained green foliage. Keep the distant Earth recognizable but smaller than the building.\n\nBuild a believable connection between the greenhouse and a squat cylindrical service module on the right. A short sealed corridor joins them, with a single airlock door facing the rover. Solar panels stand on low supports farther back, angled consistently rather than scattered at random. The greenhouse glazing reveals planting benches separated by a central walkway. Metal ribs cast narrow shadows onto the crops. The rover has four clearly attached wheels, a modest camera mast, and a cargo tray holding two plain equipment boxes. Frame the habitat from a low three quarter angle so the curved front, side corridor, and landscape depth can all be understood.\n\nTreat the scene as a considered near future installation rather than a collection of unrelated futuristic ornaments. The habitat rests on broad foundation pads that distribute its weight into the soil, with a gentle berm around the lower wall. Its transparent panels have consistent thickness and slight reflections, while remaining clear enough to inspect the plants. Use repeated structural bays of equal width, following the curve of the dome without impossible intersections. Exterior conduits run along sheltered ribs and enter the service module through sealed fittings. Leave the central walkway inside the greenhouse clear, with planting trays supported by visible legs. Different rows contain broad leafy greens and smaller seedlings, each at a plausible scale. A folded maintenance ladder leans securely inside the service area, visible through one side window. Outside, the rover tracks compress the fine dust and curve naturally toward its stopped position. Keep the ground free of vegetation and standing water. Light comes primarily from the low sun outside the frame, producing long consistent shadows, with the warm greenhouse interior providing a softer local glow near the entrance. The distant Earth shows broad cloud bands and a subtle illuminated limb, without becoming a second sun. A sparse star field is acceptable in the darkest sky but should not overwhelm the exposed landscape. Emphasize isolation, useful engineering, and the vivid contrast between healthy plants and the barren lunar surroundings.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA compact lunar greenhouse glows beside a rocky crater, with leafy crops visible through its curved windows.\n\nView the habitat from the dusty lunar surface at blue twilight. One small wheeled rover waits near an entrance tunnel, and Earth hangs low above the distant gray mountains.\n\nThe greenhouse has a ribbed metal frame, transparent segmented glazing, and a low protective base buried partly in regolith. Warm grow lights illuminate orderly rows of vegetables inside. Outside, crisp wheel tracks connect the rover to the entrance. Use a quiet palette of pale gray dust, dark blue space, warm amber interiors, and restrained green foliage. Keep the distant Earth recognizable but smaller than the building.\n\nBuild a believable connection between the greenhouse and a squat cylindrical service module on the right. A short sealed corridor joins them, with a single airlock door facing the rover. Solar panels stand on low supports farther back, angled consistently rather than scattered at random. The greenhouse glazing reveals planting benches separated by a central walkway. Metal ribs cast narrow shadows onto the crops. The rover has four clearly attached wheels, a modest camera mast, and a cargo tray holding two plain equipment boxes. Frame the habitat from a low three quarter angle so the curved front, side corridor, and landscape depth can all be understood.\n\nTreat the scene as a considered near future installation rather than a collection of unrelated futuristic ornaments. The habitat rests on broad foundation pads that distribute its weight into the soil, with a gentle berm around the lower wall. Its transparent panels have consistent thickness and slight reflections, while remaining clear enough to inspect the plants. Use repeated structural bays of equal width, following the curve of the dome without impossible intersections. Exterior conduits run along sheltered ribs and enter the service module through sealed fittings. Leave the central walkway inside the greenhouse clear, with planting trays supported by visible legs. Different rows contain broad leafy greens and smaller seedlings, each at a plausible scale. A folded maintenance ladder leans securely inside the service area, visible through one side window. Outside, the rover tracks compress the fine dust and curve naturally toward its stopped position. Keep the ground free of vegetation and standing water. Light comes primarily from the low sun outside the frame, producing long consistent shadows, with the warm greenhouse interior providing a softer local glow near the entrance. The distant Earth shows broad cloud bands and a subtle illuminated limb, without becoming a second sun. A sparse star field is acceptable in the darkest sky but should not overwhelm the exposed landscape. Emphasize isolation, useful engineering, and the vivid contrast between healthy plants and the barren lunar surroundings.",
+    "scene_id": "lunar-greenhouse",
+    "scene_title": "A greenhouse on the moon",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 449,
+    "requested_traits": [
+      "Lunar greenhouse with visible crops",
+      "One rover",
+      "Earth above gray mountains",
+      "Ribbed glazing and interior planting rows",
+      "Dust tracks and restrained palette",
+      "Connected airlock and service module",
+      "Four attached rover wheels",
+      "Consistent pressure habitat structure",
+      "No vegetation outside",
+      "Coherent sunlight and interior glow"
+    ],
+    "prompt_case_id": "pf-img100-05-t5",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 45.341639,
+    "comfy_server_seconds": 44.231,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 24,
+    "inflight_sample_count": 23,
+    "minimum_ram_available_bytes": 7894204416,
+    "minimum_commit_available_bytes": 19364507648,
+    "minimum_system_drive_free_bytes": 20276195328,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-05-t5-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 491462,
+      "sha256": "eced8b3843f88a1d9d02b5402625a31d65b840f3562807fefda9b708abb78abe",
+      "source_sha256": "d185a3aa65fd5b737ae62af7b5ac2792c64f47b23b2e10accdc13434bc68d071",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "4ad1bebc6c25928ff92f615b0fad0c88a7a2af3325d633a4beb11df96ac21435",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "b10b0e7f11c57b315355a43c074574de0c53c87d79774a109aefeb498d99aff0",
+        "text_characters": 2986,
+        "text_utf8_bytes": 2986,
+        "text_words": 460,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              560
+            ],
+            "total_padded_token_slots": 560
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            560,
+            20480
+          ]
+        ],
+        "encoding_seconds": 53.01500000001397,
+        "recorded_at": "2026-10-21T00:55:29.803904+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-05-t5-s43.json",
+  "workflow_sha256": "8cb34f8ce1add49089da2c9ce4e5498f97f729e6de336deb559e08ce497c8b00",
+  "source_workflow_canonical_sha256": "9d942ed0451ea2f8bfb2f5ff6fe6efd11de479e221846dfa64f1ef0e3aaf8b4f"
+}

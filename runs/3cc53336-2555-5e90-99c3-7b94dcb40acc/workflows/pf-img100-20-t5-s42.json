@@ -1,0 +1,103 @@
+{
+  "1": {
+    "class_type": "UnetLoaderGGUFAdvanced",
+    "inputs": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA botanical study arranges alpine wildflowers, roots, leaves, and seed heads beneath the small title ALPINE STUDY.\n\nUse delicate watercolor and fine graphite on warm white paper. Show three different mountain plants side by side, each complete from roots to blossoms, with ample space between the specimens.\n\nThe exact title ALPINE STUDY sits centered above the plants in small dark uppercase letters. One specimen has violet bell flowers, one has white star shaped flowers, and one carries yellow clustered blooms. Paint translucent petals, veined leaves, fine roots, and a few separate seed heads below. Keep the presentation observational and elegant, with no additional labels, measurements, or decorative border.\n\nArrange the tallest violet plant on the left, the compact white flowering plant in the center, and the yellow branching plant on the right. Their stems should emerge naturally from the corresponding root crowns, with leaves attached at believable nodes. Include one detached leaf and one seed head beneath each specimen, aligned loosely with that plant rather than scattered randomly. Subtle graphite construction marks may remain around a few petal edges. Use a consistent implied scale across the sheet, and keep the root systems from tangling together. The title must remain separate from every stem and blossom. The paper stays largely clean, with only gentle variation in the watercolor washes.\n\nTreat the image as a carefully composed study of invented but botanically plausible alpine plants, without claiming an exact real species identification. The violet specimen has slender upright stems, narrow alternating leaves, and a few hanging bell shaped flowers at different stages of opening. The central white specimen grows in a low rosette with broader slightly hairy leaves and short stalks supporting small five pointed blossoms. The yellow specimen branches modestly near the top, carrying tight clusters of tiny round flowers above toothed leaves. Each plant has a distinct root architecture: fine branching fibers on the violet plant, a compact fibrous crown on the white plant, and one thicker central root with smaller side branches on the yellow plant. Roots should taper naturally and remain attached to their crowns. Use small graphite accents to clarify leaf veins and flower structures without turning every edge into a heavy outline. The detached leaves show their undersides, revealing slightly paler colors and raised veins, while the seed heads provide a contrasting dry brown texture. Keep shadows extremely light and close to the paper so the sheet reads as an illustration rather than a floating specimen photograph. The title should be modest, evenly spaced, and legible, with no invented extra text elsewhere. Preserve a quiet hierarchy of fine detail, open paper, and three distinct growth habits, suitable for close visual comparison across the botanical forms."
+    }
+  },
+  "5": {
+    "class_type": "PFBenchCLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": ""
+    }
+  },
+  "6": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "8",
+        0
+      ],
+      "filename_prefix": "PacketFoundryFlux3Smoke"
+    }
+  }
+}

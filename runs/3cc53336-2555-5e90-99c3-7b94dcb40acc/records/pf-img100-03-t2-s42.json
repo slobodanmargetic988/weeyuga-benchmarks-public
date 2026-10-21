@@ -1,0 +1,203 @@
+{
+  "id": "pf-img100-03-t2-s42",
+  "label": "A botanical library with a spiral stair",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 42,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.\n\nShow the interior from a broad doorway at ground level. A glazed roof admits afternoon light, climbing vines soften the upper rail, and two empty desks invite quiet reading.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.\n\nShow the interior from a broad doorway at ground level. A glazed roof admits afternoon light, climbing vines soften the upper rail, and two empty desks invite quiet reading.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA sunlit botanical library surrounds a wooden spiral staircase with tall bookcases, green plants, and reading desks.\n\nShow the interior from a broad doorway at ground level. A glazed roof admits afternoon light, climbing vines soften the upper rail, and two empty desks invite quiet reading.",
+    "scene_id": "botanical-library",
+    "scene_title": "A botanical library with a spiral stair",
+    "tier": 2,
+    "tier_name": "short",
+    "word_count": 46,
+    "requested_traits": [
+      "Library, plants and spiral staircase",
+      "Doorway viewpoint",
+      "Glazed roof and two desks"
+    ],
+    "prompt_case_id": "pf-img100-03-t2",
+    "arm": "first"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 42,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 66.690733,
+    "comfy_server_seconds": 64.918,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {
+      "positive_encoding_observer_seconds": 27.89000000001397
+    },
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": false,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 34,
+    "inflight_sample_count": 33,
+    "minimum_ram_available_bytes": 7942500352,
+    "minimum_commit_available_bytes": 19489320960,
+    "minimum_system_drive_free_bytes": 20286750720,
+    "maximum_sampled_device_gpu_used_mib": 1895
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails depict recognizable requested scene families.",
+    "No colored-noise, blank or error-text output observed in these50thumbnails.",
+    "Different prompt tiers and seeds visibly change compositions and style.",
+    "Some poster samples contain extra or malformed lettering; exact lettering and fine anatomy need full-resolution review."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-03-t2-s42.png",
+      "mime_type": "image/png",
+      "size_bytes": 514388,
+      "sha256": "f0691b4c987040cda7b2af982c20183f40dfce29bacc2896f8f6da7fea3706fa",
+      "source_sha256": "f871b95908248a5991e9be44eba68b578f66ea75e7455a6edbf777129afae38e",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "066a5f146987bcdbf1afd95c2440b69541bc2830186a432839145fc606d61ea6",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "8c837a501eb7f92fdb91542ac99668cc6ded9bfe8e6d2d9ca7b88536e70f9bab",
+        "text_characters": 376,
+        "text_utf8_bytes": 376,
+        "text_words": 57,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 27.89000000001397,
+        "recorded_at": "2026-10-20T23:31:43.955129+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": false,
+    "token_probe_may_be_reused_from_cached_encoding": false,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-03-t2-s42.json",
+  "workflow_sha256": "deb5c23f0b1358bc714e3a68e6d1dea4ca9882db9bf2fbef0960b898e1818d5e",
+  "source_workflow_canonical_sha256": "cea02ae9b97a3fc2c28c4b340b2b3e71b2470831dd3817b65444ef446593f285"
+}

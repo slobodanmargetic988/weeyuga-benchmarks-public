@@ -1,0 +1,210 @@
+{
+  "id": "pf-img100-20-t5-s43",
+  "label": "An alpine botanical study",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A botanical study arranges alpine wildflowers, roots, leaves, and seed heads beneath the small title ALPINE STUDY.\n\nUse delicate watercolor and fine graphite on warm white paper. Show three different mountain plants side by side, each complete from roots to blossoms, with ample space between the specimens.\n\nThe exact title ALPINE STUDY sits centered above the plants in small dark uppercase letters. One specimen has violet bell flowers, one has white star shaped flowers, and one carries yellow clustered blooms. Paint translucent petals, veined leaves, fine roots, and a few separate seed heads below. Keep the presentation observational and elegant, with no additional labels, measurements, or decorative border.\n\nArrange the tallest violet plant on the left, the compact white flowering plant in the center, and the yellow branching plant on the right. Their stems should emerge naturally from the corresponding root crowns, with leaves attached at believable nodes. Include one detached leaf and one seed head beneath each specimen, aligned loosely with that plant rather than scattered randomly. Subtle graphite construction marks may remain around a few petal edges. Use a consistent implied scale across the sheet, and keep the root systems from tangling together. The title must remain separate from every stem and blossom. The paper stays largely clean, with only gentle variation in the watercolor washes.\n\nTreat the image as a carefully composed study of invented but botanically plausible alpine plants, without claiming an exact real species identification. The violet specimen has slender upright stems, narrow alternating leaves, and a few hanging bell shaped flowers at different stages of opening. The central white specimen grows in a low rosette with broader slightly hairy leaves and short stalks supporting small five pointed blossoms. The yellow specimen branches modestly near the top, carrying tight clusters of tiny round flowers above toothed leaves. Each plant has a distinct root architecture: fine branching fibers on the violet plant, a compact fibrous crown on the white plant, and one thicker central root with smaller side branches on the yellow plant. Roots should taper naturally and remain attached to their crowns. Use small graphite accents to clarify leaf veins and flower structures without turning every edge into a heavy outline. The detached leaves show their undersides, revealing slightly paler colors and raised veins, while the seed heads provide a contrasting dry brown texture. Keep shadows extremely light and close to the paper so the sheet reads as an illustration rather than a floating specimen photograph. The title should be modest, evenly spaced, and legible, with no invented extra text elsewhere. Preserve a quiet hierarchy of fine detail, open paper, and three distinct growth habits, suitable for close visual comparison across the botanical forms.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA botanical study arranges alpine wildflowers, roots, leaves, and seed heads beneath the small title ALPINE STUDY.\n\nUse delicate watercolor and fine graphite on warm white paper. Show three different mountain plants side by side, each complete from roots to blossoms, with ample space between the specimens.\n\nThe exact title ALPINE STUDY sits centered above the plants in small dark uppercase letters. One specimen has violet bell flowers, one has white star shaped flowers, and one carries yellow clustered blooms. Paint translucent petals, veined leaves, fine roots, and a few separate seed heads below. Keep the presentation observational and elegant, with no additional labels, measurements, or decorative border.\n\nArrange the tallest violet plant on the left, the compact white flowering plant in the center, and the yellow branching plant on the right. Their stems should emerge naturally from the corresponding root crowns, with leaves attached at believable nodes. Include one detached leaf and one seed head beneath each specimen, aligned loosely with that plant rather than scattered randomly. Subtle graphite construction marks may remain around a few petal edges. Use a consistent implied scale across the sheet, and keep the root systems from tangling together. The title must remain separate from every stem and blossom. The paper stays largely clean, with only gentle variation in the watercolor washes.\n\nTreat the image as a carefully composed study of invented but botanically plausible alpine plants, without claiming an exact real species identification. The violet specimen has slender upright stems, narrow alternating leaves, and a few hanging bell shaped flowers at different stages of opening. The central white specimen grows in a low rosette with broader slightly hairy leaves and short stalks supporting small five pointed blossoms. The yellow specimen branches modestly near the top, carrying tight clusters of tiny round flowers above toothed leaves. Each plant has a distinct root architecture: fine branching fibers on the violet plant, a compact fibrous crown on the white plant, and one thicker central root with smaller side branches on the yellow plant. Roots should taper naturally and remain attached to their crowns. Use small graphite accents to clarify leaf veins and flower structures without turning every edge into a heavy outline. The detached leaves show their undersides, revealing slightly paler colors and raised veins, while the seed heads provide a contrasting dry brown texture. Keep shadows extremely light and close to the paper so the sheet reads as an illustration rather than a floating specimen photograph. The title should be modest, evenly spaced, and legible, with no invented extra text elsewhere. Preserve a quiet hierarchy of fine detail, open paper, and three distinct growth habits, suitable for close visual comparison across the botanical forms.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA botanical study arranges alpine wildflowers, roots, leaves, and seed heads beneath the small title ALPINE STUDY.\n\nUse delicate watercolor and fine graphite on warm white paper. Show three different mountain plants side by side, each complete from roots to blossoms, with ample space between the specimens.\n\nThe exact title ALPINE STUDY sits centered above the plants in small dark uppercase letters. One specimen has violet bell flowers, one has white star shaped flowers, and one carries yellow clustered blooms. Paint translucent petals, veined leaves, fine roots, and a few separate seed heads below. Keep the presentation observational and elegant, with no additional labels, measurements, or decorative border.\n\nArrange the tallest violet plant on the left, the compact white flowering plant in the center, and the yellow branching plant on the right. Their stems should emerge naturally from the corresponding root crowns, with leaves attached at believable nodes. Include one detached leaf and one seed head beneath each specimen, aligned loosely with that plant rather than scattered randomly. Subtle graphite construction marks may remain around a few petal edges. Use a consistent implied scale across the sheet, and keep the root systems from tangling together. The title must remain separate from every stem and blossom. The paper stays largely clean, with only gentle variation in the watercolor washes.\n\nTreat the image as a carefully composed study of invented but botanically plausible alpine plants, without claiming an exact real species identification. The violet specimen has slender upright stems, narrow alternating leaves, and a few hanging bell shaped flowers at different stages of opening. The central white specimen grows in a low rosette with broader slightly hairy leaves and short stalks supporting small five pointed blossoms. The yellow specimen branches modestly near the top, carrying tight clusters of tiny round flowers above toothed leaves. Each plant has a distinct root architecture: fine branching fibers on the violet plant, a compact fibrous crown on the white plant, and one thicker central root with smaller side branches on the yellow plant. Roots should taper naturally and remain attached to their crowns. Use small graphite accents to clarify leaf veins and flower structures without turning every edge into a heavy outline. The detached leaves show their undersides, revealing slightly paler colors and raised veins, while the seed heads provide a contrasting dry brown texture. Keep shadows extremely light and close to the paper so the sheet reads as an illustration rather than a floating specimen photograph. The title should be modest, evenly spaced, and legible, with no invented extra text elsewhere. Preserve a quiet hierarchy of fine detail, open paper, and three distinct growth habits, suitable for close visual comparison across the botanical forms.",
+    "scene_id": "alpine-study",
+    "scene_title": "An alpine botanical study",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 449,
+    "requested_traits": [
+      "Three botanical specimens",
+      "Title ALPINE STUDY",
+      "Watercolor and graphite",
+      "Whole plants including roots",
+      "Violet bells, white stars and yellow clusters",
+      "No extra labels",
+      "Attached leaves and root crowns",
+      "Detached parts grouped by plant",
+      "Distinct plausible root systems",
+      "Clean legible title",
+      "No claim of exact real species"
+    ],
+    "prompt_case_id": "pf-img100-20-t5",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 45.375145,
+    "comfy_server_seconds": 44.37,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 24,
+    "inflight_sample_count": 23,
+    "minimum_ram_available_bytes": 8594112512,
+    "minimum_commit_available_bytes": 18824183808,
+    "minimum_system_drive_free_bytes": 20274868224,
+    "maximum_sampled_device_gpu_used_mib": 2435
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-20-t5-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 380354,
+      "sha256": "c44512027c26fe213a4cfb979380c25ea045f7872233f29575e19a2af76dd7af",
+      "source_sha256": "23e6212f00c73480203502f88adbb0124f21300199c8d835b2208d74afaf8b35",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "9f5e9319f1dbcc5d287b35dc3b69dafccef9a3a5c03f68632aa98908df10f728",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "0561c982561d5459c23ebbbe4d1ef1ae734485c72868798a79d8f2a74b26afc9",
+        "text_characters": 2997,
+        "text_utf8_bytes": 2997,
+        "text_words": 460,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              640
+            ],
+            "total_padded_token_slots": 640
+          }
+        },
+        "tokenization_seconds": 0.0,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            640,
+            20480
+          ]
+        ],
+        "encoding_seconds": 56.32800000003772,
+        "recorded_at": "2026-10-21T01:10:44.906414+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-20-t5-s43.json",
+  "workflow_sha256": "1ac73ff33e46c92e9e480622cd213249c197f92baf3911047d9c9056a405e1c4",
+  "source_workflow_canonical_sha256": "7776d92fbc05cdcac37e2e4445f043949cb1390b540d3ebc429847f4c48e0523"
+}

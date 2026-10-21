@@ -1,0 +1,210 @@
+{
+  "id": "pf-img100-09-t5-s43",
+  "label": "Exploded mechanical coffee grinder",
+  "group": "image100",
+  "kind": "image",
+  "model_id": "flux3",
+  "model": "Abiray/flux-3-image-klein-sd-GGUF:Q4_K_M",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A manual coffee grinder appears in an exploded product view, with wooden handle, steel burrs, and glass jar.\n\nArrange the parts along one vertical assembly axis above a pale gray studio surface. Use warm walnut, brushed steel, clear glass, and a small amount of matte black rubber.\n\nThe crank and wooden knob float above the top cap, followed by the central shaft, paired burr pieces, main body, and collection jar. Every part remains separate and aligned so the assembly order is understandable. Give metal edges narrow highlights, walnut a fine visible grain, and the jar a thick transparent base. Add a soft contact shadow beneath the lowest component, with no labels or dimension text.\n\nUse a slightly elevated three quarter viewpoint so the tops and sides of the parts can be inspected. Keep the overall product compact, with clear gaps between successive pieces and no overlapping silhouettes that hide the burr shapes. The shaft passes conceptually through the center of the cap and body, with matching openings visible. Place a small threaded retaining ring beside its correct position on the axis, offset only enough to show its profile. The glass jar sits directly below the grinder body, its mouth aligned with the body’s lower threads. Lighting comes from a large soft panel at the upper left and a weaker fill on the right.\n\nMake the image explain a plausible manual mechanism through geometry and material detail. The crank is a short bent steel arm attached to a comfortable rounded wooden knob, with a visible mounting hole at its inner end. The top cap has a central bearing opening and a smooth rim that fits the body. A slender drive shaft descends from that bearing into the inner burr, while the outer burr forms a matching toothed ring. Suggest cutting teeth with crisp repeated grooves rather than decorative random spikes. Keep the inner and outer burrs proportionate so one can nest inside the other during assembly. The body is a brushed steel cylinder with a narrow rubber grip band, a clean top opening, and a threaded lower collar. The jar is a simple clear vessel with subtle refraction, its circular mouth becoming an ellipse in perspective. Show a few coffee beans beside the assembled axis near the surface as a scale reference, but do not scatter grounds across the floating components. Preserve consistent perspective and the same light direction on every piece. The background should remain neutral and unbranded, allowing fine reflections and edge separations to carry the image. Avoid arrows, diagram callouts, extra screws without a visible role, or impossible parts passing through each other. The final composition should read like a carefully art directed product explanation suitable for understanding how a small durable object is put together.",
+  "prompt_details": {
+    "conditioning_texts": {
+      "4.text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA manual coffee grinder appears in an exploded product view, with wooden handle, steel burrs, and glass jar.\n\nArrange the parts along one vertical assembly axis above a pale gray studio surface. Use warm walnut, brushed steel, clear glass, and a small amount of matte black rubber.\n\nThe crank and wooden knob float above the top cap, followed by the central shaft, paired burr pieces, main body, and collection jar. Every part remains separate and aligned so the assembly order is understandable. Give metal edges narrow highlights, walnut a fine visible grain, and the jar a thick transparent base. Add a soft contact shadow beneath the lowest component, with no labels or dimension text.\n\nUse a slightly elevated three quarter viewpoint so the tops and sides of the parts can be inspected. Keep the overall product compact, with clear gaps between successive pieces and no overlapping silhouettes that hide the burr shapes. The shaft passes conceptually through the center of the cap and body, with matching openings visible. Place a small threaded retaining ring beside its correct position on the axis, offset only enough to show its profile. The glass jar sits directly below the grinder body, its mouth aligned with the body’s lower threads. Lighting comes from a large soft panel at the upper left and a weaker fill on the right.\n\nMake the image explain a plausible manual mechanism through geometry and material detail. The crank is a short bent steel arm attached to a comfortable rounded wooden knob, with a visible mounting hole at its inner end. The top cap has a central bearing opening and a smooth rim that fits the body. A slender drive shaft descends from that bearing into the inner burr, while the outer burr forms a matching toothed ring. Suggest cutting teeth with crisp repeated grooves rather than decorative random spikes. Keep the inner and outer burrs proportionate so one can nest inside the other during assembly. The body is a brushed steel cylinder with a narrow rubber grip band, a clean top opening, and a threaded lower collar. The jar is a simple clear vessel with subtle refraction, its circular mouth becoming an ellipse in perspective. Show a few coffee beans beside the assembled axis near the surface as a scale reference, but do not scatter grounds across the floating components. Preserve consistent perspective and the same light direction on every piece. The background should remain neutral and unbranded, allowing fine reflections and edge separations to carry the image. Avoid arrows, diagram callouts, extra screws without a visible role, or impossible parts passing through each other. The final composition should read like a carefully art directed product explanation suitable for understanding how a small durable object is put together.",
+      "5.text": ""
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA manual coffee grinder appears in an exploded product view, with wooden handle, steel burrs, and glass jar.\n\nArrange the parts along one vertical assembly axis above a pale gray studio surface. Use warm walnut, brushed steel, clear glass, and a small amount of matte black rubber.\n\nThe crank and wooden knob float above the top cap, followed by the central shaft, paired burr pieces, main body, and collection jar. Every part remains separate and aligned so the assembly order is understandable. Give metal edges narrow highlights, walnut a fine visible grain, and the jar a thick transparent base. Add a soft contact shadow beneath the lowest component, with no labels or dimension text.\n\nUse a slightly elevated three quarter viewpoint so the tops and sides of the parts can be inspected. Keep the overall product compact, with clear gaps between successive pieces and no overlapping silhouettes that hide the burr shapes. The shaft passes conceptually through the center of the cap and body, with matching openings visible. Place a small threaded retaining ring beside its correct position on the axis, offset only enough to show its profile. The glass jar sits directly below the grinder body, its mouth aligned with the body’s lower threads. Lighting comes from a large soft panel at the upper left and a weaker fill on the right.\n\nMake the image explain a plausible manual mechanism through geometry and material detail. The crank is a short bent steel arm attached to a comfortable rounded wooden knob, with a visible mounting hole at its inner end. The top cap has a central bearing opening and a smooth rim that fits the body. A slender drive shaft descends from that bearing into the inner burr, while the outer burr forms a matching toothed ring. Suggest cutting teeth with crisp repeated grooves rather than decorative random spikes. Keep the inner and outer burrs proportionate so one can nest inside the other during assembly. The body is a brushed steel cylinder with a narrow rubber grip band, a clean top opening, and a threaded lower collar. The jar is a simple clear vessel with subtle refraction, its circular mouth becoming an ellipse in perspective. Show a few coffee beans beside the assembled axis near the surface as a scale reference, but do not scatter grounds across the floating components. Preserve consistent perspective and the same light direction on every piece. The background should remain neutral and unbranded, allowing fine reflections and edge separations to carry the image. Avoid arrows, diagram callouts, extra screws without a visible role, or impossible parts passing through each other. The final composition should read like a carefully art directed product explanation suitable for understanding how a small durable object is put together.",
+    "scene_id": "coffee-grinder",
+    "scene_title": "Exploded mechanical coffee grinder",
+    "tier": 5,
+    "tier_name": "extended",
+    "word_count": 458,
+    "requested_traits": [
+      "Exploded manual grinder",
+      "Wood, steel and glass",
+      "One vertical assembly axis",
+      "Neutral studio setting",
+      "Shaft and paired burrs",
+      "No labels or dimensions",
+      "Matching openings and aligned jar",
+      "Consistent three quarter perspective",
+      "Plausible nested burr mechanism",
+      "No unexplained fasteners",
+      "Distinct material reflections"
+    ],
+    "prompt_case_id": "pf-img100-09-t5",
+    "arm": "second"
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "flux3_image_klein_sd_Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_4b_int8_convrot.safetensors",
+      "type": "flux3",
+      "device": "cpu"
+    },
+    "3 VAELoader": {
+      "vae_name": "flux2-vae.safetensors"
+    },
+    "6 EmptyFlux2LatentImage": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "7 KSampler": {
+      "seed": 43,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 45.408371,
+    "comfy_server_seconds": 44.19,
+    "comfy_printed_seconds": null,
+    "stages_seconds": {},
+    "limits": "Factory trace and server totals have different boundaries. Observer node intervals include preparation/event delivery; not isolated kernel or weight-loading times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": null,
+    "context": {},
+    "encoder_cached": true,
+    "negative_encoder_cached": true
+  },
+  "resources": {
+    "sample_count": 24,
+    "inflight_sample_count": 23,
+    "minimum_ram_available_bytes": 7894192128,
+    "minimum_commit_available_bytes": 19346464768,
+    "minimum_system_drive_free_bytes": 20275863552,
+    "maximum_sampled_device_gpu_used_mib": 1927
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "quality_scope": "Limited sampled review; no systematic full-resolution/per-trait/full-rate quality score.",
+    "independent_public_copy_decode": true
+  },
+  "findings": [
+    "All50thumbnails show recognizable requested scene families.",
+    "No blank or colored-noise output observed.",
+    "Longer briefs visibly affect composition, supporting details and poster layout.",
+    "Fine anatomy, exact lettering, object-part geometry and all requested constraints remain unscored at full resolution."
+  ],
+  "media": [
+    {
+      "path": "media/pf-img100-09-t5-s43.png",
+      "mime_type": "image/png",
+      "size_bytes": 276910,
+      "sha256": "ac473dd27fd0752c2383399fdf1a642035463dd4b95fc38fe12fefc8b24abfd4",
+      "source_sha256": "10032791aa2fa92ab59893164dbd7932aa1eb3ac14f69f163beb179b88fb28a4",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "b92d6be841090b68e956e618e4e81c4fe6dd1524c5cc547caf13be01983a7ee7",
+      "metadata_handling": "PNG re-encoded losslessly without ancillarymetadata; decodedpixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "encoding": {
+    "token_probes": [
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "17e2182c34db1eb0de617b7c27cf8d8ce652865c81997481f47534319187b6f6",
+        "text_characters": 2873,
+        "text_utf8_bytes": 2875,
+        "text_words": 469,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              560
+            ],
+            "total_padded_token_slots": 560
+          }
+        },
+        "tokenization_seconds": 0.014999999955762178,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            560,
+            20480
+          ]
+        ],
+        "encoding_seconds": 53.21900000004098,
+        "recorded_at": "2026-10-21T01:04:46.764471+00:00"
+      },
+      {
+        "tokenizer_settings": {
+          "qwen3vl_4b": {
+            "max_length": 99999999,
+            "min_length": 1,
+            "pad_to_max_length": false,
+            "pad_token": 151643
+          }
+        },
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "text_characters": 0,
+        "text_utf8_bytes": 0,
+        "text_words": 0,
+        "actual_token_chunks": {
+          "qwen3vl_4b": {
+            "chunk_lengths": [
+              80
+            ],
+            "total_padded_token_slots": 80
+          }
+        },
+        "tokenization_seconds": 0.125,
+        "tokenizer_class": "Flux3Tokenizer",
+        "prompt_shortened_by_this_adapter": false,
+        "padding_is_not_content_token_count": true,
+        "encoding_status": "completed",
+        "conditioning_shapes": [
+          [
+            1,
+            80,
+            20480
+          ]
+        ],
+        "encoding_seconds": 107.25,
+        "recorded_at": "2026-10-20T23:01:19.412810+00:00"
+      }
+    ],
+    "encoder_cached": true,
+    "token_probe_may_be_reused_from_cached_encoding": true,
+    "interpretation": "Tokenprobes are observations fromthe last actualencoding of that text; cachedrequests reuse them. An encoding_seconds value on a reused probe is not new encodingtime for thisrequest. Paddedslots are not content-onlytokens."
+  },
+  "workflow_path": "workflows/pf-img100-09-t5-s43.json",
+  "workflow_sha256": "e8436d7ff85453036e97b7cf659428ca522a891cb75ace4826cf67c79dfc0158",
+  "source_workflow_canonical_sha256": "a64a484fdd9f72fce996e7d15ce058f110a9d1be942b701eb40184310447c3b4"
+}

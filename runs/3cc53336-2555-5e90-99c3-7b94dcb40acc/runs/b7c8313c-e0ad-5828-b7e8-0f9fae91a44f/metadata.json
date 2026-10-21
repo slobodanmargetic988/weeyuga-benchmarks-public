@@ -1,0 +1,51 @@
+{
+  "id": "b7c8313c-e0ad-5828-b7e8-0f9fae91a44f",
+  "kind": "media-generation",
+  "title": "Predator media: Wan2.1 · baseline and cancelled repeat",
+  "date": "2026-10-21",
+  "started_at": "2026-10-21T03:30:00Z",
+  "git_sha": "63be2f9b82ad0dac88a7ceaa28a9cf3154125a18",
+  "hardware": "predator",
+  "hardware_label": "Predator · GTX 1060 6 GB · 28 GB RAM · Windows",
+  "engine": "comfyui",
+  "harness": "packet-foundry-media-v1",
+  "model_family": "generation",
+  "model_sizes": [
+    "Wan-AI/Wan2.1-T2V-1.3B"
+  ],
+  "task_kind": "media-generation",
+  "tags": [
+    "image",
+    "video",
+    "music",
+    "retained-failures"
+  ],
+  "headline": "1 retained outputs · 1 accepted results · 2 recorded attempts · median Factory trace 3846.2s",
+  "janie_blurb_md": "[Browse the complete campaign and media](/benchmarks/predator-media-20261021.html). [Read the findings](/findings/images-video-music-on-6gb.html).",
+  "janie_blurb_status": "published",
+  "caveat": "Technical delivery and media decoding do not establish visual or musical quality. Timings include adapter overhead; cache behavior differs between runs. Failed and cancelled attempts remain in the evidence.",
+  "caveat_severity": "warning",
+  "methodology_ref": "packet-foundry-media-v1",
+  "methodology_deviations_md": "Source commit identifies ComfyUI 0.42.1. Private bridge revisions and workflow hashes, where captured, are recorded separately in the campaign evidence. No clean matched-quality comparison or isolated quantization speedup is claimed.",
+  "results_table": [],
+  "cells": [],
+  "n_calls_total": 2,
+  "n_errors_total": 1,
+  "chart_spec": null,
+  "site_grade": "standard",
+  "site_grade_reason": "Retained media with explicit verification and quality limitations",
+  "raw_data_urls": {
+    "jsonl": "/data/predator-media-20261021/runs/b7c8313c-e0ad-5828-b7e8-0f9fae91a44f/run.jsonl",
+    "md": "/data/predator-media-20261021/runs/b7c8313c-e0ad-5828-b7e8-0f9fae91a44f/run.md",
+    "log": "/data/predator-media-20261021/failures.json",
+    "gitea_dir": "/data/predator-media-20261021/runs/b7c8313c-e0ad-5828-b7e8-0f9fae91a44f/metadata.json"
+  },
+  "synthesis_doc": "/findings/images-video-music-on-6gb.html",
+  "synthesis_docs_all": [
+    "/findings/images-video-music-on-6gb.html"
+  ],
+  "related_ids": [],
+  "status": "complete",
+  "visibility": "public",
+  "media_group": "wan21-small-v1"
+}
