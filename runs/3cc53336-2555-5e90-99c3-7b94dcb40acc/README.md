@@ -4,7 +4,7 @@ Real local-hardware observations from October 20–21, 2026, using a Windows com
 
 ## Coverage
 
-The archive retains **133 output files**: **120 images, 11 videos and two music samples**. Of those, 132 were accepted and acknowledged by the Warehouse; one additional Qwen image finished locally but delivery was cancelled after network and lease failures. The image total includes the exact 100-image prompt-complexity suite, ten earlier image outputs and a ten-image Qwen Image 2.1 Turbo follow-up. Two pairs of early accepted images have identical original file hashes, so the archive contains **131 unique original media byte sequences**, while preserving every delivery individually.
+The archive retains **143 output files**: **130 images, 11 videos and two music samples**. Of those, 142 were accepted and acknowledged by the Warehouse; one additional Qwen image finished locally but delivery was cancelled after network and lease failures. The image total includes the exact 100-image prompt-complexity suite, ten earlier image outputs, ten Qwen Turbo Q4 follow-up outputs and ten matched Q8 comparison outputs. Two pairs of early accepted images have identical original file hashes, so the archive contains **141 unique original media byte sequences**, while preserving every delivery individually.
 
 Eleven video contact sheets and the image used as LTX video input are derived reference material, not additional model outputs. Two synthetic codec-preflight MP4 fixtures are excluded from the model gallery and generation counts.
 
@@ -48,3 +48,8 @@ Ten further local images use the distinct Unsloth Qwen Image 2.1 Turbo Q4_K_M ch
 The production cache finding is supported by all 50 prior FLUX pairs: every second request reused both conditioning outputs while sampling again. Excluding initial loading, native medians were 70.05 s for the new brief and 38.49 s for its next seed. The Qwen Turbo pair took 320.246 s then 95.234 s; its first included model loading, so that delta combines startup/model and encoding reuse. `seed-variant-cache-findings.json` separates these scopes, includes the actual measured gaps and maps all 50 FLUX pairs to unchanged public records. No five-variant batch was tested or extrapolated as measured.
 
 Turbo model terms: Qwen research license; not Apache-2.0. https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/fc13ba1986fcb905854dc8de2f52eee395f49b5b/LICENSE Workflow attribution and MIT notice: `qwen-turbo-workflow-NOTICE.md`. Existing model/media license limitations remain in force; no weights are redistributed.
+
+
+## Matched Qwen Turbo Q4/Q8 follow-up
+
+Ten actual Q8 outputs reuse the exact original Q4 briefs/seeds/order. The earlier 133 generated files and 140 attempt records remain byte-for-byte in their original per-attempt records/media/workflows. All ten new outputs have independent original-PNG visual notes, real acknowledgement/decoding/attachment checks and native comparable ten-case experiments. qwen-turbo-q4-q8-comparison.json separates the initial request, next seed of the same brief and eight new-brief population; it maps each side-by-side pair to its public records and exact timing/cache context. Q4 originals were not regenerated. No automatic aesthetic superiority, isolated quantization speedup, whole-VRAM residency or five-variant timing is claimed. `append-audit-qwen-turbo-q8.json` records the additional PNG checks and preserved baseline hashes. Existing workflow MIT notice and model/media terms remain in force; no weights are redistributed.

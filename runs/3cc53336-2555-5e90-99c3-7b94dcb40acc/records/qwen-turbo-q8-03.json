@@ -1,0 +1,151 @@
+{
+  "id": "qwen-turbo-q8-03",
+  "label": "Qwen Image 2.1 Turbo Q8_0 · New brief, retained Q8 runtime · seed 44",
+  "group": "qwen21-turbo-q8-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q8",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q8_0",
+  "seed": 44,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph.",
+  "prompt_details": {
+    "word_count": 19,
+    "complexity": "Short landscape",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q8_0.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 44
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 629.011242,
+    "comfy_server_seconds": 620.242,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 457.125,
+      "node_10_observer_receive_interval": 0.030999999959021807,
+      "node_9_observer_receive_interval": 0.031000000017229468,
+      "node_6_observer_receive_interval": 103.73499999998603,
+      "node_7_observer_receive_interval": 58.18700000003446,
+      "node_8_observer_receive_interval": 0.9529999999795109
+    },
+    "limits": "Native execution, Factory traces and delivery have distinct boundaries. Observer node intervals include preparation/loading/event delivery rather than isolated kernels."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained Q8 runtime",
+      "native_inter_run_gap_seconds": 29.801,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 305,
+      "inflight_sample_count": 304,
+      "minimum_ram_available_bytes": 3119046656,
+      "minimum_commit_available_bytes": 6233202688,
+      "minimum_system_drive_free_bytes": 18639925248,
+      "maximum_sampled_device_gpu_used_mib": 3696
+    },
+    "limits": "Device-wide samples include display and other workloads. No dedicated-VRAM residency or absence of shared-memory paging is established."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Full actual composed conditioning text is retained; exact token truncation was not instrumented."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of this original 512×512 PNG, distinct from technical delivery. No objective aesthetic superiority is inferred."
+  },
+  "findings": [
+    "Coherent lake-and-mountain landscape with similar framing and a yellow craft near the rocky shore.",
+    "Turquoise water, snowy mountains and sunrise highlights follow the brief. The canoe-like object remains heavily cropped.",
+    "Reflections, snow, trees and rocky shore are distinct, though the mountain texture remains granular.",
+    "Mountain and shoreline arrangement is plausible; the yellow object's complete canoe geometry cannot be assessed.",
+    "No text requested or apparent.",
+    "Canoe is again cropped and not fully legible.",
+    "Fine speckling/grain remains visible."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q8-03.png",
+      "mime_type": "image/png",
+      "size_bytes": 461825,
+      "sha256": "2dfbd05bf21f7fba65aea51c89633111550da5db80e79b620db256cff1785f15",
+      "source_sha256": "bd23c14a7cc97582b0205a230fd08a3243b511a34f5fc32b9e409b6d622c8057",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "3fd1f8ec30960ff1795b4867e51e56a7b40a88f0f1b53310e81753ccac34849f",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q8-03.json",
+  "workflow_sha256": "dd028742ba3ee4584cd009135885fba7acc54e66f7abc6351f1414c348489d84",
+  "source_workflow_canonical_sha256": "ef81598b9a62fdd1ee464e24f262405b5412666d2dcb30a40be97f36714228f6",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-03",
+    "q4_media": "media/qwen-turbo-03.png",
+    "comparison_path": "qwen-turbo-q4-q8-comparison.json"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "qwen-turbo-q8-10",
+  "label": "Qwen Image 2.1 Turbo Q8_0 · New brief, retained Q8 runtime · seed 51",
+  "group": "qwen21-turbo-q8-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q8",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q8_0",
+  "seed": 51,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "Create a highly detailed cinematic architectural illustration of a remote mountain observatory at blue hour after a light snowfall. The building occupies the right two-thirds of the square image: a circular pale-stone base supports one weathered copper dome, whose open viewing slit points toward the upper left. A narrow exterior staircase with dark iron handrails climbs from a small lower entrance to a balcony; every step has a thin undisturbed layer of snow. One adult astronomer in a dark red winter coat stands on the balcony with a small white notebook held closed in one gloved hand, looking toward the sky. Place a warm amber lamp immediately above the entrance, creating a pool of light on the stone without illuminating the whole landscape. In the lower left foreground, a crooked pine tree and two exposed granite rocks frame a winding path that leads toward the building. Behind the observatory, show distant mountain ridges fading from slate blue into violet mist. The sky contains scattered sharp stars and a faint natural Milky Way band, with no oversized planets or fantasy moons. Balance warm interior light against cold ambient snow light, use physically plausible perspective, careful separation of the staircase rails and the figure, and visible differences between copper, stone, glass, fabric and snow. The final scene should feel quiet, inhabited and believable. Do not add titles, labels, logos, watermarks, extra people, extra domes or duplicate staircases.",
+  "prompt_details": {
+    "word_count": 235,
+    "complexity": "Elaborate constraints",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nCreate a highly detailed cinematic architectural illustration of a remote mountain observatory at blue hour after a light snowfall. The building occupies the right two-thirds of the square image: a circular pale-stone base supports one weathered copper dome, whose open viewing slit points toward the upper left. A narrow exterior staircase with dark iron handrails climbs from a small lower entrance to a balcony; every step has a thin undisturbed layer of snow. One adult astronomer in a dark red winter coat stands on the balcony with a small white notebook held closed in one gloved hand, looking toward the sky. Place a warm amber lamp immediately above the entrance, creating a pool of light on the stone without illuminating the whole landscape. In the lower left foreground, a crooked pine tree and two exposed granite rocks frame a winding path that leads toward the building. Behind the observatory, show distant mountain ridges fading from slate blue into violet mist. The sky contains scattered sharp stars and a faint natural Milky Way band, with no oversized planets or fantasy moons. Balance warm interior light against cold ambient snow light, use physically plausible perspective, careful separation of the staircase rails and the figure, and visible differences between copper, stone, glass, fabric and snow. The final scene should feel quiet, inhabited and believable. Do not add titles, labels, logos, watermarks, extra people, extra domes or duplicate staircases."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nCreate a highly detailed cinematic architectural illustration of a remote mountain observatory at blue hour after a light snowfall. The building occupies the right two-thirds of the square image: a circular pale-stone base supports one weathered copper dome, whose open viewing slit points toward the upper left. A narrow exterior staircase with dark iron handrails climbs from a small lower entrance to a balcony; every step has a thin undisturbed layer of snow. One adult astronomer in a dark red winter coat stands on the balcony with a small white notebook held closed in one gloved hand, looking toward the sky. Place a warm amber lamp immediately above the entrance, creating a pool of light on the stone without illuminating the whole landscape. In the lower left foreground, a crooked pine tree and two exposed granite rocks frame a winding path that leads toward the building. Behind the observatory, show distant mountain ridges fading from slate blue into violet mist. The sky contains scattered sharp stars and a faint natural Milky Way band, with no oversized planets or fantasy moons. Balance warm interior light against cold ambient snow light, use physically plausible perspective, careful separation of the staircase rails and the figure, and visible differences between copper, stone, glass, fabric and snow. The final scene should feel quiet, inhabited and believable. Do not add titles, labels, logos, watermarks, extra people, extra domes or duplicate staircases."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q8_0.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 51
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 438.158993,
+    "comfy_server_seconds": 421.721,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 271.4529999999795,
+      "node_10_observer_receive_interval": 0.09399999998277053,
+      "node_9_observer_receive_interval": 0.07800000003771856,
+      "node_6_observer_receive_interval": 109.71899999998277,
+      "node_7_observer_receive_interval": 38.34399999998277,
+      "node_8_observer_receive_interval": 1.5310000000172295
+    },
+    "limits": "Native execution, Factory traces and delivery have distinct boundaries. Observer node intervals include preparation/loading/event delivery rather than isolated kernels."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained Q8 runtime",
+      "native_inter_run_gap_seconds": 36.492,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 214,
+      "inflight_sample_count": 213,
+      "minimum_ram_available_bytes": 1676922880,
+      "minimum_commit_available_bytes": 6116065280,
+      "minimum_system_drive_free_bytes": 18656489472,
+      "maximum_sampled_device_gpu_used_mib": 3730
+    },
+    "limits": "Device-wide samples include display and other workloads. No dedicated-VRAM residency or absence of shared-memory paging is established."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Full actual composed conditioning text is retained; exact token truncation was not instrumented."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of this original 512×512 PNG, distinct from technical delivery. No objective aesthetic superiority is inferred."
+  },
+  "findings": [
+    "Coherent near-matched observatory scene with the same dome, figure, staircase and mountain/pine framing.",
+    "Main composition and lighting remain faithful. The sky still lacks visible stars or Milky Way, and the figure's skyward gaze is not clearly conveyed.",
+    "Copper-like dark dome, smooth pale wall, snow, iron rails and red coat are distinguishable.",
+    "Main architecture remains plausible; staircase and rail outlines change slightly without an obvious clear improvement.",
+    "No requested or apparent title, logo or watermark.",
+    "Requested stars/Milky Way are still missing.",
+    "Skyward gaze remains unclear.",
+    "Exact foreground rock count and fine masonry detail remain uncertain."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q8-10.png",
+      "mime_type": "image/png",
+      "size_bytes": 407712,
+      "sha256": "cb3c5d829cb30129f74442fefc2032f8be35ecfbd9d81c4b81472505ed7a10bf",
+      "source_sha256": "13f28784aab93b227102174e63d0d0570d6880486a6d60d92cd6d42ddafed3d9",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "d25571a0a9ac6a2aedb4569c01b8937b12fca6d4260f257881d456a5cbe86eb9",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q8-10.json",
+  "workflow_sha256": "8791ddedb651d9872e8fee6b81a8b5492ff3d098ef47b60dc5b5c3c7d3770c8e",
+  "source_workflow_canonical_sha256": "4b28b630f067f5cf619174356be4333821e8a63cd215c97d805dd0377e2020e1",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-10",
+    "q4_media": "media/qwen-turbo-10.png",
+    "comparison_path": "qwen-turbo-q4-q8-comparison.json"
+  }
+}

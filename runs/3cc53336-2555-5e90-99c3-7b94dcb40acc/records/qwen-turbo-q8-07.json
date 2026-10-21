@@ -1,0 +1,151 @@
+{
+  "id": "qwen-turbo-q8-07",
+  "label": "Qwen Image 2.1 Turbo Q8_0 · New brief, retained Q8 runtime · seed 48",
+  "group": "qwen21-turbo-q8-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q8",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q8_0",
+  "seed": 48,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "An editorial portrait of an adult female ceramic artist in her forties working in a sunlit pottery studio. She wears a blue linen apron over a cream shirt and calmly holds a small unfinished bowl in both hands, fingers naturally curled around the rim. Her face is clear and expressive, with a few silver strands in dark curly hair. Shelves of glazed pottery remain softly out of focus behind her. Frame from the waist upward, eye-level camera, gentle window light from the left, documentary realism.",
+  "prompt_details": {
+    "word_count": 85,
+    "complexity": "Portrait / hands",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nAn editorial portrait of an adult female ceramic artist in her forties working in a sunlit pottery studio. She wears a blue linen apron over a cream shirt and calmly holds a small unfinished bowl in both hands, fingers naturally curled around the rim. Her face is clear and expressive, with a few silver strands in dark curly hair. Shelves of glazed pottery remain softly out of focus behind her. Frame from the waist upward, eye-level camera, gentle window light from the left, documentary realism."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nAn editorial portrait of an adult female ceramic artist in her forties working in a sunlit pottery studio. She wears a blue linen apron over a cream shirt and calmly holds a small unfinished bowl in both hands, fingers naturally curled around the rim. Her face is clear and expressive, with a few silver strands in dark curly hair. Shelves of glazed pottery remain softly out of focus behind her. Frame from the waist upward, eye-level camera, gentle window light from the left, documentary realism."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q8_0.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 48
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 453.319236,
+    "comfy_server_seconds": 447.995,
+    "stages_seconds": {
+      "node_2_observer_receive_interval": 7.344000000040978,
+      "node_3_observer_receive_interval": 119.68799999996554,
+      "node_12_observer_receive_interval": 0.015000000013969839,
+      "node_11_observer_receive_interval": 0.01600000000325963,
+      "node_1_observer_receive_interval": 0.7970000000204891,
+      "node_5_observer_receive_interval": 0.030999999959021807,
+      "node_10_observer_receive_interval": 0,
+      "node_9_observer_receive_interval": 0.031000000017229468,
+      "node_6_observer_receive_interval": 267.98499999998603,
+      "node_7_observer_receive_interval": 51.20300000003772,
+      "node_8_observer_receive_interval": 0.7969999999622814
+    },
+    "limits": "Native execution, Factory traces and delivery have distinct boundaries. Observer node intervals include preparation/loading/event delivery rather than isolated kernels."
+  },
+  "cache": {
+    "cached_nodes": [
+      "4"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained Q8 runtime",
+      "native_inter_run_gap_seconds": 27.12,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 220,
+      "inflight_sample_count": 219,
+      "minimum_ram_available_bytes": 282181632,
+      "minimum_commit_available_bytes": 6292496384,
+      "minimum_system_drive_free_bytes": 18659364864,
+      "maximum_sampled_device_gpu_used_mib": 3316
+    },
+    "limits": "Device-wide samples include display and other workloads. No dedicated-VRAM residency or absence of shared-memory paging is established."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Full actual composed conditioning text is retained; exact token truncation was not instrumented."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of this original 512×512 PNG, distinct from technical delivery. No objective aesthetic superiority is inferred."
+  },
+  "findings": [
+    "Similarly convincing waist-up artist portrait with clear face and bowl supported in both hands.",
+    "Main clothing, studio background, dark curls and lighting match. Silver strands remain unclear and the hands again support the side/underside of the bowl rather than both gripping its rim.",
+    "Skin, blue fabric, cream shirt and matte pottery are well differentiated.",
+    "Broad face/body proportions and hand contacts remain plausible; small overlapping fingers cannot be fully counted. No obvious extra limb.",
+    "No text requested or apparent.",
+    "Silver hair specificity is not clear.",
+    "Precise fingers-around-rim pose remains only partly followed."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q8-07.png",
+      "mime_type": "image/png",
+      "size_bytes": 417436,
+      "sha256": "c24819ceed4e04d73059569d9e4646e9985ecd0aa203bb8d964c95ec482bc6d0",
+      "source_sha256": "4aeb59be6bebadd8a76b0b34e67b5449d39f25df2eaf687bb15ebd10a8ffb4a1",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "b9e6ab5eea8a74fcd8a24538012a56b43cf895ab52882cdd344ca27ed6045122",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q8-07.json",
+  "workflow_sha256": "eae615001b783f4b1d5cee30af8558fbf24e3df02f50552b8a3e5eebc5c3d531",
+  "source_workflow_canonical_sha256": "ebdf9181648c14f60f36d75e80a3fbd43a7c2e2a78454290c31f81ff44f2d1db",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-07",
+    "q4_media": "media/qwen-turbo-07.png",
+    "comparison_path": "qwen-turbo-q4-q8-comparison.json"
+  }
+}

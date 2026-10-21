@@ -1,0 +1,151 @@
+{
+  "id": "qwen-turbo-q8-08",
+  "label": "Qwen Image 2.1 Turbo Q8_0 · New brief, retained Q8 runtime · seed 49",
+  "group": "qwen21-turbo-q8-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q8",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q8_0",
+  "seed": 49,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A charming small brass robot with a round glass head stands on a wooden step stool inside an enormous old library, carefully returning a red book to a high shelf. The robot has two articulated arms and three visible fingers on each hand. A tiny blue mechanical bird perches on its shoulder. Bookshelves curve toward a domed ceiling painted with constellations; the far aisle is illuminated by warm amber lamps. Render as a detailed hand-painted storybook illustration with teal shadows, golden highlights and a clear focal point. Keep the robot, stool and book visibly separate, with no extra limbs, no captions and no written lettering.",
+  "prompt_details": {
+    "word_count": 105,
+    "complexity": "Stylized story scene",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA charming small brass robot with a round glass head stands on a wooden step stool inside an enormous old library, carefully returning a red book to a high shelf. The robot has two articulated arms and three visible fingers on each hand. A tiny blue mechanical bird perches on its shoulder. Bookshelves curve toward a domed ceiling painted with constellations; the far aisle is illuminated by warm amber lamps. Render as a detailed hand-painted storybook illustration with teal shadows, golden highlights and a clear focal point. Keep the robot, stool and book visibly separate, with no extra limbs, no captions and no written lettering."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA charming small brass robot with a round glass head stands on a wooden step stool inside an enormous old library, carefully returning a red book to a high shelf. The robot has two articulated arms and three visible fingers on each hand. A tiny blue mechanical bird perches on its shoulder. Bookshelves curve toward a domed ceiling painted with constellations; the far aisle is illuminated by warm amber lamps. Render as a detailed hand-painted storybook illustration with teal shadows, golden highlights and a clear focal point. Keep the robot, stool and book visibly separate, with no extra limbs, no captions and no written lettering."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q8_0.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 49
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 412.481696,
+    "comfy_server_seconds": 398.832,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 258.93800000002375,
+      "node_10_observer_receive_interval": 0.061999999976251274,
+      "node_9_observer_receive_interval": 0.0940000000409782,
+      "node_6_observer_receive_interval": 106.93799999996554,
+      "node_7_observer_receive_interval": 31.46799999999348,
+      "node_8_observer_receive_interval": 1.0160000000032596
+    },
+    "limits": "Native execution, Factory traces and delivery have distinct boundaries. Observer node intervals include preparation/loading/event delivery rather than isolated kernels."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained Q8 runtime",
+      "native_inter_run_gap_seconds": 25.972,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 201,
+      "inflight_sample_count": 200,
+      "minimum_ram_available_bytes": 1740980224,
+      "minimum_commit_available_bytes": 6278934528,
+      "minimum_system_drive_free_bytes": 18658504704,
+      "maximum_sampled_device_gpu_used_mib": 3708
+    },
+    "limits": "Device-wide samples include display and other workloads. No dedicated-VRAM residency or absence of shared-memory paging is established."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Full actual composed conditioning text is retained; exact token truncation was not instrumented."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of this original 512×512 PNG, distinct from technical delivery. No objective aesthetic superiority is inferred."
+  },
+  "findings": [
+    "Coherent and detailed library illustration with a more explicitly articulated robot placing a red book, a wooden stool and a recognizable small blue bird.",
+    "Main scene and palette are followed. The head is predominantly opaque brass with a small blue porthole, weakening the requested round glass-head detail.",
+    "Brass body and painted wood/books read well, but the head looks mainly metallic rather than glass.",
+    "Arms and feet are more clearly articulated and bird is legible. Small fingers still cannot be confidently counted from overlapping poses.",
+    "No legible caption or written lettering is apparent.",
+    "Head material departs from the requested glass head.",
+    "Exact three-visible-fingers count remains uncertain."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q8-08.png",
+      "mime_type": "image/png",
+      "size_bytes": 524628,
+      "sha256": "1d78cf07753e1db1757a5fe7c53a9a39a7a397092be7c92e3b941f7e31133768",
+      "source_sha256": "214e9ed46256b38fa389e32f86f98883dbbf6d9e148335276ea15044c2fdf9e0",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "1a51d6861e5d4dd838b0af9ab77e7e41724b9ddbb5a5e5a553698bf00ae1c794",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q8-08.json",
+  "workflow_sha256": "479f4f07d0cce3deb9126d0643a630d23f27506562a2f4676bae8b84b6411fcd",
+  "source_workflow_canonical_sha256": "7897c2a36cd108a049cac98eb3c71eb5119582b9eb15dc3f43357600ee67ae14",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-08",
+    "q4_media": "media/qwen-turbo-08.png",
+    "comparison_path": "qwen-turbo-q4-q8-comparison.json"
+  }
+}

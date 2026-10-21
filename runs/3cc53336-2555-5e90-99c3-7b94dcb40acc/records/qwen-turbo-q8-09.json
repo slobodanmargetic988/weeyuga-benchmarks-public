@@ -1,0 +1,151 @@
+{
+  "id": "qwen-turbo-q8-09",
+  "label": "Qwen Image 2.1 Turbo Q8_0 · New brief, retained Q8 runtime · seed 50",
+  "group": "qwen21-turbo-q8-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q8",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q8_0",
+  "seed": 50,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs.",
+  "prompt_details": {
+    "word_count": 128,
+    "complexity": "Crowded composition",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q8_0.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 50
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 506.57207,
+    "comfy_server_seconds": 496.444,
+    "stages_seconds": {
+      "node_2_observer_receive_interval": 7.5,
+      "node_3_observer_receive_interval": 119.32799999997951,
+      "node_12_observer_receive_interval": 0.01600000000325963,
+      "node_11_observer_receive_interval": 0.015000000013969839,
+      "node_1_observer_receive_interval": 0.75,
+      "node_5_observer_receive_interval": 0.046999999962281436,
+      "node_10_observer_receive_interval": 0.01600000000325963,
+      "node_9_observer_receive_interval": 0,
+      "node_6_observer_receive_interval": 304.0780000000377,
+      "node_7_observer_receive_interval": 62.68699999997625,
+      "node_8_observer_receive_interval": 1.1410000000032596
+    },
+    "limits": "Native execution, Factory traces and delivery have distinct boundaries. Observer node intervals include preparation/loading/event delivery rather than isolated kernels."
+  },
+  "cache": {
+    "cached_nodes": [
+      "4"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained Q8 runtime",
+      "native_inter_run_gap_seconds": 38.627,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 244,
+      "inflight_sample_count": 243,
+      "minimum_ram_available_bytes": 287199232,
+      "minimum_commit_available_bytes": 6060220416,
+      "minimum_system_drive_free_bytes": 18655449088,
+      "maximum_sampled_device_gpu_used_mib": 3322
+    },
+    "limits": "Device-wide samples include display and other workloads. No dedicated-VRAM residency or absence of shared-memory paging is established."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Full actual composed conditioning text is retained; exact token truncation was not instrumented."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of this original 512×512 PNG, distinct from technical delivery. No objective aesthetic superiority is inferred."
+  },
+  "findings": [
+    "Coherent market transaction in a very similar composition, with three produce crates and the requested two main adults.",
+    "Most named colors, objects and lighting are followed. The small handoff area still does not clearly establish a paper bag; tiny sailboats cannot be confidently counted.",
+    "Fabric, vegetables and wooden crates read distinctly; the distant harbor remains soft.",
+    "Vendor posture changes slightly and silhouettes remain plausible. Fingers at the handoff are too small/occluded to certify anatomy or grasp.",
+    "No prominent legible sign or watermark appears.",
+    "Paper bag and handoff remain ambiguous.",
+    "Fine hand detail and exact boat count remain uncertain."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q8-09.png",
+      "mime_type": "image/png",
+      "size_bytes": 440918,
+      "sha256": "582d6cbd288214bc1fe72d967f4fc8dfe6e02877cdc911ad6239b69a312bee6c",
+      "source_sha256": "8899960bd59e443153c8b42af68860fc6b9424e1e976d7ca8146fdfaa72f1d05",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "78d6c81f60e9b48d08ff057e3eaf9474bb55b3e666a5f5fe2936fa92182b6f05",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q8-09.json",
+  "workflow_sha256": "13e5fd449adf21786f0ec920a1a69f396b17c54c1a2f9f6fa559f8c121f822eb",
+  "source_workflow_canonical_sha256": "a2c1ef795a8cb5cf39457e1cf0af2ac51c7bc10b1dde2cdf6038633d3ef410fc",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-09",
+    "q4_media": "media/qwen-turbo-09.png",
+    "comparison_path": "qwen-turbo-q4-q8-comparison.json"
+  }
+}
