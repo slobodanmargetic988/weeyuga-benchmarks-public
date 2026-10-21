@@ -1,0 +1,144 @@
+{
+  "id": "qwen-turbo-05",
+  "label": "Qwen Image 2.1 Turbo Q4_K_M · New brief, retained model runtime · seed 46",
+  "group": "qwen21-turbo-q4km-ten",
+  "kind": "image",
+  "model_id": "qwen-turbo",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q4_K_M",
+  "seed": 46,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A cozy neighborhood bakery storefront on a rainy evening. The main sign clearly reads \"MORNING BREAD\" in cream block letters. Warm light glows through the windows, a bicycle leans beside the door, wet paving reflects the orange interior, realistic street photograph.",
+  "prompt_details": {
+    "word_count": 41,
+    "complexity": "Readable sign",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA cozy neighborhood bakery storefront on a rainy evening. The main sign clearly reads \"MORNING BREAD\" in cream block letters. Warm light glows through the windows, a bicycle leans beside the door, wet paving reflects the orange interior, realistic street photograph."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA cozy neighborhood bakery storefront on a rainy evening. The main sign clearly reads \"MORNING BREAD\" in cream block letters. Warm light glows through the windows, a bicycle leans beside the door, wet paving reflects the orange interior, realistic street photograph."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 46
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 201.997778,
+    "comfy_server_seconds": 199.64,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 102.10899999999674,
+      "node_10_observer_receive_interval": 0.01600000000325963,
+      "node_9_observer_receive_interval": 0,
+      "node_6_observer_receive_interval": 68.81200000003446,
+      "node_7_observer_receive_interval": 28.625,
+      "node_8_observer_receive_interval": 0.06299999996554106
+    },
+    "limits": "Native server boundaries, factory attempt traces and observed delivery have different timing scopes. Observer node intervals include loading/preparation/event delivery, not isolated kernel or weight-only times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained model runtime",
+      "native_inter_run_gap_seconds": 16.283,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 99,
+      "inflight_sample_count": 98,
+      "minimum_ram_available_bytes": 4295344128,
+      "minimum_commit_available_bytes": 11412852736,
+      "minimum_system_drive_free_bytes": 18669809664,
+      "maximum_sampled_device_gpu_used_mib": 4351
+    },
+    "limits": "Device-wide GPU observations include display and other workloads. These sampled extrema do not establish dedicated-VRAM residency or absence of shared-memory paging."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Exact Qwen encoder token truncation was not instrumented. The complete actual composed conditioning text is retained."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of the original 512×512 PNG; no scored quality benchmark and no causal attribution to quantization or schedule."
+  },
+  "findings": [
+    "A coherent rainy-evening bakery storefront with a legible sign, bicycle, warm windows and wet paving.",
+    "The main sign visibly reads exactly MORNING BREAD in large cream block letters. Bicycle, orange interior and reflected light are present.",
+    "Brick, glazing and wet paving read distinctly; the dark storefront feels photograph-like.",
+    "Storefront perspective and bicycle placement are broadly plausible at this scale; fine bicycle detail is somewhat soft.",
+    "Exact requested wording MORNING BREAD is visibly correct. This is a subjective visual transcription, not OCR or an automated text benchmark.",
+    "Fine bicycle/spoke details are soft at the supplied resolution."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-05.png",
+      "mime_type": "image/png",
+      "size_bytes": 434268,
+      "sha256": "94e64b09278ffff4feb04c3197545dd8d6371b281a514d0e3d1cf8550648d919",
+      "source_sha256": "5a9008f775161ef48b16915597d158f4a0cd80883a7c4d452cbf240bba049ce2",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "18129fd4fc85277093ff6d330be029055bfde66f2a18af657ce735b6e928f894",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-05.json",
+  "workflow_sha256": "8768f247abc378db4fd3057cb67987743253489f11b42e75bef673f1b6c39658",
+  "source_workflow_canonical_sha256": "874d22b62ef466732130e9e79fa45e12bf32d748a3b1124d21b16aedac7abf59"
+}

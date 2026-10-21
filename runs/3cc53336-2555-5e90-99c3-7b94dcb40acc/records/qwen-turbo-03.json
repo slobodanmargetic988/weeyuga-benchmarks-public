@@ -1,0 +1,145 @@
+{
+  "id": "qwen-turbo-03",
+  "label": "Qwen Image 2.1 Turbo Q4_K_M · New brief, retained model runtime · seed 44",
+  "group": "qwen21-turbo-q4km-ten",
+  "kind": "image",
+  "model_id": "qwen-turbo",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q4_K_M",
+  "seed": 44,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph.",
+  "prompt_details": {
+    "word_count": 19,
+    "complexity": "Short landscape",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 44
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 195.952306,
+    "comfy_server_seconds": 194.865,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 100.20300000003772,
+      "node_10_observer_receive_interval": 0.014999999955762178,
+      "node_9_observer_receive_interval": 0,
+      "node_6_observer_receive_interval": 66.93800000002375,
+      "node_7_observer_receive_interval": 27.64100000000326,
+      "node_8_observer_receive_interval": 0.045999999972991645
+    },
+    "limits": "Native server boundaries, factory attempt traces and observed delivery have different timing scopes. Observer node intervals include loading/preparation/event delivery, not isolated kernel or weight-only times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained model runtime",
+      "native_inter_run_gap_seconds": 22.977,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 96,
+      "inflight_sample_count": 95,
+      "minimum_ram_available_bytes": 4403757056,
+      "minimum_commit_available_bytes": 11454955520,
+      "minimum_system_drive_free_bytes": 18670780416,
+      "maximum_sampled_device_gpu_used_mib": 4315
+    },
+    "limits": "Device-wide GPU observations include display and other workloads. These sampled extrema do not establish dedicated-VRAM residency or absence of shared-memory paging."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Exact Qwen encoder token truncation was not instrumented. The complete actual composed conditioning text is retained."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of the original 512×512 PNG; no scored quality benchmark and no causal attribution to quantization or schedule."
+  },
+  "findings": [
+    "Recognizable and visually coherent mountain-lake landscape with a yellow canoe-like object at the near shoreline.",
+    "Turquoise water, snowy mountains and warm sunlight on peaks are present. The yellow canoe is close to shore.",
+    "Water reflections and rock/snow separation are convincing at this size; fine granular texture is visible.",
+    "The canoe is heavily cropped by the lower edge, showing mostly its bow/top; full canoe geometry cannot be assessed.",
+    "No text requested or visibly generated.",
+    "Canoe is strongly cropped and less clearly legible than a full near-shore canoe.",
+    "Fine speckled texture is visible on the mountain surfaces."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-03.png",
+      "mime_type": "image/png",
+      "size_bytes": 474011,
+      "sha256": "57418cb5f47b5647b8773c0e012572e528e150b0f27f422e78f4f05d5a683a11",
+      "source_sha256": "c5e2e3901c3129df9943c2f995d5b42c7d646c708eb6f9053295778ed77012e7",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "ff22ec81f55d0251c62e225baca505db986d0d734728cb05f57b4d2087cd12d1",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-03.json",
+  "workflow_sha256": "d26655caaebfa0bd74939c8f5f1977d3759141277d816b6eb1790a1c18f853c1",
+  "source_workflow_canonical_sha256": "96b30904e6a2fa858c6bc001bf5a0b3e4168fbcbc36fcf53b796c7ec9f07cfd2"
+}

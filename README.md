@@ -24,7 +24,7 @@ Both purposes share one schema, one prompt set, one methodology.
 
 ## October 2026: image, video and music generation
 
-The [Predator media campaign](https://benchmarks.weeyuga.com/benchmarks/predator-media-20261021.html) adds 123 retained generated files and 130 attempt records, including poor outputs and no-output failures. Read the [findings article](https://benchmarks.weeyuga.com/findings/images-video-music-on-6gb.html). The full media evidence lives in `runs/3cc53336-2555-5e90-99c3-7b94dcb40acc/`; its per-group records also follow the existing `runs/<id>/` layout. These records use a media-generation schema rather than invented token-throughput metrics. Measurements and prose follow the archive data license; generated media and upstream model material are excluded from a blanket license grant and retain the applicable terms linked in the campaign README and dataset.
+The [Predator media campaign](https://benchmarks.weeyuga.com/benchmarks/predator-media-20261021.html) now retains 133 generated files and 140 attempt records, including poor outputs and no-output failures. Read the [findings article](https://benchmarks.weeyuga.com/findings/images-video-music-on-6gb.html). The full media evidence lives in `runs/3cc53336-2555-5e90-99c3-7b94dcb40acc/`; its per-group records also follow the existing `runs/<id>/` layout. These records use a media-generation schema rather than invented token-throughput metrics. Measurements and prose follow the archive data license; generated media and upstream model material are excluded from a blanket license grant and retain the applicable terms linked in the campaign README and dataset.
 
 ## Quick start — for friends contributing a benchmark
 

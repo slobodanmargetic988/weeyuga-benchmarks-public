@@ -1,0 +1,144 @@
+{
+  "id": "qwen-turbo-04",
+  "label": "Qwen Image 2.1 Turbo Q4_K_M · New brief, retained model runtime · seed 45",
+  "group": "qwen21-turbo-q4km-ten",
+  "kind": "image",
+  "model_id": "qwen-turbo",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q4_K_M",
+  "seed": 45,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "Product photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background.",
+  "prompt_details": {
+    "word_count": 31,
+    "complexity": "Product materials",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nProduct photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nProduct photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 SamplerCustomAdvanced": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 45
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 198.952217,
+    "comfy_server_seconds": 196.417,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 100.10899999999674,
+      "node_10_observer_receive_interval": 0.01600000000325963,
+      "node_9_observer_receive_interval": 0,
+      "node_6_observer_receive_interval": 67.98399999999674,
+      "node_7_observer_receive_interval": 28.21899999998277,
+      "node_8_observer_receive_interval": 0.061999999976251274
+    },
+    "limits": "Native server boundaries, factory attempt traces and observed delivery have different timing scopes. Observer node intervals include loading/preparation/event delivery, not isolated kernel or weight-only times."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "workload": "New brief, retained model runtime",
+      "native_inter_run_gap_seconds": 16.828,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true,
+      "cold_start_scope": null
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 98,
+      "inflight_sample_count": 97,
+      "minimum_ram_available_bytes": 4163956736,
+      "minimum_commit_available_bytes": 11323981824,
+      "minimum_system_drive_free_bytes": 18670002176,
+      "maximum_sampled_device_gpu_used_mib": 4351
+    },
+    "limits": "Device-wide GPU observations include display and other workloads. These sampled extrema do not establish dedicated-VRAM residency or absence of shared-memory paging."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false,
+    "interpretation": "Exact Qwen encoder token truncation was not instrumented. The complete actual composed conditioning text is retained."
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "quality_scope": "Independent subjective inspection of the original 512×512 PNG; no scored quality benchmark and no causal attribution to quantization or schedule."
+  },
+  "findings": [
+    "A coherent, usable-looking product composition of a black teapot, copper-colored handle, dark slate and pale linen.",
+    "Main object, materials, slate and three-quarter product lighting are present. Only one clearly distinguishable rolled/folded napkin appears, rather than two separate napkins.",
+    "Black matte body, metallic handle and woven linen are well differentiated.",
+    "Teapot body, lid, spout and handle joins are broadly plausible; no obvious broken geometry at 512px.",
+    "No text requested or visibly generated.",
+    "Requested count of two napkins is not clearly met."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-04.png",
+      "mime_type": "image/png",
+      "size_bytes": 280344,
+      "sha256": "e5b3093fdb6bb39fcec4b803b1345733cf212bb274806338d27e140d3b882c3d",
+      "source_sha256": "1c2b9ddeca53a1fd944073a596b050e43f8f9b1b4a7e2fee57608095395b97d3",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "2db9b0cf39ba6fdb3f0febf48a4f32d9fbd8012ed303d8d3ec711a4a074f8b81",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-04.json",
+  "workflow_sha256": "434243d6ae778adde215a2487cc10e1ee4123a6826f0f50c21e1b41238930d75",
+  "source_workflow_canonical_sha256": "7592e027ed1ef1f6903c6ca2bdae9faad31a02bf99cd7f67c71689cc3427c0ce"
+}

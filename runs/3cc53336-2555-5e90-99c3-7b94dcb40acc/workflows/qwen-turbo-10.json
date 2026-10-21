@@ -1,0 +1,132 @@
+{
+  "1": {
+    "class_type": "UnetLoaderGGUFAdvanced",
+    "inputs": {
+      "unet_name": "qwen-image-2.1-turbo-Q4_K_M.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    }
+  },
+  "3": {
+    "class_type": "TextEncodeQwenImage21",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nCreate a highly detailed cinematic architectural illustration of a remote mountain observatory at blue hour after a light snowfall. The building occupies the right two-thirds of the square image: a circular pale-stone base supports one weathered copper dome, whose open viewing slit points toward the upper left. A narrow exterior staircase with dark iron handrails climbs from a small lower entrance to a balcony; every step has a thin undisturbed layer of snow. One adult astronomer in a dark red winter coat stands on the balcony with a small white notebook held closed in one gloved hand, looking toward the sky. Place a warm amber lamp immediately above the entrance, creating a pool of light on the stone without illuminating the whole landscape. In the lower left foreground, a crooked pine tree and two exposed granite rocks frame a winding path that leads toward the building. Behind the observatory, show distant mountain ridges fading from slate blue into violet mist. The sky contains scattered sharp stars and a faint natural Milky Way band, with no oversized planets or fantasy moons. Balance warm interior light against cold ambient snow light, use physically plausible perspective, careful separation of the staircase rails and the figure, and visible differences between copper, stone, glass, fabric and snow. The final scene should feel quiet, inhabited and believable. Do not add titles, labels, logos, watermarks, extra people, extra domes or duplicate staircases.",
+      "negative_prompt": "",
+      "resolution": 512
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "QwenImage21Cache",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "device": "off",
+      "dtype": "default"
+    }
+  },
+  "6": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "9",
+        0
+      ],
+      "guider": [
+        "10",
+        0
+      ],
+      "sampler": [
+        "11",
+        0
+      ],
+      "sigmas": [
+        "12",
+        0
+      ],
+      "latent_image": [
+        "3",
+        2
+      ]
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "4",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "7",
+        0
+      ],
+      "filename_prefix": "PacketFoundry-Qwen21Turbo"
+    }
+  },
+  "9": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 51
+    }
+  },
+  "10": {
+    "class_type": "CFGGuider",
+    "inputs": {
+      "model": [
+        "5",
+        0
+      ],
+      "positive": [
+        "3",
+        0
+      ],
+      "negative": [
+        "3",
+        1
+      ],
+      "cfg": 1.0
+    }
+  },
+  "11": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "12": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  }
+}

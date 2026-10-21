@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-10-21T05:35:13Z",
-  "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+  "generated_at": "2026-10-21T09:28:54Z",
+  "git_sha": "d304145ed0046408a75e3e3c957e93bcb6c0737f",
   "site_base_url": "https://benchmarks.weeyuga.com",
   "data_base_url": "https://benchmarks.weeyuga.com/data",
   "gitea_archive_url": "https://github.com/slobodanmargetic988/weeyuga-benchmarks-public",
@@ -56,15 +56,18 @@
       "scatter"
     ]
   },
-  "site_grade_count": 23,
+  "site_grade_count": 24,
   "site_grade_breakdown": {
     "flagship": 4,
-    "standard": 19,
+    "standard": 20,
     "archive-only": 16,
     "legacy": 103
   },
-  "total_runs_in_archive": 142,
+  "total_runs_in_archive": 143,
   "by_model": {
+    "unsloth-qwen-image-2-1-turbo-gguf-q4-k-m": [
+      "bd801c85-11e3-5033-b076-acd84846b820"
+    ],
     "zai-org-cogvideox-2b-q8-0": [
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "69e67f23-518d-5b32-a277-0720a153274c",
@@ -370,6 +373,7 @@
   },
   "by_hardware": {
     "predator": [
+      "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "69e67f23-518d-5b32-a277-0720a153274c",
       "bfcf95b8-1682-5963-b5dc-a9b7ea7e535c",
@@ -524,6 +528,7 @@
   },
   "by_family": {
     "generation": [
+      "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "69e67f23-518d-5b32-a277-0720a153274c",
       "bfcf95b8-1682-5963-b5dc-a9b7ea7e535c",
@@ -702,6 +707,7 @@
   },
   "by_task": {
     "media-generation": [
+      "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "69e67f23-518d-5b32-a277-0720a153274c",
       "bfcf95b8-1682-5963-b5dc-a9b7ea7e535c",
@@ -854,6 +860,7 @@
   },
   "by_engine": {
     "comfyui": [
+      "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "69e67f23-518d-5b32-a277-0720a153274c",
       "bfcf95b8-1682-5963-b5dc-a9b7ea7e535c",
@@ -1112,6 +1119,7 @@
   },
   "by_grade": {
     "standard": [
+      "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "69e67f23-518d-5b32-a277-0720a153274c",
       "2ef120f1-a624-57c8-85fe-ed58e29b74b3",
@@ -1374,6 +1382,62 @@
     ]
   },
   "benchmarks": [
+    {
+      "id": "bd801c85-11e3-5033-b076-acd84846b820",
+      "kind": "media-generation",
+      "title": "Predator media: Qwen Image 2.1 Turbo Q4 \u00b7 ten-image seed/cache trial",
+      "date": "2026-10-21",
+      "started_at": "2026-10-21T08:41:18.067000+00:00",
+      "git_sha": "63be2f9b82ad0dac88a7ceaa28a9cf3154125a18",
+      "hardware": "predator",
+      "hardware_label": "Predator \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM \u00b7 Windows",
+      "engine": "comfyui",
+      "harness": "packet-foundry-media-v1",
+      "model_family": "generation",
+      "model_sizes": [
+        "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q4_K_M"
+      ],
+      "task_kind": "media-generation",
+      "tags": [
+        "image",
+        "video",
+        "music",
+        "retained-failures"
+      ],
+      "headline": "10 retained outputs \u00b7 10 accepted results \u00b7 10 recorded attempts \u00b7 median Factory trace 202.0s",
+      "janie_blurb_md": "[Browse the complete campaign and media](/benchmarks/predator-media-20261021.html). [Read the findings](/findings/images-video-music-on-6gb.html).",
+      "janie_blurb_status": "published",
+      "caveat": "Technical delivery and media decoding do not establish visual or musical quality. Timings include adapter overhead; cache behavior differs between runs. Failed and cancelled attempts remain in the evidence.",
+      "caveat_severity": "warning",
+      "methodology_ref": "packet-foundry-media-v1",
+      "methodology_deviations_md": "Source commit identifies ComfyUI 0.42.1. Private bridge revisions and workflow hashes, where captured, are recorded separately in the campaign evidence. No clean matched-quality comparison or isolated quantization speedup is claimed.",
+      "results_table": [],
+      "cells": [],
+      "n_calls_total": 10,
+      "n_errors_total": 0,
+      "chart_spec": null,
+      "site_grade": "standard",
+      "site_grade_reason": "Retained media with explicit verification and quality limitations",
+      "raw_data_urls": {
+        "jsonl": "/data/predator-media-20261021/runs/bd801c85-11e3-5033-b076-acd84846b820/run.jsonl",
+        "md": "/data/predator-media-20261021/runs/bd801c85-11e3-5033-b076-acd84846b820/run.md",
+        "log": "/data/predator-media-20261021/failures.json",
+        "gitea_dir": "/data/predator-media-20261021/runs/bd801c85-11e3-5033-b076-acd84846b820/metadata.json"
+      },
+      "synthesis_doc": "/findings/images-video-music-on-6gb.html",
+      "synthesis_docs_all": [
+        "/findings/images-video-music-on-6gb.html"
+      ],
+      "related_ids": [
+        "051eb12c-1d98-59a1-9225-4a1addb622de",
+        "071f90f8-7fb6-5652-9dcd-8999e6f2360b",
+        "2ef120f1-a624-57c8-85fe-ed58e29b74b3",
+        "3e0cbed8-136a-5de3-9323-b0c087d342a2"
+      ],
+      "status": "complete",
+      "visibility": "public",
+      "media_group": "qwen21-turbo-q4km-ten"
+    },
     {
       "id": "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
       "kind": "media-generation",
@@ -2331,7 +2395,7 @@
       "title": "Pascal Vulkan-vs-CUDA Cross-Machine Benchmark \u2014 2026-05-06",
       "date": "2026-05-06",
       "started_at": "2026-05-06T08:30:00Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "pavilion+predator (cross-machine)",
       "hardware_label": "pavilion+predator (cross-machine)",
       "engine": "llamacpp",
@@ -3730,7 +3794,7 @@
       "title": "vps50-cpu-matrix-1 \u2014 gemma/phi/qwen2.5/qwen3 on vps50",
       "date": "2026-05-05",
       "started_at": "2026-05-05T10:23:13Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "vps50",
       "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
       "engine": "llamacpp",
@@ -3993,7 +4057,7 @@
       "title": "predator-a3b-ngl6-ctx-1 \u2014 qwen3 on predator",
       "date": "2026-05-05",
       "started_at": "2026-05-05T09:44:34Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -4672,7 +4736,7 @@
       "title": "predator-a3b-ngl-ctx-2d-1 \u2014 qwen3 on predator",
       "date": "2026-05-05",
       "started_at": "2026-05-05T07:43:00Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -5963,7 +6027,7 @@
       "title": "vps50-cpu-matrix-1 \u2014 gemma/phi/qwen2.5/qwen3 on vps50",
       "date": "2026-05-05",
       "started_at": "2026-05-05T07:00:10Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "vps50",
       "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
       "engine": "llamacpp",
@@ -6282,7 +6346,7 @@
       "title": "vps50-cpu-matrix-1 \u2014 gemma/phi/qwen2.5/qwen3 on vps50",
       "date": "2026-05-05",
       "started_at": "2026-05-05T03:07:15Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "vps50",
       "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
       "engine": "llamacpp",
@@ -6484,7 +6548,7 @@
       "title": "vps50-gemma-e4b-1 \u2014 gemma on vps50",
       "date": "2026-05-05",
       "started_at": "2026-05-05T03:07:13Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "vps50",
       "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
       "engine": "llamacpp",
@@ -6579,7 +6643,7 @@
       "title": "vps50-gemma-e4b-1 \u2014 gemma on vps50",
       "date": "2026-05-04",
       "started_at": "2026-05-04T23:53:09Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "vps50",
       "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
       "engine": "llamacpp",
@@ -6674,7 +6738,7 @@
       "title": "predator-a3b-ctx-sweep-1 \u2014 qwen3 on predator",
       "date": "2026-05-04",
       "started_at": "2026-05-04T23:48:01Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -7353,7 +7417,7 @@
       "title": "vps50-cpu-matrix-1 \u2014 gemma/phi/qwen2.5/qwen3 on vps50",
       "date": "2026-05-04",
       "started_at": "2026-05-04T23:39:53Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "vps50",
       "hardware_label": "VPS50 \u00b7 cloud \u00b7 16 vCPU AMD EPYC \u00b7 62 GB RAM \u00b7 no GPU",
       "engine": "llamacpp",
@@ -7556,7 +7620,7 @@
       "title": "predator-a3b-ngl-matrix-1 \u2014 qwen3 on predator",
       "date": "2026-05-04",
       "started_at": "2026-05-04T22:50:47Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -8212,7 +8276,7 @@
       "title": "A3B cross-machine \u2014 Pavilion side",
       "date": "2026-05-04",
       "started_at": "2026-05-04T22:11:43Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "pavilion",
       "hardware_label": "Pavilion \u00b7 HP laptop \u00b7 GTX 1050 4 GB \u00b7 16 GB RAM \u00b7 i7-9750H",
       "engine": "llamacpp",
@@ -8468,15 +8532,15 @@
       ],
       "status": "complete",
       "visibility": "draft",
-      "title_override": "A3B cross-machine \u2014 Pavilion side",
-      "headline_override": "Pavilion (GTX 1050) running Qwen3-30B-A3B IQ2-XXS at ~6 tok/s mean, p50 58s. The smaller half of the cross-machine pair."
+      "headline_override": "Pavilion (GTX 1050) running Qwen3-30B-A3B IQ2-XXS at ~6 tok/s mean, p50 58s. The smaller half of the cross-machine pair.",
+      "title_override": "A3B cross-machine \u2014 Pavilion side"
     },
     {
       "id": "d1cff064-9141-48e0-b1d2-729b134e0543",
       "title": "Predator Qwen rerun",
       "date": "2026-05-04",
       "started_at": "2026-05-04T22:02:28Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "pavilion",
       "hardware_label": "Pavilion \u00b7 HP laptop \u00b7 GTX 1050 4 GB \u00b7 16 GB RAM \u00b7 i7-9750H",
       "engine": "llamacpp",
@@ -8573,7 +8637,7 @@
       "title": "A3B cross-machine \u2014 Predator side",
       "date": "2026-05-04",
       "started_at": "2026-05-04T22:02:17Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -8830,15 +8894,15 @@
       ],
       "status": "complete",
       "visibility": "draft",
-      "title_override": "A3B cross-machine \u2014 Predator side",
-      "headline_override": "Predator (GTX 1070) running the same A3B IQ2-XXS at ~3.9 tok/s mean, p50 102s \u2014 the larger half of the pair."
+      "headline_override": "Predator (GTX 1070) running the same A3B IQ2-XXS at ~3.9 tok/s mean, p50 102s \u2014 the larger half of the pair.",
+      "title_override": "A3B cross-machine \u2014 Predator side"
     },
     {
       "id": "8ec3c8cb-58a7-4f33-974c-9c1bfb7824ef",
       "title": "predator-a3b-1 \u2014 qwen3 on predator",
       "date": "2026-05-04",
       "started_at": "2026-05-04T21:24:11Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -8935,7 +8999,7 @@
       "title": "Predator Qwen rerun",
       "date": "2026-05-04",
       "started_at": "2026-05-04T21:24:10Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "pavilion",
       "hardware_label": "Pavilion \u00b7 HP laptop \u00b7 GTX 1050 4 GB \u00b7 16 GB RAM \u00b7 i7-9750H",
       "engine": "llamacpp",
@@ -9032,7 +9096,7 @@
       "title": "pavilion-a3b-1 \u2014 qwen3 on pavilion",
       "date": "2026-05-04",
       "started_at": "2026-05-04T20:38:52Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "pavilion",
       "hardware_label": "Pavilion \u00b7 HP laptop \u00b7 GTX 1050 4 GB \u00b7 16 GB RAM \u00b7 i7-9750H",
       "engine": "llamacpp",
@@ -9129,7 +9193,7 @@
       "title": "predator-a3b-1 \u2014 qwen3 on predator",
       "date": "2026-05-04",
       "started_at": "2026-05-04T18:50:19Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -9251,7 +9315,7 @@
       "title": "Predator Qwen rerun matrix",
       "date": "2026-05-04",
       "started_at": "2026-05-04T17:49:07Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",
@@ -9844,15 +9908,15 @@
       ],
       "status": "complete",
       "visibility": "draft",
-      "title_override": "Predator Qwen rerun matrix",
-      "headline_override": "Three Qwen variants on Predator: 36 calls, ~10.9 tok/s mean, p50 24s. The single-machine flagship for the rerun campaign."
+      "headline_override": "Three Qwen variants on Predator: 36 calls, ~10.9 tok/s mean, p50 24s. The single-machine flagship for the rerun campaign.",
+      "title_override": "Predator Qwen rerun matrix"
     },
     {
       "id": "09d8fbde-0008-49bb-99da-03eeaca72be1",
       "title": "Predator trio bench",
       "date": "2026-05-04",
       "started_at": "2026-05-04T16:01:52Z",
-      "git_sha": "570121a4fb9e4b1a7b4058fae5dd9e027a7e5618",
+      "git_sha": null,
       "hardware": "predator",
       "hardware_label": "Predator \u00b7 gaming laptop \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM",
       "engine": "llamacpp",

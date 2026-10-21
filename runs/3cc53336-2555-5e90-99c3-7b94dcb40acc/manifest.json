@@ -4,8 +4,8 @@
   "source": "Packet Foundry retained evidence",
   "publication_url": "https://benchmarks.weeyuga.com/benchmarks/predator-media-20261021.html",
   "article_url": "https://benchmarks.weeyuga.com/findings/images-video-music-on-6gb.html",
-  "recorded_attempts": 130,
-  "retained_outputs": 123,
+  "recorded_attempts": 140,
+  "retained_outputs": 133,
   "private_operator_logs_excluded": true,
   "generated_media_terms": "See README.md and dataset.json model-source/terms links; generated media are excluded from any blanket archive data license."
 }
