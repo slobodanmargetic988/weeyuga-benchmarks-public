@@ -1,0 +1,204 @@
+{
+  "id": "qwen-turbo-q2-04",
+  "label": "Qwen Image 2.1 Turbo Q2_K · seed 45",
+  "group": "qwen21-turbo-q2-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q2",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q2_K",
+  "seed": 45,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "Product photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background.",
+  "prompt_details": {
+    "word_count": 31,
+    "complexity": "Product materials",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nProduct photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nProduct photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q2_K.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 PFQwenQ2WholeGeneratorSampler": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 45
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 192.886377,
+    "comfy_server_seconds": 192.086,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 101.14000000001397,
+      "node_10_observer_receive_interval": 0.01600000000325963,
+      "node_9_observer_receive_interval": 0,
+      "node_6_observer_receive_interval": 62.20299999997951,
+      "node_7_observer_receive_interval": 28.65600000001723,
+      "node_8_observer_receive_interval": 0.06299999996554106
+    },
+    "limits": "Native graph, trace and observer stage times have separate boundaries. Instrumentation adds overhead."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "native_inter_run_gap_seconds": 14.407,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 95,
+      "inflight_sample_count": 94,
+      "minimum_ram_available_bytes": 6501715968,
+      "minimum_commit_available_bytes": 13526708224,
+      "minimum_system_drive_free_bytes": 18541101056,
+      "maximum_sampled_device_gpu_used_mib": 4826
+    },
+    "limits": "Device-wide observations include display/other workloads; exact per-process WDDM observations are separate."
+  },
+  "residency": {
+    "logical_verified": true,
+    "registered_parameters_and_buffers_checked": true,
+    "strict_placement_snapshots": 11,
+    "step_callback_count": 8,
+    "callback_boundary": "post_denoiser_pre_euler_update",
+    "physical_dedicated_residency_proven": false,
+    "generator_unloaded_by_wrapper": false,
+    "automatic_partial_or_cpu_fallback": false,
+    "minimum_sampled_driver_free_bytes": 0,
+    "maximum_torch_peak_allocated_bytes": 3504226304,
+    "maximum_torch_peak_reserved_bytes": 4240441344,
+    "actual_wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage_verified": true,
+    "wddm_generator_coverage_verified": true,
+    "wddm_whole_graph_window": {
+      "coverage_failures": [],
+      "duration_seconds": 192.08599996566772,
+      "maximum_observed_gap_seconds": 1.0542349815368652,
+      "sample_count": 192,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.01295804977417,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4327198720,
+      "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.4739398956298828,
+      "boundary_after_seconds": 0.7147979736328125
+    },
+    "wddm_generator_window": {
+      "coverage_failures": [],
+      "duration_seconds": 62.171566009521484,
+      "maximum_observed_gap_seconds": 1.023535966873169,
+      "sample_count": 63,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.013211965560913,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4327198720,
+      "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.4823570251464844,
+      "boundary_after_seconds": 0.08394193649291992
+    },
+    "wddm_query_error_count_total": 3,
+    "wddm_query_errors_in_whole_graph_window": 0,
+    "wddm_query_errors_in_generator_window": 0,
+    "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_Q2_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "logical_generator_placement": true,
+    "wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage": true,
+    "wddm_generator_window_coverage": true,
+    "wddm_observation_coverage": true,
+    "physical_dedicated_residency_proven": false
+  },
+  "findings": [
+    "Coherent black teapot product shot with a copper side handle.",
+    "Main requested materials, neutral background and soft lighting are present; two separate linen napkins are not confidently identifiable.",
+    "Matte black body and copper-colored handle are distinct; the dark base looks more like textured fabric/mat than stone.",
+    "Conventional side handle, lid and short spout are coherent; no obvious fusion.",
+    "No text requested or visible.",
+    "Dark slate is not convincing and appears textile-like; two distinct napkins are not clearly countable."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q2-04.png",
+      "mime_type": "image/png",
+      "size_bytes": 267845,
+      "sha256": "003b572810983e196e3a33dbc0ddeabd3209007ef220735b694772310bc7bcc9",
+      "source_sha256": "9a4c8e00e94434f3aa9bf500f8481643852f31d304f513e7e465dd3e7f64c974",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "8e488b67bdecfcb31861b87ea7962bcbbcd3b4f64a7e08e7f741a6220a24bf8a",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q2-04.json",
+  "workflow_sha256": "273ec0c456cddb27c473b87d27daad2f6d260350b6494a4f35949f01ec848f45",
+  "source_workflow_canonical_sha256": "e7bbaa898f384996a343acb01ca04f94a5df59628a2a7729f4d3cbc80cc9bf8d",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-04",
+    "q8_record": "qwen-turbo-q8-04",
+    "comparison_path": "qwen-turbo-q4-q8-q2-comparison.json"
+  }
+}

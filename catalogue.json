@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-10-21T11:49:25Z",
-  "git_sha": "a0d10ed6366ac53879ea031045b311a6daa04658",
+  "generated_at": "2026-10-21T14:38:44Z",
+  "git_sha": "7f02043f88cf80cad6c38a2d523c60afa4de7d1e",
   "site_base_url": "https://benchmarks.weeyuga.com",
   "data_base_url": "https://benchmarks.weeyuga.com/data",
   "gitea_archive_url": "https://github.com/slobodanmargetic988/weeyuga-benchmarks-public",
@@ -56,15 +56,18 @@
       "scatter"
     ]
   },
-  "site_grade_count": 25,
+  "site_grade_count": 26,
   "site_grade_breakdown": {
     "flagship": 4,
-    "standard": 21,
+    "standard": 22,
     "archive-only": 16,
     "legacy": 103
   },
-  "total_runs_in_archive": 144,
+  "total_runs_in_archive": 145,
   "by_model": {
+    "unsloth-qwen-image-2-1-turbo-gguf-q2-k": [
+      "af3885e2-a493-538c-96f1-efa97569b3f6"
+    ],
     "unsloth-qwen-image-2-1-turbo-gguf-q8-0": [
       "ef874435-41f8-58d6-b31c-0121e7ebfc27"
     ],
@@ -376,6 +379,7 @@
   },
   "by_hardware": {
     "predator": [
+      "af3885e2-a493-538c-96f1-efa97569b3f6",
       "ef874435-41f8-58d6-b31c-0121e7ebfc27",
       "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
@@ -532,6 +536,7 @@
   },
   "by_family": {
     "generation": [
+      "af3885e2-a493-538c-96f1-efa97569b3f6",
       "ef874435-41f8-58d6-b31c-0121e7ebfc27",
       "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
@@ -712,6 +717,7 @@
   },
   "by_task": {
     "media-generation": [
+      "af3885e2-a493-538c-96f1-efa97569b3f6",
       "ef874435-41f8-58d6-b31c-0121e7ebfc27",
       "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
@@ -866,6 +872,7 @@
   },
   "by_engine": {
     "comfyui": [
+      "af3885e2-a493-538c-96f1-efa97569b3f6",
       "ef874435-41f8-58d6-b31c-0121e7ebfc27",
       "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
@@ -1126,6 +1133,7 @@
   },
   "by_grade": {
     "standard": [
+      "af3885e2-a493-538c-96f1-efa97569b3f6",
       "ef874435-41f8-58d6-b31c-0121e7ebfc27",
       "bd801c85-11e3-5033-b076-acd84846b820",
       "a657b671-dbc0-5434-bce1-fa2aa99bac1b",
@@ -1390,6 +1398,62 @@
     ]
   },
   "benchmarks": [
+    {
+      "id": "af3885e2-a493-538c-96f1-efa97569b3f6",
+      "kind": "media-generation",
+      "title": "Predator media: Qwen Image 2.1 Turbo Q2 \u00b7 matched Q4/Q8/Q2 comparison",
+      "date": "2026-10-21",
+      "started_at": "2026-10-21T13:46:29.128000+00:00",
+      "git_sha": "63be2f9b82ad0dac88a7ceaa28a9cf3154125a18",
+      "hardware": "predator",
+      "hardware_label": "Predator \u00b7 GTX 1060 6 GB \u00b7 28 GB RAM \u00b7 Windows",
+      "engine": "comfyui",
+      "harness": "packet-foundry-media-v1",
+      "model_family": "generation",
+      "model_sizes": [
+        "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q2_K"
+      ],
+      "task_kind": "media-generation",
+      "tags": [
+        "image",
+        "video",
+        "music",
+        "retained-failures"
+      ],
+      "headline": "10 retained outputs \u00b7 10 accepted results \u00b7 10 recorded attempts \u00b7 median Factory trace 198.9s",
+      "janie_blurb_md": "[Browse the complete campaign and media](/benchmarks/predator-media-20261021.html). [Read the findings](/findings/images-video-music-on-6gb.html).",
+      "janie_blurb_status": "published",
+      "caveat": "Technical delivery and media decoding do not establish visual or musical quality. Timings include adapter overhead; cache behavior differs between runs. Failed and cancelled attempts remain in the evidence.",
+      "caveat_severity": "warning",
+      "methodology_ref": "packet-foundry-media-v1",
+      "methodology_deviations_md": "Source commit identifies ComfyUI 0.42.1. Private bridge revisions and workflow hashes, where captured, are recorded separately in the campaign evidence. No clean matched-quality comparison or isolated quantization speedup is claimed.",
+      "results_table": [],
+      "cells": [],
+      "n_calls_total": 10,
+      "n_errors_total": 0,
+      "chart_spec": null,
+      "site_grade": "standard",
+      "site_grade_reason": "Retained media with explicit verification and quality limitations",
+      "raw_data_urls": {
+        "jsonl": "/data/predator-media-20261021/runs/af3885e2-a493-538c-96f1-efa97569b3f6/run.jsonl",
+        "md": "/data/predator-media-20261021/runs/af3885e2-a493-538c-96f1-efa97569b3f6/run.md",
+        "log": "/data/predator-media-20261021/failures.json",
+        "gitea_dir": "/data/predator-media-20261021/runs/af3885e2-a493-538c-96f1-efa97569b3f6/metadata.json"
+      },
+      "synthesis_doc": "/findings/images-video-music-on-6gb.html",
+      "synthesis_docs_all": [
+        "/findings/images-video-music-on-6gb.html"
+      ],
+      "related_ids": [
+        "051eb12c-1d98-59a1-9225-4a1addb622de",
+        "071f90f8-7fb6-5652-9dcd-8999e6f2360b",
+        "2ef120f1-a624-57c8-85fe-ed58e29b74b3",
+        "3e0cbed8-136a-5de3-9323-b0c087d342a2"
+      ],
+      "status": "complete",
+      "visibility": "public",
+      "media_group": "qwen21-turbo-q2-comparison"
+    },
     {
       "id": "ef874435-41f8-58d6-b31c-0121e7ebfc27",
       "kind": "media-generation",

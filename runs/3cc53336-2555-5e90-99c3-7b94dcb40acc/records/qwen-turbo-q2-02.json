@@ -1,0 +1,204 @@
+{
+  "id": "qwen-turbo-q2-02",
+  "label": "Qwen Image 2.1 Turbo Q2_K · seed 43",
+  "group": "qwen21-turbo-q2-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q2",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q2_K",
+  "seed": 43,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph.",
+  "prompt_details": {
+    "word_count": 19,
+    "complexity": "Very short / retained runtime pair",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q2_K.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 PFQwenQ2WholeGeneratorSampler": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 43
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 93.614167,
+    "comfy_server_seconds": 90.96,
+    "stages_seconds": {
+      "node_9_observer_receive_interval": 0.03200000000651926,
+      "node_6_observer_receive_interval": 61.46799999999348,
+      "node_7_observer_receive_interval": 29.219000000040978,
+      "node_8_observer_receive_interval": 0.14100000000325963
+    },
+    "limits": "Native graph, trace and observer stage times have separate boundaries. Instrumentation adds overhead."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": true,
+    "context": {
+      "native_inter_run_gap_seconds": 22.769,
+      "only_seed_changed_from_predecessor": true,
+      "text_changed_from_predecessor": false
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 47,
+      "inflight_sample_count": 46,
+      "minimum_ram_available_bytes": 6524329984,
+      "minimum_commit_available_bytes": 13441687552,
+      "minimum_system_drive_free_bytes": 18542247936,
+      "maximum_sampled_device_gpu_used_mib": 4830
+    },
+    "limits": "Device-wide observations include display/other workloads; exact per-process WDDM observations are separate."
+  },
+  "residency": {
+    "logical_verified": true,
+    "registered_parameters_and_buffers_checked": true,
+    "strict_placement_snapshots": 11,
+    "step_callback_count": 8,
+    "callback_boundary": "post_denoiser_pre_euler_update",
+    "physical_dedicated_residency_proven": false,
+    "generator_unloaded_by_wrapper": false,
+    "automatic_partial_or_cpu_fallback": false,
+    "minimum_sampled_driver_free_bytes": 0,
+    "maximum_torch_peak_allocated_bytes": 3502995456,
+    "maximum_torch_peak_reserved_bytes": 4244635648,
+    "actual_wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage_verified": true,
+    "wddm_generator_coverage_verified": true,
+    "wddm_whole_graph_window": {
+      "coverage_failures": [],
+      "duration_seconds": 90.96000003814697,
+      "maximum_observed_gap_seconds": 1.0281319618225098,
+      "sample_count": 92,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.012998104095459,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4331393024,
+      "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.3693549633026123,
+      "boundary_after_seconds": 0.7598569393157959
+    },
+    "wddm_generator_window": {
+      "coverage_failures": [],
+      "duration_seconds": 61.45852708816528,
+      "maximum_observed_gap_seconds": 1.0233500003814697,
+      "sample_count": 63,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.0130280256271362,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4331393024,
+      "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.5032908916473389,
+      "boundary_after_seconds": 0.766273021697998
+    },
+    "wddm_query_error_count_total": 3,
+    "wddm_query_errors_in_whole_graph_window": 0,
+    "wddm_query_errors_in_generator_window": 0,
+    "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+  },
+  "encoding": {
+    "encoder_cached": true,
+    "token_truncation_verified": false
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_Q2_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "logical_generator_placement": true,
+    "wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage": true,
+    "wddm_generator_window_coverage": true,
+    "wddm_observation_coverage": true,
+    "physical_dedicated_residency_proven": false
+  },
+  "findings": [
+    "Coherent frontal toy-like fox with a raised tail on the left.",
+    "Orange fox, pale desk, cream backdrop and studio light are present.",
+    "Fine fur grooves and soft-looking tail suggest a toy or animal texture rather than unmistakable ceramic.",
+    "Large dark eyes and small paws create juvenile/cartoon proportions; limbs remain separate.",
+    "No text requested or visible.",
+    "Ceramic identity is ambiguous; proportions are more juvenile and toy-like than the two matched originals."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q2-02.png",
+      "mime_type": "image/png",
+      "size_bytes": 278667,
+      "sha256": "97e7660bd40ab579083276c59de0a8ec65ebc05e4008f92bd9a0cb7aa48957a0",
+      "source_sha256": "001ff3b2bbc0bbfffb826c42240e0a1f92c74bacd0f83a16cd1d93a112be0357",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "cc4962b6079506dbf4a5dbea5774f0c07ac21776220124967a67bc3db0599d10",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q2-02.json",
+  "workflow_sha256": "487dfeecd5b3f3fdc3d377586fff0289dd2e0820093554d0881ca64a02fe7634",
+  "source_workflow_canonical_sha256": "50c4f3d9f4c1212909bafbebeba5f15f3262fbe7a687e09d6363c62bc19c6986",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-02",
+    "q8_record": "qwen-turbo-q8-02",
+    "comparison_path": "qwen-turbo-q4-q8-q2-comparison.json"
+  }
+}

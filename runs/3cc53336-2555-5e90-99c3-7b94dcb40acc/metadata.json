@@ -25,21 +25,22 @@
     }
   },
   "coverage": {
-    "retained_output_files": 143,
-    "accepted_outputs": 142,
-    "images": 130,
-    "accepted_images": 129,
+    "retained_output_files": 153,
+    "accepted_outputs": 152,
+    "images": 140,
+    "accepted_images": 139,
     "image_complexity_suite": 100,
     "videos": 11,
     "music": 2,
     "contact_sheets": 11,
     "failed_delivery_outputs_with_media": 1,
     "failed_or_cancelled_submitted_jobs_without_media": 7,
-    "unique_original_media_sha256": 141,
+    "unique_original_media_sha256": 151,
     "diagnostic_fixture_exclusion": "Two synthetic codec preflight MP4s are fixtures, not model outputs; excluded from gallery and generated-output counts.",
     "duplicate_media_note": "Two pairs of early accepted image files have byte-identical source hashes. Every delivery is retained; file count and unique original byte sequences are distinct.",
     "qwen_turbo_ten_image_trial": 10,
-    "qwen_turbo_q8_matched_comparison": 10
+    "qwen_turbo_q8_matched_comparison": 10,
+    "qwen_turbo_q2_matched_comparison": 10
   },
   "methodology": [
     "Same model, template and fixed generation settings; record any intentional prompt change and seed42 then43. A changed prompt forces fresh text encoding; a changed seed forces sampling.",
@@ -184,12 +185,12 @@
     "quality": "All100 complexity-image thumbnails showed recognizable scenes; some lettering was malformed. The user described both YuE2 samples as usable music. Video results ranged from nearly static fox scenes and colored noise to recognizable scenes with poor framing and prompt adherence.",
     "failed_jobs_preserved": 7,
     "campaign_totals": {
-      "recorded_attempts": 150,
-      "retained_output_files": 143,
-      "images": 130,
+      "recorded_attempts": 160,
+      "retained_output_files": 153,
+      "images": 140,
       "videos": 11,
       "music": 2,
-      "accepted_outputs": 142,
+      "accepted_outputs": 152,
       "no_output_failures": 7,
       "failed_delivery_outputs": 1
     },
@@ -2350,6 +2351,1577 @@
         "Q4 is not a high-precision ground-truth image. Independent visual findings are subjective and include poor outputs.",
         "No measured five-variant workload, objective aesthetic superiority or whole-VRAM residency is claimed."
       ]
+    },
+    "qwen_turbo_q4_q8_q2_comparison": {
+      "schema_version": "matched-qwen-three-quant-1",
+      "matched_cases": 10,
+      "new_q2_outputs": 10,
+      "distinct_briefs": 9,
+      "baseline_originals_regenerated": false,
+      "native_comparable_experiments": 3,
+      "actual_experiment_case_bindings": 30,
+      "independent_original_visual_reviews": {
+        "q4": 10,
+        "q8": 10,
+        "q2": 10
+      },
+      "five_variant_group_measured": false,
+      "initial_request": {
+        "ordinal": 1,
+        "seed": 42,
+        "prompt": "A small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph.",
+        "variants": {
+          "q4": {
+            "record": "qwen-turbo-01",
+            "media": "media/qwen-turbo-01.png",
+            "native_seconds": 320.246,
+            "factory_trace_seconds": 334.589337,
+            "encoder_cached": false,
+            "cached_nodes": [],
+            "native_inter_run_gap_seconds": null,
+            "stage_observer_seconds": {
+              "cpu_text_encode_node3_seconds": 104.32900000002701,
+              "sampling_with_loading_node6_seconds": 159.85899999999674,
+              "vae_decode_node7_seconds": 40.75,
+              "output_save_node8_seconds": 2.047000000020489
+            }
+          },
+          "q8": {
+            "record": "qwen-turbo-q8-01",
+            "media": "media/qwen-turbo-q8-01.png",
+            "native_seconds": 541.41,
+            "factory_trace_seconds": 555.30645,
+            "encoder_cached": false,
+            "cached_nodes": [
+              "11",
+              "12",
+              "2",
+              "4"
+            ],
+            "native_inter_run_gap_seconds": null,
+            "stage_observer_seconds": {
+              "cpu_text_encode_node3_seconds": 251.85999999998603,
+              "sampling_with_loading_node6_seconds": 218.375,
+              "vae_decode_node7_seconds": 63.78099999995902,
+              "output_save_node8_seconds": 1.6880000000237487
+            }
+          },
+          "q2": {
+            "record": "qwen-turbo-q2-01",
+            "media": "media/qwen-turbo-q2-01.png",
+            "native_seconds": 217.04,
+            "factory_trace_seconds": 220.797228,
+            "encoder_cached": false,
+            "cached_nodes": [],
+            "native_inter_run_gap_seconds": null,
+            "stage_observer_seconds": {
+              "cpu_text_encode_node3_seconds": 104.53099999995902,
+              "sampling_with_loading_node6_seconds": 73.31200000003446,
+              "vae_decode_node7_seconds": 31.57799999997951,
+              "output_save_node8_seconds": 0.5
+            },
+            "residency": {
+              "logical_verified": true,
+              "registered_parameters_and_buffers_checked": true,
+              "strict_placement_snapshots": 11,
+              "step_callback_count": 8,
+              "callback_boundary": "post_denoiser_pre_euler_update",
+              "physical_dedicated_residency_proven": false,
+              "generator_unloaded_by_wrapper": false,
+              "automatic_partial_or_cpu_fallback": false,
+              "minimum_sampled_driver_free_bytes": 0,
+              "maximum_torch_peak_allocated_bytes": 3502995456,
+              "maximum_torch_peak_reserved_bytes": 4244635648,
+              "actual_wddm_evidence_validated": true,
+              "wddm_whole_graph_coverage_verified": false,
+              "wddm_generator_coverage_verified": true,
+              "wddm_whole_graph_window": {
+                "coverage_failures": [
+                  "Actual successful-sample gap exceeds3s"
+                ],
+                "duration_seconds": 217.03999996185303,
+                "maximum_observed_gap_seconds": 6.159926891326904,
+                "sample_count": 211,
+                "maximum_shared_delta_from_idle_bytes": 4194304,
+                "boundary_bracket_coverage_verified": true,
+                "sampling_gap_coverage_verified": false,
+                "median_observed_gap_seconds": 1.0130220651626587,
+                "maximum_shared_bytes": 69206016,
+                "maximum_dedicated_bytes": 4331393024,
+                "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                "coverage_verified": false,
+                "boundary_before_seconds": 0.34210705757141113,
+                "boundary_after_seconds": 0.19703912734985352
+              },
+              "wddm_generator_window": {
+                "coverage_failures": [],
+                "duration_seconds": 72.92103695869446,
+                "maximum_observed_gap_seconds": 1.0297160148620605,
+                "sample_count": 74,
+                "maximum_shared_delta_from_idle_bytes": 4194304,
+                "boundary_bracket_coverage_verified": true,
+                "sampling_gap_coverage_verified": true,
+                "median_observed_gap_seconds": 1.0130350589752197,
+                "maximum_shared_bytes": 69206016,
+                "maximum_dedicated_bytes": 4331393024,
+                "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                "coverage_verified": true,
+                "boundary_before_seconds": 0.002991199493408203,
+                "boundary_after_seconds": 0.8701419830322266
+              },
+              "wddm_query_error_count_total": 3,
+              "wddm_query_errors_in_whole_graph_window": 1,
+              "wddm_query_errors_in_generator_window": 0,
+              "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+            }
+          }
+        }
+      },
+      "same_brief_second_seed": {
+        "ordinal": 2,
+        "seed": 43,
+        "prompt": "A small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph.",
+        "variants": {
+          "q4": {
+            "record": "qwen-turbo-02",
+            "media": "media/qwen-turbo-02.png",
+            "native_seconds": 95.234,
+            "factory_trace_seconds": 96.670077,
+            "encoder_cached": true,
+            "cached_nodes": [
+              "1",
+              "10",
+              "11",
+              "12",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "native_inter_run_gap_seconds": 34.322,
+            "stage_observer_seconds": {
+              "cpu_text_encode_node3_seconds": null,
+              "sampling_with_loading_node6_seconds": 67.14100000000326,
+              "vae_decode_node7_seconds": 27.82800000003772,
+              "output_save_node8_seconds": 0.06299999996554106
+            }
+          },
+          "q8": {
+            "record": "qwen-turbo-q8-02",
+            "media": "media/qwen-turbo-q8-02.png",
+            "native_seconds": 93.391,
+            "factory_trace_seconds": 94.081507,
+            "encoder_cached": true,
+            "cached_nodes": [
+              "1",
+              "10",
+              "11",
+              "12",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "native_inter_run_gap_seconds": 24.958,
+            "stage_observer_seconds": {
+              "cpu_text_encode_node3_seconds": null,
+              "sampling_with_loading_node6_seconds": 64.78099999995902,
+              "vae_decode_node7_seconds": 28.32800000003772,
+              "output_save_node8_seconds": 0.06299999996554106
+            }
+          },
+          "q2": {
+            "record": "qwen-turbo-q2-02",
+            "media": "media/qwen-turbo-q2-02.png",
+            "native_seconds": 90.96,
+            "factory_trace_seconds": 93.614167,
+            "encoder_cached": true,
+            "cached_nodes": [
+              "1",
+              "10",
+              "11",
+              "12",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "native_inter_run_gap_seconds": 22.769,
+            "stage_observer_seconds": {
+              "cpu_text_encode_node3_seconds": null,
+              "sampling_with_loading_node6_seconds": 61.46799999999348,
+              "vae_decode_node7_seconds": 29.219000000040978,
+              "output_save_node8_seconds": 0.14100000000325963
+            },
+            "residency": {
+              "logical_verified": true,
+              "registered_parameters_and_buffers_checked": true,
+              "strict_placement_snapshots": 11,
+              "step_callback_count": 8,
+              "callback_boundary": "post_denoiser_pre_euler_update",
+              "physical_dedicated_residency_proven": false,
+              "generator_unloaded_by_wrapper": false,
+              "automatic_partial_or_cpu_fallback": false,
+              "minimum_sampled_driver_free_bytes": 0,
+              "maximum_torch_peak_allocated_bytes": 3502995456,
+              "maximum_torch_peak_reserved_bytes": 4244635648,
+              "actual_wddm_evidence_validated": true,
+              "wddm_whole_graph_coverage_verified": true,
+              "wddm_generator_coverage_verified": true,
+              "wddm_whole_graph_window": {
+                "coverage_failures": [],
+                "duration_seconds": 90.96000003814697,
+                "maximum_observed_gap_seconds": 1.0281319618225098,
+                "sample_count": 92,
+                "maximum_shared_delta_from_idle_bytes": 4194304,
+                "boundary_bracket_coverage_verified": true,
+                "sampling_gap_coverage_verified": true,
+                "median_observed_gap_seconds": 1.012998104095459,
+                "maximum_shared_bytes": 69206016,
+                "maximum_dedicated_bytes": 4331393024,
+                "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                "coverage_verified": true,
+                "boundary_before_seconds": 0.3693549633026123,
+                "boundary_after_seconds": 0.7598569393157959
+              },
+              "wddm_generator_window": {
+                "coverage_failures": [],
+                "duration_seconds": 61.45852708816528,
+                "maximum_observed_gap_seconds": 1.0233500003814697,
+                "sample_count": 63,
+                "maximum_shared_delta_from_idle_bytes": 4194304,
+                "boundary_bracket_coverage_verified": true,
+                "sampling_gap_coverage_verified": true,
+                "median_observed_gap_seconds": 1.0130280256271362,
+                "maximum_shared_bytes": 69206016,
+                "maximum_dedicated_bytes": 4331393024,
+                "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                "coverage_verified": true,
+                "boundary_before_seconds": 0.5032908916473389,
+                "boundary_after_seconds": 0.766273021697998
+              },
+              "wddm_query_error_count_total": 3,
+              "wddm_query_errors_in_whole_graph_window": 0,
+              "wddm_query_errors_in_generator_window": 0,
+              "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+            }
+          }
+        }
+      },
+      "eight_new_briefs": {
+        "q4": {
+          "count": 8,
+          "minimum": 194.865,
+          "median": 199.712,
+          "maximum": 223.135,
+          "sum": 1631.842
+        },
+        "q8": {
+          "count": 8,
+          "minimum": 384.654,
+          "median": 446.47749999999996,
+          "maximum": 620.242,
+          "sum": 3747.615
+        },
+        "q2": {
+          "count": 8,
+          "minimum": 190.117,
+          "median": 196.433,
+          "maximum": 217.85,
+          "sum": 1590.593
+        }
+      },
+      "q2_first_native_start_utc": "2026-10-21T13:46:29.128000+00:00",
+      "runtime_comparison": {
+        "q2_new_process": true,
+        "q2_default_normal_vram": true,
+        "q2_reserve_gib": 0.6,
+        "q2_force_full_generator_load": true,
+        "q2_instrumented": true,
+        "shared_settings": "512×512; eight Euler steps; CFG1; exact ManualSigmas; CPU INT8 encoder; CPU VAE; FP32 compute.",
+        "physical_dedicated_residency_proven": false
+      },
+      "setup_context": {
+        "startup_argument_rejection": {
+          "phase": "setup_before_generation",
+          "cause": "Pinned ComfyUI0.42.1 rejected an unsupported --normalvram argument. Normal VRAM is selected by omitting --lowvram. The clean parser exit was corrected before generation.",
+          "generation_attempts_added": 0
+        },
+        "measurement_observer_initial_failure": {
+          "phase": "measurement_setup_before_generation",
+          "error_type": "CimException",
+          "cause_established": false,
+          "verified_samples": 0,
+          "generation_requests_observed": 0,
+          "generation_attempts_added": 0,
+          "scope": "Initial raw counter query failed before the idle baseline. Its cause remains unresolved. Its failed observer state/log/source are retained separately; later actual per-case WDDM coverage is evaluated before publication."
+        },
+        "runtime_source_line_endings": {
+          "verified_sources": 16,
+          "changed_sources": 12,
+          "byte_identical_sources": 4,
+          "scope": "Operator exact-byte readback verified twelve Comfy LF-to-CRLF serialization changes and four byte-identical GGUF sources; full preserved and actual native hashes remain pinned."
+        }
+      },
+      "wddm_observation_summary": {
+        "evidence_validated_requests": 10,
+        "whole_graph_coverage_verified_requests": 7,
+        "generator_coverage_verified_requests": 9,
+        "observer_query_error_count_total": 3,
+        "whole_graph_coverage_failed_ordinals": [
+          1,
+          6,
+          10
+        ],
+        "generator_coverage_failed_ordinals": [
+          10
+        ],
+        "maximum_whole_graph_successful_sample_gap_seconds": 6.406083106994629,
+        "maximum_generator_successful_sample_gap_seconds": 6.074722051620483,
+        "physical_dedicated_residency_proven": false
+      },
+      "rows": [
+        {
+          "ordinal": 1,
+          "seed": 42,
+          "prompt": "A small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-01",
+              "media": "media/qwen-turbo-01.png",
+              "native_seconds": 320.246,
+              "factory_trace_seconds": 334.589337,
+              "encoder_cached": false,
+              "cached_nodes": [],
+              "native_inter_run_gap_seconds": null,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 104.32900000002701,
+                "sampling_with_loading_node6_seconds": 159.85899999999674,
+                "vae_decode_node7_seconds": 40.75,
+                "output_save_node8_seconds": 2.047000000020489
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-01",
+              "media": "media/qwen-turbo-q8-01.png",
+              "native_seconds": 541.41,
+              "factory_trace_seconds": 555.30645,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "11",
+                "12",
+                "2",
+                "4"
+              ],
+              "native_inter_run_gap_seconds": null,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 251.85999999998603,
+                "sampling_with_loading_node6_seconds": 218.375,
+                "vae_decode_node7_seconds": 63.78099999995902,
+                "output_save_node8_seconds": 1.6880000000237487
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-01",
+              "media": "media/qwen-turbo-q2-01.png",
+              "native_seconds": 217.04,
+              "factory_trace_seconds": 220.797228,
+              "encoder_cached": false,
+              "cached_nodes": [],
+              "native_inter_run_gap_seconds": null,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 104.53099999995902,
+                "sampling_with_loading_node6_seconds": 73.31200000003446,
+                "vae_decode_node7_seconds": 31.57799999997951,
+                "output_save_node8_seconds": 0.5
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3502995456,
+                "maximum_torch_peak_reserved_bytes": 4244635648,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": false,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [
+                    "Actual successful-sample gap exceeds3s"
+                  ],
+                  "duration_seconds": 217.03999996185303,
+                  "maximum_observed_gap_seconds": 6.159926891326904,
+                  "sample_count": 211,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": false,
+                  "median_observed_gap_seconds": 1.0130220651626587,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4331393024,
+                  "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                  "coverage_verified": false,
+                  "boundary_before_seconds": 0.34210705757141113,
+                  "boundary_after_seconds": 0.19703912734985352
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 72.92103695869446,
+                  "maximum_observed_gap_seconds": 1.0297160148620605,
+                  "sample_count": 74,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0130350589752197,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4331393024,
+                  "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.002991199493408203,
+                  "boundary_after_seconds": 0.8701419830322266
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 1,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 2,
+          "seed": 43,
+          "prompt": "A small orange ceramic fox on a pale wooden desk, soft morning light, plain cream background, realistic studio photograph.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-02",
+              "media": "media/qwen-turbo-02.png",
+              "native_seconds": 95.234,
+              "factory_trace_seconds": 96.670077,
+              "encoder_cached": true,
+              "cached_nodes": [
+                "1",
+                "10",
+                "11",
+                "12",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 34.322,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": null,
+                "sampling_with_loading_node6_seconds": 67.14100000000326,
+                "vae_decode_node7_seconds": 27.82800000003772,
+                "output_save_node8_seconds": 0.06299999996554106
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-02",
+              "media": "media/qwen-turbo-q8-02.png",
+              "native_seconds": 93.391,
+              "factory_trace_seconds": 94.081507,
+              "encoder_cached": true,
+              "cached_nodes": [
+                "1",
+                "10",
+                "11",
+                "12",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 24.958,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": null,
+                "sampling_with_loading_node6_seconds": 64.78099999995902,
+                "vae_decode_node7_seconds": 28.32800000003772,
+                "output_save_node8_seconds": 0.06299999996554106
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-02",
+              "media": "media/qwen-turbo-q2-02.png",
+              "native_seconds": 90.96,
+              "factory_trace_seconds": 93.614167,
+              "encoder_cached": true,
+              "cached_nodes": [
+                "1",
+                "10",
+                "11",
+                "12",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 22.769,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": null,
+                "sampling_with_loading_node6_seconds": 61.46799999999348,
+                "vae_decode_node7_seconds": 29.219000000040978,
+                "output_save_node8_seconds": 0.14100000000325963
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3502995456,
+                "maximum_torch_peak_reserved_bytes": 4244635648,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 90.96000003814697,
+                  "maximum_observed_gap_seconds": 1.0281319618225098,
+                  "sample_count": 92,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.012998104095459,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4331393024,
+                  "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.3693549633026123,
+                  "boundary_after_seconds": 0.7598569393157959
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 61.45852708816528,
+                  "maximum_observed_gap_seconds": 1.0233500003814697,
+                  "sample_count": 63,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0130280256271362,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4331393024,
+                  "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.5032908916473389,
+                  "boundary_after_seconds": 0.766273021697998
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 3,
+          "seed": 44,
+          "prompt": "A turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-03",
+              "media": "media/qwen-turbo-03.png",
+              "native_seconds": 194.865,
+              "factory_trace_seconds": 195.952306,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 22.977,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 100.20300000003772,
+                "sampling_with_loading_node6_seconds": 66.93800000002375,
+                "vae_decode_node7_seconds": 27.64100000000326,
+                "output_save_node8_seconds": 0.045999999972991645
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-03",
+              "media": "media/qwen-turbo-q8-03.png",
+              "native_seconds": 620.242,
+              "factory_trace_seconds": 629.011242,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 29.801,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 457.125,
+                "sampling_with_loading_node6_seconds": 103.73499999998603,
+                "vae_decode_node7_seconds": 58.18700000003446,
+                "output_save_node8_seconds": 0.9529999999795109
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-03",
+              "media": "media/qwen-turbo-q2-03.png",
+              "native_seconds": 190.117,
+              "factory_trace_seconds": 190.664548,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 16.31,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 99.64100000000326,
+                "sampling_with_loading_node6_seconds": 61.73399999999674,
+                "vae_decode_node7_seconds": 28.67200000002049,
+                "output_save_node8_seconds": 0.046999999962281436
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3502995456,
+                "maximum_torch_peak_reserved_bytes": 4244635648,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 190.11699986457825,
+                  "maximum_observed_gap_seconds": 1.0499989986419678,
+                  "sample_count": 190,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0127379894256592,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4331393024,
+                  "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.395313024520874,
+                  "boundary_after_seconds": 0.7893590927124023
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 61.71869611740112,
+                  "maximum_observed_gap_seconds": 1.022763967514038,
+                  "sample_count": 63,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.01322603225708,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4331393024,
+                  "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.8914289474487305,
+                  "boundary_after_seconds": 0.11466193199157715
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 4,
+          "seed": 45,
+          "prompt": "Product photograph of a matte black ceramic teapot with a warm copper handle, resting on dark slate beside two pale linen napkins. Three-quarter view, softbox lighting, crisp material detail, uncluttered background.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-04",
+              "media": "media/qwen-turbo-04.png",
+              "native_seconds": 196.417,
+              "factory_trace_seconds": 198.952217,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 16.828,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 100.10899999999674,
+                "sampling_with_loading_node6_seconds": 67.98399999999674,
+                "vae_decode_node7_seconds": 28.21899999998277,
+                "output_save_node8_seconds": 0.061999999976251274
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-04",
+              "media": "media/qwen-turbo-q8-04.png",
+              "native_seconds": 532.767,
+              "factory_trace_seconds": 543.329845,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 30.086,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 377.2029999999795,
+                "sampling_with_loading_node6_seconds": 104.32799999997951,
+                "vae_decode_node7_seconds": 49.78100000001723,
+                "output_save_node8_seconds": 0.5
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-04",
+              "media": "media/qwen-turbo-q2-04.png",
+              "native_seconds": 192.086,
+              "factory_trace_seconds": 192.886377,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 14.407,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 101.14000000001397,
+                "sampling_with_loading_node6_seconds": 62.20299999997951,
+                "vae_decode_node7_seconds": 28.65600000001723,
+                "output_save_node8_seconds": 0.06299999996554106
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3504226304,
+                "maximum_torch_peak_reserved_bytes": 4240441344,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 192.08599996566772,
+                  "maximum_observed_gap_seconds": 1.0542349815368652,
+                  "sample_count": 192,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.01295804977417,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.4739398956298828,
+                  "boundary_after_seconds": 0.7147979736328125
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 62.171566009521484,
+                  "maximum_observed_gap_seconds": 1.023535966873169,
+                  "sample_count": 63,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.013211965560913,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.4823570251464844,
+                  "boundary_after_seconds": 0.08394193649291992
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 5,
+          "seed": 46,
+          "prompt": "A cozy neighborhood bakery storefront on a rainy evening. The main sign clearly reads \"MORNING BREAD\" in cream block letters. Warm light glows through the windows, a bicycle leans beside the door, wet paving reflects the orange interior, realistic street photograph.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-05",
+              "media": "media/qwen-turbo-05.png",
+              "native_seconds": 199.64,
+              "factory_trace_seconds": 201.997778,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 16.283,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 102.10899999999674,
+                "sampling_with_loading_node6_seconds": 68.81200000003446,
+                "vae_decode_node7_seconds": 28.625,
+                "output_save_node8_seconds": 0.06299999996554106
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-05",
+              "media": "media/qwen-turbo-q8-05.png",
+              "native_seconds": 444.96,
+              "factory_trace_seconds": 450.406838,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "4"
+              ],
+              "native_inter_run_gap_seconds": 29.459,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 130.5779999999795,
+                "sampling_with_loading_node6_seconds": 254.90600000001723,
+                "vae_decode_node7_seconds": 50.10999999998603,
+                "output_save_node8_seconds": 0.9060000000172295
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-05",
+              "media": "media/qwen-turbo-q2-05.png",
+              "native_seconds": 192.568,
+              "factory_trace_seconds": 192.930979,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 23.027,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 101.5,
+                "sampling_with_loading_node6_seconds": 62.375,
+                "vae_decode_node7_seconds": 28.57799999997951,
+                "output_save_node8_seconds": 0.061999999976251274
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3505619968,
+                "maximum_torch_peak_reserved_bytes": 4240441344,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 192.56799983978271,
+                  "maximum_observed_gap_seconds": 1.0399060249328613,
+                  "sample_count": 192,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0115599632263184,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.07513117790222168,
+                  "boundary_after_seconds": 0.6024279594421387
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 62.35402488708496,
+                  "maximum_observed_gap_seconds": 1.0207829475402832,
+                  "sample_count": 64,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.012315034866333,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.45925211906433105,
+                  "boundary_after_seconds": 0.9056990146636963
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 6,
+          "seed": 47,
+          "prompt": "A bright Victorian glass greenhouse filled with lush ferns, hanging orchids and terracotta pots. A narrow brick path curves from the bottom left toward an open green door at the far end. Morning sunlight makes geometric shadows through the iron window frames. Include a single brass watering can beside the path and misty trees beyond the glass. Architectural photograph, balanced natural colors, no people or text.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-06",
+              "media": "media/qwen-turbo-06.png",
+              "native_seconds": 199.412,
+              "factory_trace_seconds": 201.931,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 21.517,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 102.79699999996228,
+                "sampling_with_loading_node6_seconds": 68.43800000002375,
+                "vae_decode_node7_seconds": 28.04699999996228,
+                "output_save_node8_seconds": 0.062000000034458935
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-06",
+              "media": "media/qwen-turbo-q8-06.png",
+              "native_seconds": 384.654,
+              "factory_trace_seconds": 398.641356,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 890.033,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 235.75,
+                "sampling_with_loading_node6_seconds": 95.70300000003772,
+                "vae_decode_node7_seconds": 50.71899999998277,
+                "output_save_node8_seconds": 1.8589999999967404
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-06",
+              "media": "media/qwen-turbo-q2-06.png",
+              "native_seconds": 196.334,
+              "factory_trace_seconds": 198.930336,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 14.767,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 104.64100000000326,
+                "sampling_with_loading_node6_seconds": 62.51500000001397,
+                "vae_decode_node7_seconds": 29.04700000002049,
+                "output_save_node8_seconds": 0.09399999992456287
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3506624512,
+                "maximum_torch_peak_reserved_bytes": 4240441344,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": false,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [
+                    "Actual successful-sample gap exceeds3s"
+                  ],
+                  "duration_seconds": 196.33400011062622,
+                  "maximum_observed_gap_seconds": 6.406083106994629,
+                  "sample_count": 192,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": false,
+                  "median_observed_gap_seconds": 1.0125939846038818,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": false,
+                  "boundary_before_seconds": 1.0201048851013184,
+                  "boundary_after_seconds": 0.8647909164428711
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 62.48014998435974,
+                  "maximum_observed_gap_seconds": 1.0224559307098389,
+                  "sample_count": 64,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0138788223266602,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.47749900817871094,
+                  "boundary_after_seconds": 0.7270112037658691
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 1,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 7,
+          "seed": 48,
+          "prompt": "An editorial portrait of an adult female ceramic artist in her forties working in a sunlit pottery studio. She wears a blue linen apron over a cream shirt and calmly holds a small unfinished bowl in both hands, fingers naturally curled around the rim. Her face is clear and expressive, with a few silver strands in dark curly hair. Shelves of glazed pottery remain softly out of focus behind her. Frame from the waist upward, eye-level camera, gentle window light from the left, documentary realism.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-07",
+              "media": "media/qwen-turbo-07.png",
+              "native_seconds": 199.784,
+              "factory_trace_seconds": 201.952675,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 13.667,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 103.42200000002049,
+                "sampling_with_loading_node6_seconds": 68.59399999998277,
+                "vae_decode_node7_seconds": 27.65600000001723,
+                "output_save_node8_seconds": 0.0779999999795109
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-07",
+              "media": "media/qwen-turbo-q8-07.png",
+              "native_seconds": 447.995,
+              "factory_trace_seconds": 453.319236,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "4"
+              ],
+              "native_inter_run_gap_seconds": 27.12,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 119.68799999996554,
+                "sampling_with_loading_node6_seconds": 267.98499999998603,
+                "vae_decode_node7_seconds": 51.20300000003772,
+                "output_save_node8_seconds": 0.7969999999622814
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-07",
+              "media": "media/qwen-turbo-q2-07.png",
+              "native_seconds": 196.532,
+              "factory_trace_seconds": 198.942577,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 23.127,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 105.09400000004098,
+                "sampling_with_loading_node6_seconds": 62.81200000003446,
+                "vae_decode_node7_seconds": 28.5,
+                "output_save_node8_seconds": 0.0779999999795109
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3508611072,
+                "maximum_torch_peak_reserved_bytes": 4240441344,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 196.53199982643127,
+                  "maximum_observed_gap_seconds": 1.0469169616699219,
+                  "sample_count": 197,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0124080181121826,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 1.0112590789794922,
+                  "boundary_after_seconds": 0.7042651176452637
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 62.79995894432068,
+                  "maximum_observed_gap_seconds": 1.029505968093872,
+                  "sample_count": 64,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0130598545074463,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4327198720,
+                  "maximum_dedicated_delta_from_idle_bytes": 4259356672,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.010010004043579102,
+                  "boundary_after_seconds": 0.9628779888153076
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 8,
+          "seed": 49,
+          "prompt": "A charming small brass robot with a round glass head stands on a wooden step stool inside an enormous old library, carefully returning a red book to a high shelf. The robot has two articulated arms and three visible fingers on each hand. A tiny blue mechanical bird perches on its shoulder. Bookshelves curve toward a domed ceiling painted with constellations; the far aisle is illuminated by warm amber lamps. Render as a detailed hand-painted storybook illustration with teal shadows, golden highlights and a clear focal point. Keep the robot, stool and book visibly separate, with no extra limbs, no captions and no written lettering.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-08",
+              "media": "media/qwen-turbo-08.png",
+              "native_seconds": 210.023,
+              "factory_trace_seconds": 210.875124,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 14.441,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 107.75,
+                "sampling_with_loading_node6_seconds": 72.96900000004098,
+                "vae_decode_node7_seconds": 29.20299999997951,
+                "output_save_node8_seconds": 0.061999999976251274
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-08",
+              "media": "media/qwen-turbo-q8-08.png",
+              "native_seconds": 398.832,
+              "factory_trace_seconds": 412.481696,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 25.972,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 258.93800000002375,
+                "sampling_with_loading_node6_seconds": 106.93799999996554,
+                "vae_decode_node7_seconds": 31.46799999999348,
+                "output_save_node8_seconds": 1.0160000000032596
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-08",
+              "media": "media/qwen-turbo-q2-08.png",
+              "native_seconds": 200.972,
+              "factory_trace_seconds": 201.828697,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 27.689,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 105.82799999997951,
+                "sampling_with_loading_node6_seconds": 66.25,
+                "vae_decode_node7_seconds": 28.78200000000652,
+                "output_save_node8_seconds": 0.0779999999795109
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3510944768,
+                "maximum_torch_peak_reserved_bytes": 4238344192,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 200.97199988365173,
+                  "maximum_observed_gap_seconds": 1.0361950397491455,
+                  "sample_count": 201,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0128964185714722,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4325101568,
+                  "maximum_dedicated_delta_from_idle_bytes": 4257259520,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.6795389652252197,
+                  "boundary_after_seconds": 0.8231890201568604
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 66.23333787918091,
+                  "maximum_observed_gap_seconds": 1.0228350162506104,
+                  "sample_count": 67,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0129034519195557,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4325101568,
+                  "maximum_dedicated_delta_from_idle_bytes": 4257259520,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.1861891746520996,
+                  "boundary_after_seconds": 0.3822910785675049
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 9,
+          "seed": 50,
+          "prompt": "A detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-09",
+              "media": "media/qwen-turbo-09.png",
+              "native_seconds": 208.566,
+              "factory_trace_seconds": 210.965741,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 13.101,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 107.82800000003772,
+                "sampling_with_loading_node6_seconds": 72.20299999997951,
+                "vae_decode_node7_seconds": 28.43800000002375,
+                "output_save_node8_seconds": 0.061999999976251274
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-09",
+              "media": "media/qwen-turbo-q8-09.png",
+              "native_seconds": 496.444,
+              "factory_trace_seconds": 506.57207,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "4"
+              ],
+              "native_inter_run_gap_seconds": 38.627,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 119.32799999997951,
+                "sampling_with_loading_node6_seconds": 304.0780000000377,
+                "vae_decode_node7_seconds": 62.68699999997625,
+                "output_save_node8_seconds": 1.1410000000032596
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-09",
+              "media": "media/qwen-turbo-q2-09.png",
+              "native_seconds": 204.134,
+              "factory_trace_seconds": 204.987736,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 29.696,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 108.5,
+                "sampling_with_loading_node6_seconds": 66.35899999993853,
+                "vae_decode_node7_seconds": 29.125,
+                "output_save_node8_seconds": 0.06299999996554106
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3511954432,
+                "maximum_torch_peak_reserved_bytes": 4238344192,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": true,
+                "wddm_generator_coverage_verified": true,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 204.1340000629425,
+                  "maximum_observed_gap_seconds": 1.0472609996795654,
+                  "sample_count": 204,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0125501155853271,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4325101568,
+                  "maximum_dedicated_delta_from_idle_bytes": 4257259520,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.5481951236724854,
+                  "boundary_after_seconds": 0.6634769439697266
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [],
+                  "duration_seconds": 66.34918999671936,
+                  "maximum_observed_gap_seconds": 1.0276000499725342,
+                  "sample_count": 68,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": true,
+                  "median_observed_gap_seconds": 1.0128090381622314,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4325101568,
+                  "maximum_dedicated_delta_from_idle_bytes": 4257259520,
+                  "coverage_verified": true,
+                  "boundary_before_seconds": 0.9175951480865479,
+                  "boundary_after_seconds": 0.5098450183868408
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 0,
+                "wddm_query_errors_in_generator_window": 0,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        },
+        {
+          "ordinal": 10,
+          "seed": 51,
+          "prompt": "Create a highly detailed cinematic architectural illustration of a remote mountain observatory at blue hour after a light snowfall. The building occupies the right two-thirds of the square image: a circular pale-stone base supports one weathered copper dome, whose open viewing slit points toward the upper left. A narrow exterior staircase with dark iron handrails climbs from a small lower entrance to a balcony; every step has a thin undisturbed layer of snow. One adult astronomer in a dark red winter coat stands on the balcony with a small white notebook held closed in one gloved hand, looking toward the sky. Place a warm amber lamp immediately above the entrance, creating a pool of light on the stone without illuminating the whole landscape. In the lower left foreground, a crooked pine tree and two exposed granite rocks frame a winding path that leads toward the building. Behind the observatory, show distant mountain ridges fading from slate blue into violet mist. The sky contains scattered sharp stars and a faint natural Milky Way band, with no oversized planets or fantasy moons. Balance warm interior light against cold ambient snow light, use physically plausible perspective, careful separation of the staircase rails and the figure, and visible differences between copper, stone, glass, fabric and snow. The final scene should feel quiet, inhabited and believable. Do not add titles, labels, logos, watermarks, extra people, extra domes or duplicate staircases.",
+          "variants": {
+            "q4": {
+              "record": "qwen-turbo-10",
+              "media": "media/qwen-turbo-10.png",
+              "native_seconds": 223.135,
+              "factory_trace_seconds": 226.020651,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 10.771,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 115.98399999999674,
+                "sampling_with_loading_node6_seconds": 78.40600000001723,
+                "vae_decode_node7_seconds": 28.639999999955762,
+                "output_save_node8_seconds": 0.07900000002700835
+              }
+            },
+            "q8": {
+              "record": "qwen-turbo-q8-10",
+              "media": "media/qwen-turbo-q8-10.png",
+              "native_seconds": 421.721,
+              "factory_trace_seconds": 438.158993,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 36.492,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 271.4529999999795,
+                "sampling_with_loading_node6_seconds": 109.71899999998277,
+                "vae_decode_node7_seconds": 38.34399999998277,
+                "output_save_node8_seconds": 1.5310000000172295
+              }
+            },
+            "q2": {
+              "record": "qwen-turbo-q2-10",
+              "media": "media/qwen-turbo-q2-10.png",
+              "native_seconds": 217.85,
+              "factory_trace_seconds": 219.910558,
+              "encoder_cached": false,
+              "cached_nodes": [
+                "1",
+                "11",
+                "12",
+                "2",
+                "4",
+                "5"
+              ],
+              "native_inter_run_gap_seconds": 22.358,
+              "stage_observer_seconds": {
+                "cpu_text_encode_node3_seconds": 116.32800000009593,
+                "sampling_with_loading_node6_seconds": 72.60899999993853,
+                "vae_decode_node7_seconds": 28.82799999997951,
+                "output_save_node8_seconds": 0.07900000002700835
+              },
+              "residency": {
+                "logical_verified": true,
+                "registered_parameters_and_buffers_checked": true,
+                "strict_placement_snapshots": 11,
+                "step_callback_count": 8,
+                "callback_boundary": "post_denoiser_pre_euler_update",
+                "physical_dedicated_residency_proven": false,
+                "generator_unloaded_by_wrapper": false,
+                "automatic_partial_or_cpu_fallback": false,
+                "minimum_sampled_driver_free_bytes": 0,
+                "maximum_torch_peak_allocated_bytes": 3520192512,
+                "maximum_torch_peak_reserved_bytes": 4261412864,
+                "actual_wddm_evidence_validated": true,
+                "wddm_whole_graph_coverage_verified": false,
+                "wddm_generator_coverage_verified": false,
+                "wddm_whole_graph_window": {
+                  "coverage_failures": [
+                    "Actual successful-sample gap exceeds3s"
+                  ],
+                  "duration_seconds": 217.85000014305115,
+                  "maximum_observed_gap_seconds": 6.074722051620483,
+                  "sample_count": 212,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": false,
+                  "median_observed_gap_seconds": 1.0130879878997803,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4348170240,
+                  "maximum_dedicated_delta_from_idle_bytes": 4280328192,
+                  "coverage_verified": false,
+                  "boundary_before_seconds": 0.48005199432373047,
+                  "boundary_after_seconds": 0.1690659523010254
+                },
+                "wddm_generator_window": {
+                  "coverage_failures": [
+                    "Actual successful-sample gap exceeds3s"
+                  ],
+                  "duration_seconds": 72.58504915237427,
+                  "maximum_observed_gap_seconds": 6.074722051620483,
+                  "sample_count": 69,
+                  "maximum_shared_delta_from_idle_bytes": 4194304,
+                  "boundary_bracket_coverage_verified": true,
+                  "sampling_gap_coverage_verified": false,
+                  "median_observed_gap_seconds": 1.0129915475845337,
+                  "maximum_shared_bytes": 69206016,
+                  "maximum_dedicated_bytes": 4348170240,
+                  "maximum_dedicated_delta_from_idle_bytes": 4280328192,
+                  "coverage_verified": false,
+                  "boundary_before_seconds": 0.4016430377960205,
+                  "boundary_after_seconds": 0.7757158279418945
+                },
+                "wddm_query_error_count_total": 3,
+                "wddm_query_errors_in_whole_graph_window": 1,
+                "wddm_query_errors_in_generator_window": 1,
+                "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+              }
+            }
+          }
+        }
+      ],
+      "limits": [
+        "Q2 changes storage quantization, model loading policy, reserve and process context; unrandomized different-time comparisons do not isolate quantization speed.",
+        "Logical generator placement is checked at load/sampler entry, eight post-denoiser/pre-Euler-update callbacks and completion. This does not prove uninterrupted physical dedicated residency.",
+        "WDDM observations have exact process/adapter idle context and independently measured graph/generator coverage. Failed coverage and actual query errors remain explicit; observed maxima do not bound unobserved gaps. Nonzero shared memory alone is not proof of weight paging.",
+        "The first two requests share a brief; no five-variant workload was measured.",
+        "Q4/Q8 are retained comparison outputs, not high-precision quality ground truth."
+      ]
     }
   },
   "limits": [
@@ -2359,5 +3931,5 @@
     "No model weights or private credentials are redistributed. Source hashes identify retained originals; public metadata-stripped copies have separate hashes."
   ],
   "archive_run_id": "3cc53336-2555-5e90-99c3-7b94dcb40acc",
-  "dataset_sha256": "c5088416ce7d92221f0c3915024adb36a1d457c208c95a1abfac4a089b1788ab"
+  "dataset_sha256": "b0f28c49bb7ffe043b3ca0c396978c72e220413f0281dd21f309515f21df672a"
 }

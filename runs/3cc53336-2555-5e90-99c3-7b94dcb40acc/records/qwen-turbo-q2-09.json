@@ -1,0 +1,206 @@
+{
+  "id": "qwen-turbo-q2-09",
+  "label": "Qwen Image 2.1 Turbo Q2_K · seed 50",
+  "group": "qwen21-turbo-q2-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q2",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q2_K",
+  "seed": 50,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs.",
+  "prompt_details": {
+    "word_count": 128,
+    "complexity": "Crowded composition",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA detailed travel photograph of a lively Mediterranean open-air produce market in early morning. In the foreground, three wooden crates hold red tomatoes, striped eggplants and yellow lemons, each type kept in its own crate. An adult vendor wearing a plain white shirt stands behind the stall, handing a small paper bag to an adult customer in a green jacket. A striped blue-and-white canopy casts cool shade over the stall. Beyond them, a narrow pedestrian street slopes toward a distant harbor with two white sailboats. Warm sunlight touches the upper walls but the foreground remains softly shaded. Compose the scene in layers with natural human proportions, believable hands, clear separation between people, baskets and produce, and rich but realistic color. Avoid artificial lens flares, watermarks and unreadable signs."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q2_K.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 PFQwenQ2WholeGeneratorSampler": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 50
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 204.987736,
+    "comfy_server_seconds": 204.134,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 108.5,
+      "node_10_observer_receive_interval": 0,
+      "node_9_observer_receive_interval": 0.01600000006146729,
+      "node_6_observer_receive_interval": 66.35899999993853,
+      "node_7_observer_receive_interval": 29.125,
+      "node_8_observer_receive_interval": 0.06299999996554106
+    },
+    "limits": "Native graph, trace and observer stage times have separate boundaries. Instrumentation adds overhead."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "native_inter_run_gap_seconds": 29.696,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 101,
+      "inflight_sample_count": 100,
+      "minimum_ram_available_bytes": 6564458496,
+      "minimum_commit_available_bytes": 13469601792,
+      "minimum_system_drive_free_bytes": 18553696256,
+      "maximum_sampled_device_gpu_used_mib": 4824
+    },
+    "limits": "Device-wide observations include display/other workloads; exact per-process WDDM observations are separate."
+  },
+  "residency": {
+    "logical_verified": true,
+    "registered_parameters_and_buffers_checked": true,
+    "strict_placement_snapshots": 11,
+    "step_callback_count": 8,
+    "callback_boundary": "post_denoiser_pre_euler_update",
+    "physical_dedicated_residency_proven": false,
+    "generator_unloaded_by_wrapper": false,
+    "automatic_partial_or_cpu_fallback": false,
+    "minimum_sampled_driver_free_bytes": 0,
+    "maximum_torch_peak_allocated_bytes": 3511954432,
+    "maximum_torch_peak_reserved_bytes": 4238344192,
+    "actual_wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage_verified": true,
+    "wddm_generator_coverage_verified": true,
+    "wddm_whole_graph_window": {
+      "coverage_failures": [],
+      "duration_seconds": 204.1340000629425,
+      "maximum_observed_gap_seconds": 1.0472609996795654,
+      "sample_count": 204,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.0125501155853271,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4325101568,
+      "maximum_dedicated_delta_from_idle_bytes": 4257259520,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.5481951236724854,
+      "boundary_after_seconds": 0.6634769439697266
+    },
+    "wddm_generator_window": {
+      "coverage_failures": [],
+      "duration_seconds": 66.34918999671936,
+      "maximum_observed_gap_seconds": 1.0276000499725342,
+      "sample_count": 68,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.0128090381622314,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4325101568,
+      "maximum_dedicated_delta_from_idle_bytes": 4257259520,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.9175951480865479,
+      "boundary_after_seconds": 0.5098450183868408
+    },
+    "wddm_query_error_count_total": 3,
+    "wddm_query_errors_in_whole_graph_window": 0,
+    "wddm_query_errors_in_generator_window": 0,
+    "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_Q2_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "logical_generator_placement": true,
+    "wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage": true,
+    "wddm_generator_window_coverage": true,
+    "wddm_observation_coverage": true,
+    "physical_dedicated_residency_proven": false
+  },
+  "findings": [
+    "Recognizable outdoor produce stall with three crates and several adults under a blue-and-white canopy.",
+    "Tomatoes, eggplants and lemons are separated into crates; vendor wears white and green outerwear is present. A large extra foreground figure obscures much of the right side and harbor; the requested paper-bag transfer is not distinct.",
+    "Produce and wood are recognizable, but canopy, faces and clothing have soft painterly/stippled detail rather than crisp photographic texture.",
+    "The exchanging hands merge into an indistinct cluster, with no cleanly separated bag. Three people appear, including an additional large green-jacketed back-facing figure.",
+    "No clearly readable signs or labels are visible.",
+    "Paper bag and hands are not cleanly separated.",
+    "Additional foreground person crowds the scene and obscures the harbor; exact two sailboats cannot be verified.",
+    "Fine face/canopy detail is soft and painterly."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q2-09.png",
+      "mime_type": "image/png",
+      "size_bytes": 471548,
+      "sha256": "39c07e9e480d635b9e5a0023f87be29816db039fcce5ceda4299d8759bbdd500",
+      "source_sha256": "28aee55010f8ea95464c8b2a262a0aa8f87523ee94ce2d5c32a8408f1f73694d",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "5d5f20c994fde16ebf5178872ed468f5c560150544c8a97aa6c24af220e6125d",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q2-09.json",
+  "workflow_sha256": "7535b3bb456848968bfec93102baa5dbb332b2e6e39de21f2b15aff678bcf0a9",
+  "source_workflow_canonical_sha256": "cff6715c70c1e5a473e52223bfdbcf3a3aad457bc98344051fd99f956947b7df",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-09",
+    "q8_record": "qwen-turbo-q8-09",
+    "comparison_path": "qwen-turbo-q4-q8-q2-comparison.json"
+  }
+}

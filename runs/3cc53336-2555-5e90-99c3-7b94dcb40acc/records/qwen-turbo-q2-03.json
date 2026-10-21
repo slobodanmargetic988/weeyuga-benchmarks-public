@@ -1,0 +1,204 @@
+{
+  "id": "qwen-turbo-q2-03",
+  "label": "Qwen Image 2.1 Turbo Q2_K · seed 44",
+  "group": "qwen21-turbo-q2-comparison",
+  "kind": "image",
+  "model_id": "qwen-turbo-q2",
+  "model": "unsloth/Qwen-Image-2.1-Turbo-GGUF:Q2_K",
+  "seed": 44,
+  "status": "succeeded",
+  "accepted_result": true,
+  "prompt": "A turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph.",
+  "prompt_details": {
+    "word_count": 19,
+    "complexity": "Short landscape",
+    "conditioning_texts": {
+      "3.prompt": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph."
+    },
+    "actual_positive_text": "Create a single image from the supplied scene description.\n\nSource generation_brief:\nA turquoise alpine lake beneath snowy mountains at sunrise, a yellow canoe near the shore, crisp natural landscape photograph."
+  },
+  "parameters": {
+    "1 UnetLoaderGGUFAdvanced": {
+      "unet_name": "qwen-image-2.1-turbo-Q2_K.gguf",
+      "dequant_dtype": "float32",
+      "patch_dtype": "float32",
+      "patch_on_device": false
+    },
+    "2 CLIPLoader": {
+      "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+      "type": "qwen_image",
+      "device": "cpu"
+    },
+    "3 TextEncodeQwenImage21": {
+      "negative_prompt": "",
+      "resolution": 512
+    },
+    "4 VAELoader": {
+      "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+    },
+    "5 QwenImage21Cache": {
+      "device": "off",
+      "dtype": "default"
+    },
+    "6 PFQwenQ2WholeGeneratorSampler": {},
+    "7 VAEDecode": {},
+    "8 SaveImage": {},
+    "9 RandomNoise": {
+      "noise_seed": 44
+    },
+    "10 CFGGuider": {
+      "cfg": 1.0
+    },
+    "11 KSamplerSelect": {
+      "sampler_name": "euler"
+    },
+    "12 ManualSigmas": {
+      "sigmas": "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+    }
+  },
+  "timing": {
+    "factory_trace_seconds": 190.664548,
+    "comfy_server_seconds": 190.117,
+    "stages_seconds": {
+      "node_3_observer_receive_interval": 99.64100000000326,
+      "node_10_observer_receive_interval": 0.01600000000325963,
+      "node_9_observer_receive_interval": 0,
+      "node_6_observer_receive_interval": 61.73399999999674,
+      "node_7_observer_receive_interval": 28.67200000002049,
+      "node_8_observer_receive_interval": 0.046999999962281436
+    },
+    "limits": "Native graph, trace and observer stage times have separate boundaries. Instrumentation adds overhead."
+  },
+  "cache": {
+    "cached_nodes": [
+      "1",
+      "11",
+      "12",
+      "2",
+      "4",
+      "5"
+    ],
+    "same_runtime_retained": true,
+    "immediate_warm_claim": false,
+    "encoder_cached": false,
+    "context": {
+      "native_inter_run_gap_seconds": 16.31,
+      "only_seed_changed_from_predecessor": false,
+      "text_changed_from_predecessor": true
+    }
+  },
+  "resources": {
+    "sampled_summary": {
+      "sample_count": 94,
+      "inflight_sample_count": 93,
+      "minimum_ram_available_bytes": 6258405376,
+      "minimum_commit_available_bytes": 13511499776,
+      "minimum_system_drive_free_bytes": 18542092288,
+      "maximum_sampled_device_gpu_used_mib": 4830
+    },
+    "limits": "Device-wide observations include display/other workloads; exact per-process WDDM observations are separate."
+  },
+  "residency": {
+    "logical_verified": true,
+    "registered_parameters_and_buffers_checked": true,
+    "strict_placement_snapshots": 11,
+    "step_callback_count": 8,
+    "callback_boundary": "post_denoiser_pre_euler_update",
+    "physical_dedicated_residency_proven": false,
+    "generator_unloaded_by_wrapper": false,
+    "automatic_partial_or_cpu_fallback": false,
+    "minimum_sampled_driver_free_bytes": 0,
+    "maximum_torch_peak_allocated_bytes": 3502995456,
+    "maximum_torch_peak_reserved_bytes": 4244635648,
+    "actual_wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage_verified": true,
+    "wddm_generator_coverage_verified": true,
+    "wddm_whole_graph_window": {
+      "coverage_failures": [],
+      "duration_seconds": 190.11699986457825,
+      "maximum_observed_gap_seconds": 1.0499989986419678,
+      "sample_count": 190,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.0127379894256592,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4331393024,
+      "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.395313024520874,
+      "boundary_after_seconds": 0.7893590927124023
+    },
+    "wddm_generator_window": {
+      "coverage_failures": [],
+      "duration_seconds": 61.71869611740112,
+      "maximum_observed_gap_seconds": 1.022763967514038,
+      "sample_count": 63,
+      "maximum_shared_delta_from_idle_bytes": 4194304,
+      "boundary_bracket_coverage_verified": true,
+      "sampling_gap_coverage_verified": true,
+      "median_observed_gap_seconds": 1.01322603225708,
+      "maximum_shared_bytes": 69206016,
+      "maximum_dedicated_bytes": 4331393024,
+      "maximum_dedicated_delta_from_idle_bytes": 4263550976,
+      "coverage_verified": true,
+      "boundary_before_seconds": 0.8914289474487305,
+      "boundary_after_seconds": 0.11466193199157715
+    },
+    "wddm_query_error_count_total": 3,
+    "wddm_query_errors_in_whole_graph_window": 0,
+    "wddm_query_errors_in_generator_window": 0,
+    "scope": "Logical registered-tensor placement at observed boundaries plus time-aligned per-process WDDM counters. Actual coverage failures and query errors remain explicit. Observed maxima do not bound unobserved gaps. Shared usage is compared with the same process/adapter idle baseline; these counters do not prove uninterrupted physical residency or attribute every shared byte to weights."
+  },
+  "encoding": {
+    "encoder_cached": false,
+    "token_truncation_verified": false
+  },
+  "verification": {
+    "full_decode": true,
+    "checksum": true,
+    "acknowledged": true,
+    "trace_attachment": true,
+    "native_experiment": true,
+    "native_comparable_Q4_Q8_Q2_experiments": true,
+    "independent_public_copy_decode": true,
+    "visual_review": true,
+    "logical_generator_placement": true,
+    "wddm_evidence_validated": true,
+    "wddm_whole_graph_coverage": true,
+    "wddm_generator_window_coverage": true,
+    "wddm_observation_coverage": true,
+    "physical_dedicated_residency_proven": false
+  },
+  "findings": [
+    "Recognizable snow-covered mountains above a turquoise lake and dark forest.",
+    "Lake, snowy mountains and yellow boat near shore are present.",
+    "Mountains and foreground are grainy; mountain lighting and silhouette differ substantially from Q4/Q8.",
+    "Yellow boat at the lower left is small, soft and hull-like, without a clearly visible canoe interior.",
+    "No text requested or visible.",
+    "Canoe is indistinct and partly near the frame edge; stippled mountains and soft shoreline reduce photographic detail."
+  ],
+  "media": [
+    {
+      "path": "media/qwen-turbo-q2-03.png",
+      "mime_type": "image/png",
+      "size_bytes": 500057,
+      "sha256": "744b7233b57986a86a14e51e390b2f340475d6b70076b5a3992fa8f3989633ce",
+      "source_sha256": "1ec6561ac84611b8de11bf56bef85bee0888bb4f1a388056fad4a8715371b2b0",
+      "width": 512,
+      "height": 512,
+      "pixel_sha256": "a14b4a59e809ea19212fab34ad7a8f315a96386fe2f18b7a6f41b2baa533f94c",
+      "metadata_handling": "PNG re-encoded losslessly without ancillary metadata; decoded pixels unchanged.",
+      "public_copy_full_decode_passed": true,
+      "source_content_preserved": "Decoded pixels byte-identical"
+    }
+  ],
+  "workflow_path": "workflows/qwen-turbo-q2-03.json",
+  "workflow_sha256": "cde1dc0711197626aeeeb94f2ba4172da71ef7ae0648c20193f824cb66639083",
+  "source_workflow_canonical_sha256": "51259c01e5400f6a4d40602e5903b492eb168850af6be96fdb2479f5d35198e6",
+  "matched_comparison": {
+    "q4_record": "qwen-turbo-03",
+    "q8_record": "qwen-turbo-q8-03",
+    "comparison_path": "qwen-turbo-q4-q8-q2-comparison.json"
+  }
+}

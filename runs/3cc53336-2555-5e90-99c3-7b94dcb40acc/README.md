@@ -4,7 +4,7 @@ Real local-hardware observations from October 20–21, 2026, using a Windows com
 
 ## Coverage
 
-The archive retains **143 output files**: **130 images, 11 videos and two music samples**. Of those, 142 were accepted and acknowledged by the Warehouse; one additional Qwen image finished locally but delivery was cancelled after network and lease failures. The image total includes the exact 100-image prompt-complexity suite, ten earlier image outputs, ten Qwen Turbo Q4 follow-up outputs and ten matched Q8 comparison outputs. Two pairs of early accepted images have identical original file hashes, so the archive contains **141 unique original media byte sequences**, while preserving every delivery individually.
+The archive retains **153 output files**: **140 images, 11 videos and two music samples**. Of those, 152 were accepted and acknowledged by the Warehouse; one additional Qwen image finished locally but delivery was cancelled after network and lease failures. The image total includes the exact 100-image prompt-complexity suite, ten earlier image outputs, ten Qwen Turbo Q4 follow-up outputs, ten matched Q8 comparison outputs and ten Q2 loading-policy comparison outputs. Two pairs of early accepted images have identical original file hashes, so the archive contains **151 unique original media byte sequences**, while preserving every delivery individually.
 
 Eleven video contact sheets and the image used as LTX video input are derived reference material, not additional model outputs. Two synthetic codec-preflight MP4 fixtures are excluded from the model gallery and generation counts.
 
@@ -53,3 +53,8 @@ Turbo model terms: Qwen research license; not Apache-2.0. https://huggingface.co
 ## Matched Qwen Turbo Q4/Q8 follow-up
 
 Ten actual Q8 outputs reuse the exact original Q4 briefs/seeds/order. The earlier 133 generated files and 140 attempt records remain byte-for-byte in their original per-attempt records/media/workflows. All ten new outputs have independent original-PNG visual notes, real acknowledgement/decoding/attachment checks and native comparable ten-case experiments. qwen-turbo-q4-q8-comparison.json separates the initial request, next seed of the same brief and eight new-brief population; it maps each side-by-side pair to its public records and exact timing/cache context. Q4 originals were not regenerated. No automatic aesthetic superiority, isolated quantization speedup, whole-VRAM residency or five-variant timing is claimed. `append-audit-qwen-turbo-q8.json` records the additional PNG checks and preserved baseline hashes. Existing workflow MIT notice and model/media terms remain in force; no weights are redistributed.
+
+
+## Matched Qwen Turbo Q2 follow-up
+
+Ten new actual Q2 outputs preserve all 143 earlier outputs and 150 attempt objects/files. The new qwen-turbo-q4-q8-q2-comparison.json shows all 30 matched Q4/Q8/Q2 originals with native times, cache/gaps and allowlisted logical/WDDM observations. Q2 also changes process/loading policy/reserve/instrumentation. Setup argument rejection is retained separately from generation attempts. Logical CUDA placement and physical-memory observations remain distinct; absence of paging is not proven. Existing workflow MIT notice/model/media terms remain in force; no weights are redistributed.
