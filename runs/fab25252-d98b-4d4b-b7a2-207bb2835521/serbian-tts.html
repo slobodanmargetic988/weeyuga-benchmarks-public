@@ -8,7 +8,38 @@
 <link rel="stylesheet" href="assets/report.css">
 </head>
 <body>
-<div id="app"><noscript>This report needs JavaScript to draw its table. The raw data is in data/serbian-tts.js and dataset.json.</noscript></div>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07</p>
+<h1>Serbian text-to-speech for a 30 s ad</h1>
+<p class="sub">24 takes of one 418-character Serbian script: MiniMax Speech-02 HD vs ElevenLabs v3 and v4, four voices, three stability values, and a noise-cleaning chain.</p>
+<div class="stats"><div class="stat"><span>Takes</span><b>24</b></div><div class="stat"><span>Providers</span><b>RunPod MiniMax · ElevenLabs</b></div><div class="stat"><span>Spend</span><b>$0.04 RunPod + ~7.5k ElevenLabs chars</b></div><div class="stat"><span>Winner</span><b>eleven_v4 · Ivan · denoised</b></div></div>
+<p class="intro">Every take reads the same script: the voiceover of a real 30-second Instagram ad for an electric-vehicle service in Belgrade. Press play in the table to hear a take; open <b>Script</b> to read the text and <b>Params</b> for the exact request. Takes 01–20 are the raw model output (not loudness-matched); 21–24 are finished mixes that show the noise-cleaning step.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/serbian-tts.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>What we were trying to find out</h2>
+<p>We needed a Serbian voice for short ads. The test was simple: one real ad script (418 characters, about 28 seconds spoken), read by every candidate, judged by a native speaker. A Whisper-medium transcription (<code>language=sr</code>) was run on most takes as a second, mechanical check. It catches mispronounced and dialect-shifted words but says nothing about how a voice <em>feels</em>.</p>
+<h2>Findings</h2>
+<ul>
+<li><b>MiniMax Speech-02 HD reads Serbian, but badly.</b> Every word was present and the phone number was right, but both voices drifted toward ijekavian forms ("provjeru") and the owner rejected them on quality. It is cheap ($0.02) and slow (~31 s).</li>
+<li><b>eleven_v4 is clearly better than eleven_v3 for Serbian.</b> With identical effective settings, v3 slurred key words ("bespotna", "polovnjih") and the owner rated both v3 takes bad. v4 was also about twice as fast (6–8 s for 28 s of audio).</li>
+<li><b>Voice choice matters more than stability.</b> Ivan stayed ekavian (standard Serbian) on every take. Nikola randomly slipped into ijekavian on two of four takes, including a repeat at unchanged settings. Mina sounded slightly robotic and also used ijekavian forms.</li>
+<li><b>The hiss is in the voice, not the file format.</b> Ivan and Nikola carry a noise floor about 10 dB above Mina in WAV and MP3 alike. Loudness normalisation (+10 dB to reach −14 LUFS) lifts it into audibility. Denoising <em>before</em> normalising cut pause noise by 21–26 dB without changing the speech; the owner called the result "savršeno" (perfect).</li>
+<li><b>Ignored settings:</b> ElevenLabs reports that v3, v4 and v4 turbo do not use <code>style</code> or <code>speaker_boost</code>. Those values were sent in round 2 but had no effect.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>House standard: <b>ElevenLabs eleven_v4, voice Ivan, stability 0.3, WAV 48 kHz, then highpass → afftdn → soft gate → loudnorm</b>. Nikola is a livelier alternative, but each take must be checked for ijekavian slips. Mina at stability 0.7 is used for a female line in the scene tests.</p>
+<h2>Limits of this test</h2>
+<ul>
+<li>One script, one listener. Most takes are a single generation, and rows 03/07/11/15 show that a repeat at the same settings can differ.</li>
+<li>Takes 01–20 are raw model output at different loudness. Listen at the same volume or compare against each other in the Compare view.</li>
+<li>Whisper sometimes misspells correct audio (ž → z), so treat its notes as hints.</li>
+<li>OpenAI gpt-4o-mini-tts could not be tested (key returned 401). Azure and Google sr-RS voices were not tested.</li>
+</ul>
+</article>
+<p class="foot">Data: <code>data/serbian-tts.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
 <script src="data/serbian-tts.js"></script>
 <script src="assets/report.js"></script>
 </body>

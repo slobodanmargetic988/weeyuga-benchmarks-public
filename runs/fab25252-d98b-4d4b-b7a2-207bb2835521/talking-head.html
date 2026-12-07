@@ -8,7 +8,31 @@
 <link rel="stylesheet" href="assets/report.css">
 </head>
 <body>
-<div id="app"><noscript>This report needs JavaScript to draw its table. The raw data is in data/talking-head.js and dataset.json.</noscript></div>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07</p>
+<h1>Talking head: one actor, one Serbian script, five pipelines</h1>
+<p class="sub">A 25-second Serbian presenter shot made five ways: a model that invents its own voice vs three models driven by our ElevenLabs voice.</p>
+<div class="stats"><div class="stat"><span>Outputs</span><b>5</b></div><div class="stat"><span>Spend</span><b>$8.05</b></div><div class="stat"><span>Cheapest full 25 s</span><b>$0.20 (V5)</b></div><div class="stat"><span>Winner</span><b>P-Video, 2 clips</b></div></div>
+<p class="intro">Every row starts from the same generated actor photo. V1 gets the Serbian text in its prompt and must speak itself; V2–V5 receive the same 25.24 s ElevenLabs voice file and only have to move the mouth. <b>Cost</b> is what RunPod billed; <b>Gen</b> is model execution time (queue excluded). Tick two or more rows and press <b>Compare</b> to play them side by side.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/talking-head.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>Findings</h2>
+<ul>
+<li><b>Video models cannot speak Serbian yet.</b> Seedance 2.5 produced a convincing face and lip sync, but the voice mispronounced most words; a native listener heard Czech or Polish. At $4.50 for 480p, it was also by far the most expensive row.</li>
+<li><b>Separating voice and picture works.</b> All three audio-driven models (V2–V5) kept the actor's identity and synced the lips to our correct Serbian voice.</li>
+<li><b>P-Video is the outlier on price and sharpness.</b> $0.10 per clip, about 20–35 s execution, 704×1280 output. Its one limit is a 20 s cap on audio-driven clips (V3 lost its last sentence).</li>
+<li><b>Chaining clips hides that limit.</b> Split the voice at a sentence pause, give clip 2 the last frame of clip 1 as its start image, then lay the original voice over the joined video (V4, V5). The joins are invisible in both.</li>
+<li>InfiniteTalk billed for 720p but delivered 464×832. Wan 2.6 aged the face slightly over 25 s and cost 15× more than V5.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>Decided pipeline for talking shots: <b>ElevenLabs eleven_v4 voice → P-Video 720p, ≤ ~15 s per clip, chained by last frame</b>. The owner called V5 "flawless" and the best option at that price. All later scene tests use this pipeline.</p>
+<h2>Limits</h2>
+<p>One actor, one script, one seed per model. The voice and the actor's look were not matched to each other; production will use a client avatar and a cloned voice. Resolutions in the table are measured from the files; frame rates differ by model.</p>
+</article>
+<p class="foot">Data: <code>data/talking-head.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
 <script src="data/talking-head.js"></script>
 <script src="assets/report.js"></script>
 </body>

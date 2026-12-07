@@ -3,8 +3,7 @@
 (function () {
   "use strict";
   var R = window.REPORT;
-  var app = document.getElementById("app");
-  if (!R || !app) return;
+  if (!R) return;
 
   // ---------- small helpers
   function h(tag, attrs, kids) {
@@ -75,50 +74,27 @@
     return h("span");
   }
 
-  // ---------- page shell
-  var wrap = h("div", { class: "wrap" });
-  app.innerHTML = "";
-  app.appendChild(wrap);
-
-  if (R.index) { renderIndex(); return; }
+  // ---------- page shell: header, summary and article are static HTML; JS draws the tables.
+  var host = document.getElementById("app");
+  var wrap = document.getElementById("report-tables");
+  if (R.index || !wrap) return;
+  wrap.innerHTML = "";
 
   var allRows = [];
   R.sections.forEach(function (s, si) { s.rows.forEach(function (r) { r._sec = si; allRows.push(r); }); });
-
-  wrap.appendChild(h("div", { class: "crumb" }, [h("a", { href: "index.html", text: "← All reports" }), " · " + (R.date || "")]));
-  wrap.appendChild(h("h1", { text: R.title }));
-  if (R.subtitle) wrap.appendChild(h("p", { class: "sub", text: R.subtitle }));
-  if (R.summary) wrap.appendChild(chips(R.summary));
-  if (R.intro) wrap.appendChild(h("p", { class: "intro", html: R.intro }));
-
   R.sections.forEach(function (s) { wrap.appendChild(section(s)); });
-
-  if (R.article) wrap.appendChild(h("article", { html: R.article }));
-  wrap.appendChild(footer());
 
   // deep link: #V3 or #V3/ref
   setTimeout(function () { openFromHash(); window.addEventListener("hashchange", openFromHash); }, 0);
-
-  function chips(list) {
-    return h("div", { class: "chips" }, list.map(function (c) { return h("div", { class: "chip" }, [h("span", { text: c[0] }), h("b", { text: c[1] })]); }));
-  }
-
-  function footer() {
-    return h("div", { class: "foot", html:
-      "Data: <code>data/" + esc(R.slug) + ".js</code> and <code>dataset.json</code> in this folder. " +
-      "Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. " +
-      "Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. " +
-      "Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them." });
-  }
 
   // ---------- sections and tables
   function section(s) {
     var box = h("section");
     var sel = {};
-    var cmpBtn = h("button", { class: "btn primary", disabled: true, onclick: function () { compare(s.rows.filter(function (r) { return sel[r.id]; })); } }, ["Compare selected"]);
+    var cmpBtn = h("button", { class: "mbtn primary", disabled: true, onclick: function () { compare(s.rows.filter(function (r) { return sel[r.id]; })); } }, ["Compare selected"]);
     var hasMedia = s.rows.some(function (r) { return r.result; });
     var title = h("h2", { class: "sec" }, [s.title, hasMedia ? h("span", { class: "tools" }, [
-      h("button", { class: "btn", onclick: function () { compare(s.rows.filter(function (r) { return r.result; })); } }, ["Compare all"]), cmpBtn]) : null]);
+      h("button", { class: "mbtn", onclick: function () { compare(s.rows.filter(function (r) { return r.result; })); } }, ["Compare all"]), cmpBtn]) : null]);
     box.appendChild(title);
     if (s.note) box.appendChild(h("p", { class: "secnote", text: s.note }));
 
@@ -141,7 +117,7 @@
     var thead = h("thead", null, [h("tr", null, [
       hasMedia ? h("th", { class: "col-check", title: "Tick rows to compare them side by side" }, ["Cmp"]) : null,
       h("th", null, ["#"]), h("th", null, [hasMedia ? "Preview" : ""]), h("th", null, ["Model"]), h("th", { class: "col-params" }, ["Key parameters"]),
-      th("Cost", "num", "cost"), th("Gen", "num col-gen", "gen"), th("Output", "col-out", "out"), h("th", null, ["Verdict"]), h("th", null, ["Open"])])]);
+      th("Cost", "n", "cost"), th("Gen", "n col-gen", "gen"), th("Output", "col-out", "out"), h("th", null, ["Verdict"]), h("th", null, ["Open"])])]);
     var tbody = h("tbody");
     var tbl = h("table", { class: "tbl" }, [thead, tbody]);
     box.appendChild(h("div", { style: "overflow-x:auto" }, [tbl]));
@@ -168,8 +144,8 @@
         h("td", null, [previewEl(r)]),
         h("td", { class: "model" }, [h("b", { class: "ell", text: r.model, title: r.model }), h("small", { class: "ell", text: (r.voice ? r.voice + " · " : "") + (r.endpoint || ""), title: r.endpoint })]),
         h("td", { class: "col-params" }, [h("span", { class: "ell", text: r.params_short || "", title: r.params_short || "" })]),
-        h("td", { class: "num", title: (r.cost && r.cost.note) || "" }, [money(r.cost), r.cost && r.cost.per_s ? h("div", { class: "small", text: "$" + r.cost.per_s + "/s" }) : null]),
-        h("td", { class: "num col-gen" }, [genText(r.gen_s), genSub(r.gen_s) ? h("div", { class: "small", text: genSub(r.gen_s) }) : null]),
+        h("td", { class: "n", title: (r.cost && r.cost.note) || "" }, [money(r.cost), r.cost && r.cost.per_s ? h("div", { class: "small", text: "$" + r.cost.per_s + "/s" }) : null]),
+        h("td", { class: "n col-gen" }, [genText(r.gen_s), genSub(r.gen_s) ? h("div", { class: "small", text: genSub(r.gen_s) }) : null]),
         h("td", { class: "col-out" }, [outText(r.out), outSub(r.out) ? h("div", { class: "small", text: outSub(r.out) }) : null]),
         h("td", null, [r.verdict ? h("span", { class: "badge vb " + r.verdict.kind, text: r.verdict.text, title: r.verdict.text }) : "—", r.verdict ? h("span", { class: "who", text: whoText(r.verdict.who) }) : null]),
         h("td", null, [h("div", { class: "open" }, [
@@ -183,7 +159,7 @@
     }
 
     function btn(label, disabled, fn) {
-      return h("button", { class: "btn", disabled: disabled || null, onclick: function (e) { e.stopPropagation(); fn(); } }, [label]);
+      return h("button", { class: "mbtn", disabled: disabled || null, onclick: function (e) { e.stopPropagation(); fn(); } }, [label]);
     }
 
     draw();
@@ -229,7 +205,7 @@
       r.prompt ? h("h4", { text: r.prompt_label || "Prompt" }) : null, r.prompt ? h("pre", { class: "prompt", text: r.prompt }) : null,
       r.script ? h("h4", { text: "Spoken script" }) : null, r.script ? h("pre", { class: "prompt", text: r.script }) : null]);
     var right = h("div", null, [h("h4", { text: "Parameters" }), kv(r.params)]);
-    return h("tr", { class: "detail" }, [h("td", { colspan: colspan }, [h("div", { class: "dgrid" }, [left, mid, right])])]);
+    return h("tr", { class: "xrow" }, [h("td", { colspan: colspan }, [h("div", { class: "dgrid" }, [left, mid, right])])]);
   }
 
   function kv(o) {
@@ -267,7 +243,7 @@
     stopInline(); player.pause();
     var modal = h("div", { class: "modal", role: "dialog", "aria-modal": "true" });
     ov = h("div", { class: "ov", onclick: function (e) { if (e.target === ov) closeModal(); } }, [modal]);
-    document.body.appendChild(ov);
+    host.appendChild(ov);
     modal.appendChild(h("div", { class: "mhead" }, headKids.concat([h("button", { class: "x", title: "Close (Esc)", onclick: closeModal }, ["×"])])));
     return modal;
   }
@@ -306,9 +282,9 @@
     var i = list.indexOf(r);
     var prev = list[(i - 1 + list.length) % list.length], next = list[(i + 1) % list.length];
     modal.appendChild(h("div", { class: "mfoot" }, [
-      h("button", { class: "btn", onclick: function () { step(-1); } }, ["← " + prev.id + " · " + prev.model]),
+      h("button", { class: "mbtn", onclick: function () { step(-1); } }, ["← " + prev.id + " · " + prev.model]),
       h("span", { text: (i + 1) + " of " + list.length + " · ← → keys · Esc closes" }),
-      h("button", { class: "btn", onclick: function () { step(1); } }, [next.id + " · " + next.model + " →"])]));
+      h("button", { class: "mbtn", onclick: function () { step(1); } }, [next.id + " · " + next.model + " →"])]));
     var hash = "#" + r.id + (tab !== "result" ? "/" + tab : "");
     if (location.hash !== hash) history.replaceState(null, "", hash);
   }
@@ -330,8 +306,8 @@
     });
     var videos = players.filter(function (p) { return p.tagName === "VIDEO"; });
     var bar = h("div", { class: "cmpbar" }, videos.length ? [
-      h("button", { class: "btn primary", onclick: function () { videos.forEach(function (v) { v.currentTime = 0; v.play(); }); } }, ["▶ Play all from start"]),
-      h("button", { class: "btn", onclick: function () { videos.forEach(function (v) { v.pause(); }); } }, ["❚❚ Pause all"]),
+      h("button", { class: "mbtn primary", onclick: function () { videos.forEach(function (v) { v.currentTime = 0; v.play(); }); } }, ["▶ Play all from start"]),
+      h("button", { class: "mbtn", onclick: function () { videos.forEach(function (v) { v.pause(); }); } }, ["❚❚ Pause all"]),
       h("label", null, ["Sound from: ", (function () {
         var s = h("select", { onchange: function () { videos.forEach(function (v, i) { v.muted = String(i) !== s.value; }); } },
           [h("option", { value: "-1", text: "none" })].concat(rows.filter(function (r) { return r.result.type === "video"; }).map(function (r, i) { return h("option", { value: String(i), text: r.id, selected: i === 0 || null }); })));
@@ -348,16 +324,4 @@
     if (r && (!cur || cur !== r)) openModal(r, m[1] || (r.result ? "result" : "prompt"));
   }
 
-  // ---------- index
-  function renderIndex() {
-    wrap.appendChild(h("div", { class: "crumb", text: "Weeyuga benchmarks · " + (R.date || "") }));
-    wrap.appendChild(h("h1", { text: R.title }));
-    if (R.subtitle) wrap.appendChild(h("p", { class: "sub", text: R.subtitle }));
-    if (R.intro) wrap.appendChild(h("p", { class: "intro", html: R.intro }));
-    wrap.appendChild(h("div", { class: "cards" }, R.reports.map(function (r, i) {
-      return h("a", { class: "card", href: r.slug + ".html" }, [h("h3", { text: (i + 1) + ". " + r.title }), h("p", { text: r.subtitle }),
-        h("div", { class: "chips" }, r.summary.map(function (c) { return h("div", { class: "chip" }, [h("span", { text: c[0] }), h("b", { text: c[1] })]); }))]);
-    })));
-    wrap.appendChild(h("div", { class: "foot", html: "All outputs are kept, including failures. Measurements and prose: CC-BY-4.0. Generated media keep the terms of the models that made them. Machine-readable data: <code>dataset.json</code>." }));
-  }
 })();

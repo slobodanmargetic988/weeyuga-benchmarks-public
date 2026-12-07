@@ -8,7 +8,31 @@
 <link rel="stylesheet" href="assets/report.css">
 </head>
 <body>
-<div id="app"><noscript>This report needs JavaScript to draw its table. The raw data is in data/live-tts-latency.js and dataset.json.</noscript></div>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07</p>
+<h1>Live Serbian TTS latency</h1>
+<p class="sub">How fast eleven_v4_turbo starts speaking a 100-word Serbian text when streamed, measured from a laptop in Belgrade.</p>
+<div class="stats"><div class="stat"><span>Median first audio</span><b>≈356 ms</b></div><div class="stat"><span>Real-time factor</span><b>≈0.09</b></div><div class="stat"><span>Runs</span><b>3 + 1 played live</b></div><div class="stat"><span>Live choice</span><b>eleven_v4_turbo</b></div></div>
+<p class="intro">This test has no media files: it measured timing only. Each run streamed the same ≈690-character text as raw PCM, timing response headers, the first byte, and the first chunk that is not silence. Ping to the API averaged 12.2 ms.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/live-tts-latency.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>Findings</h2>
+<ul>
+<li><b>First audio arrives in about 0.34–0.40 s</b> from a cold request (median ≈356 ms). The vendor quotes ~100 ms server-side and ~150 ms over WebSocket; the gap here is TLS setup, network and HTTP overhead on a fresh connection each time.</li>
+<li><b>Generation is far faster than playback.</b> 47 s of audio arrived in about 4.2 s (real-time factor ≈0.09), so a stream never starves once it starts.</li>
+<li>The stream begins with 40–47 ms of silence.</li>
+<li>Billing was 127 credits for ≈690 characters: turbo runs at half the model rate.</li>
+<li><b>Flash v2.5 has no Serbian.</b> Played in Croatian it was rejected by ear within seconds.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>eleven_v4_turbo is fast enough for a live assistant that speaks Serbian. The next improvement is connection reuse or a WebSocket, which was not tested.</p>
+<h2>Not measured</h2>
+<p>Player buffering (ffplay), WebSocket streaming, a kept-alive connection, and flash v2.5 timing (lost when playback was stopped).</p>
+</article>
+<p class="foot">Data: <code>data/live-tts-latency.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
 <script src="data/live-tts-latency.js"></script>
 <script src="assets/report.js"></script>
 </body>

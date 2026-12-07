@@ -8,7 +8,31 @@
 <link rel="stylesheet" href="assets/report.css">
 </head>
 <body>
-<div id="app"><noscript>This report needs JavaScript to draw its table. The raw data is in data/broll-shootout.js and dataset.json.</noscript></div>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07</p>
+<h1>B-roll shootout: six image-to-video models, one driving shot</h1>
+<p class="sub">Same start image, same prompt, six models on RunPod: Veo 3.1 Fast, P-Video, Seedance 1.5 Pro, Hailuo 02, Wan 2.2 and Vidu Q3. Run at 8 s from a better start image, and earlier at ~4 s.</p>
+<div class="stats"><div class="stat"><span>Videos</span><b>12</b></div><div class="stat"><span>Start images</span><b>6</b></div><div class="stat"><span>Spend</span><b>$5.84 (+ Veo baseline from the ad)</b></div><div class="stat"><span>Cheapest/s</span><b>P-Video $0.02</b></div></div>
+<p class="intro">Each video row shows the price per second of output in the Cost column. <b>Gen</b> is model execution time. Tick rows and press <b>Compare</b> to play them side by side with labels. Verdicts on video rows are first-look notes from frame sheets; the owner has not ranked them yet, so judge for yourself.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/broll-shootout.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>Findings</h2>
+<ul>
+<li><b>The start image matters more than the model.</b> The first hook image looked unreal because of an oversized roof lining, and no video model fixed that. Six edited variants cost $0.53; the owner picked B, and F is usable. D and E show the wrong shoulder, and E has right-hand drive.</li>
+<li><b>Price per second differs by 7×.</b> P-Video costs $0.02/s, Seedance 1.5 Pro $0.05/s, Hailuo 02 ≈$0.04/s, Wan 2.2 $0.06/s, and Veo 3.1 Fast and Vidu Q3 $0.15/s.</li>
+<li><b>Stability vs motion.</b> Veo, P-Video and Wan keep the cockpit and the "87 km" reading steady. Seedance gives the most believable traffic. Hailuo and Vidu move the camera more and change things they should not (the driver's face, the steering wheel, the cockpit layout).</li>
+<li><b>Sound.</b> Veo, Seedance and Vidu generate ambient audio; P-Video, Hailuo and Wan return silent video.</li>
+<li><b>Speed.</b> P-Video finished an 8 s shot in 39 s; Wan 2.2 took 3.7 minutes.</li>
+</ul>
+<h2>Working conclusion</h2>
+<p>For quiet shots, <b>P-Video ($0.02/s)</b>. When the shot needs movement or its own sound, <b>Seedance 1.5 Pro ($0.05/s)</b>. Veo 3.1 Fast stays the quality reference at 3–7× the price. Hailuo and Vidu are not recommended for shots where identity or interior must stay fixed. This is a hypothesis from one scene; the owner's ranking of the 8 s set is still open.</p>
+<h2>Limits</h2>
+<p>One scene, one seed (4242) per model. Lengths differ where a model has a fixed minimum (Hailuo 6/10 s, Seedance 5 s). Resolutions are measured from the files.</p>
+</article>
+<p class="foot">Data: <code>data/broll-shootout.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
 <script src="data/broll-shootout.js"></script>
 <script src="assets/report.js"></script>
 </body>

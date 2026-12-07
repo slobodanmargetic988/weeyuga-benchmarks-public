@@ -8,7 +8,27 @@
 <link rel="stylesheet" href="assets/report.css">
 </head>
 <body>
-<div id="app"><noscript>This report needs JavaScript to draw its table. The raw data is in data/references-and-edit.js and dataset.json.</noscript></div>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07</p>
+<h1>Scene recreation and video editing</h1>
+<p class="sub">Two capabilities beyond image-to-video: recreating a scene from a reference video with our characters (Kling O1), and editing an existing clip (P-Video-Edit).</p>
+<div class="stats"><div class="stat"><span>Outputs</span><b>2</b></div><div class="stat"><span>Spend</span><b>$1.75</b></div><div class="stat"><span>Self-hosted</span><b>deferred (needs ≥80 GB GPU)</b></div></div>
+<p class="intro">Open <b>Ref</b> on each row to see every input the model received, including the reference or source video. Compare an output with its input to judge how much changed.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/references-and-edit.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>Findings</h2>
+<ul>
+<li><b>Scene recreation from a reference video already works.</b> Kling O1 R2V, given three images and a short clip, replayed the clip's action (crouch, plug in the cable, tablet) with the referenced person in 1080p. Identity is close but not exact. At $1.25 for 5 s, it is not a routine tool.</li>
+<li><b>Targeted edits keep the performance.</b> P-Video-Edit changed only the shirt and kept the lip motion, so a talking clip can be re-dressed without regenerating it. Small embroidered text came out garbled, and the output resolution dropped to 464×848.</li>
+<li>Both endpoints differ from their docs: Kling requires a <code>video</code> input; P-Video-Edit rejects a data-URI video.</li>
+</ul>
+<h2>Not run: self-hosted avatar models</h2>
+<p>LongCat-Video-Avatar and similar open models need at least an 80 GB GPU (examples use two). At decision time, RunPod only had a low-stock H100 NVL at $2.59/h, and the balance could not cover a failed setup. This is deferred until a budget is approved.</p>
+</article>
+<p class="foot">Data: <code>data/references-and-edit.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
 <script src="data/references-and-edit.js"></script>
 <script src="assets/report.js"></script>
 </body>

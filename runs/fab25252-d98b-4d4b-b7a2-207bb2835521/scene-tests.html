@@ -8,7 +8,31 @@
 <link rel="stylesheet" href="assets/report.css">
 </head>
 <body>
-<div id="app"><noscript>This report needs JavaScript to draw its table. The raw data is in data/scene-tests.js and dataset.json.</noscript></div>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07</p>
+<h1>Scene tests on P-Video: action and two-person dialogue</h1>
+<p class="sub">Can the cheap talking-head model also handle a technician working on a car, and a short conversation between two people?</p>
+<div class="stats"><div class="stat"><span>Outputs</span><b>7</b></div><div class="stat"><span>Spend</span><b>$2.20 RunPod (incl. 1 discarded image)</b></div><div class="stat"><span>Model</span><b>P-Video 720p</b></div><div class="stat"><span>Good</span><b>A1 · A2 · B1s · B1l</b></div></div>
+<p class="intro">Pipeline for every row: ElevenLabs eleven_v4 voices (Ivan 0.3, Mina 0.7) → a start image edited from the V-series actor with Nano Banana 2 → P-Video 720p, seed 4242 → trim each clip to its speech, join, lay the original voice back on top. Rows ending in <b>v2</b> are the fixes made after the owner's review. Click a row to expand its start images, voice files and script.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/scene-tests.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>Findings</h2>
+<ul>
+<li><b>Action scenes work.</b> In A1 and A2 the technician plugs in a cable, taps the tablet and turns it to the camera while talking, and the lip sync holds. The two-clip continuation in A2 is not noticeable.</li>
+<li><b>Two people sharing one voice track works.</b> In B1 the woman's mouth moves on her lines and the man's on his, even though the model received one mixed track and no speaker labels.</li>
+<li><b>Self-cuts are the main failure.</b> In B2, P-Video invented its own angle changes inside a clip. Combined with a male shoulder in the woman's start image, the cut reads as two men talking. B2v2 fixed it with clean single close-ups and a prompt that opens with "Single continuous shot, no camera cuts".</li>
+<li><b>Screens must be in the start image.</b> When the script talks about a result, the model draws a generic graphic. A2v2 put the real result screen into the start image (made with a second reference image), and the screen then stays stable through the clip.</li>
+<li>Small UI text in generated images contains typos ("beterij"); check it before production.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>P-Video is good enough for short ad scenes with action and with two speakers, at $0.10 per clip. Avoid shot/reverse-shot unless each close-up is clean and the prompt forbids cuts. Anything that must be readable on screen goes into the start image, or is composited afterwards.</p>
+<h2>Limits</h2>
+<p>One seed per scene. A2v2 and B2v2 were judged from frame sheets after the fix and had no separate owner review before the full-ad test reused the same techniques.</p>
+</article>
+<p class="foot">Data: <code>data/scene-tests.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
 <script src="data/scene-tests.js"></script>
 <script src="assets/report.js"></script>
 </body>
