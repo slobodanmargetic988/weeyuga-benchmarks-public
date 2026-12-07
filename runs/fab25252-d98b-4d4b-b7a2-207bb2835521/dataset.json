@@ -1,0 +1,3669 @@
+{
+ "schema_version": "media-report-1",
+ "archive_run_id": "fab25252-d98b-4d4b-b7a2-207bb2835521",
+ "date": "2026-12-07",
+ "reports": [
+  {
+   "title": "Serbian text-to-speech for a 30 s ad",
+   "subtitle": "24 takes of one 418-character Serbian script: MiniMax Speech-02 HD vs ElevenLabs v3 and v4, four voices, three stability values, and a noise-cleaning chain.",
+   "date": "2026-12-07",
+   "kind": "audio",
+   "summary": [
+    [
+     "Takes",
+     "24"
+    ],
+    [
+     "Providers",
+     "RunPod MiniMax · ElevenLabs"
+    ],
+    [
+     "Spend",
+     "$0.04 RunPod + ~7.5k ElevenLabs chars"
+    ],
+    [
+     "Winner",
+     "eleven_v4 · Ivan · denoised"
+    ]
+   ],
+   "intro": "Every take reads the same script: the voiceover of a real 30-second Instagram ad for an electric-vehicle service in Belgrade. Press play in the table to hear a take; open <b>Script</b> to read the text and <b>Params</b> for the exact request. Takes 01–20 are the raw model output (not loudness-matched); 21–24 are finished mixes that show the noise-cleaning step.",
+   "sections": [
+    {
+     "title": "Round 1: MiniMax Speech-02 HD on RunPod",
+     "rows": [
+      {
+       "id": "19",
+       "model": "MiniMax Speech-02 HD",
+       "endpoint": "runpod: minimax-speech-02-hd",
+       "voice": "Deep_Voice_Man",
+       "params": {
+        "voice_id": "Deep_Voice_Man",
+        "emotion": "happy",
+        "speed": 1
+       },
+       "params_short": "Deep_Voice_Man · happy",
+       "cost": {
+        "usd": 0.0204
+       },
+       "gen_s": {
+        "exec": 31.1
+       },
+       "out": {
+        "dur": 32.9,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Bad quality for Serbian",
+        "who": "owner"
+       },
+       "note": "Whisper: all words present, phone number correct; ijekavian tint (\"provjeru\"), brand misheard. 32.9 s raw, ~8% longer than the cut.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/19.mp3",
+        "dur": 32.9
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "20",
+       "model": "MiniMax Speech-02 HD",
+       "endpoint": "runpod: minimax-speech-02-hd",
+       "voice": "Wise_Woman",
+       "params": {
+        "voice_id": "Wise_Woman",
+        "emotion": "neutral",
+        "speed": 1
+       },
+       "params_short": "Wise_Woman · neutral",
+       "cost": {
+        "usd": 0.0204
+       },
+       "gen_s": {
+        "exec": 30.6
+       },
+       "out": {
+        "dur": 33.19,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Bad quality for Serbian",
+        "who": "owner"
+       },
+       "note": "Whisper: all words present; hears \"bezplatna\". 33.2 s raw.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/20.mp3",
+        "dur": 33.19
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      }
+     ]
+    },
+    {
+     "title": "Round 2: ElevenLabs eleven_v4 vs eleven_v3 (stability 0.5)",
+     "rows": [
+      {
+       "id": "02",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Ivan (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128"
+       },
+       "params_short": "Ivan · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall": 7.7
+       },
+       "out": {
+        "dur": 28.4,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Excellent (finalist)",
+        "who": "owner"
+       },
+       "note": "Whisper: matches the script word for word. Cleanest machine check.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/02.mp3",
+        "dur": 28.4
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "06",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128"
+       },
+       "params_short": "Nikola · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall": 7.4
+       },
+       "out": {
+        "dur": 28.32,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Excellent, maybe livelier (finalist)",
+        "who": "owner"
+       },
+       "note": "Whisper: clean. Only \"Zakazite\" (z for ž), probably a Whisper spelling slip.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/06.mp3",
+        "dur": 28.32
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "10",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Milena (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128"
+       },
+       "params_short": "Milena · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall": 7.5
+       },
+       "out": {
+        "dur": 30.64,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Not bad",
+        "who": "owner"
+       },
+       "note": "Whisper: clean; the opening question is heard as a statement.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/10.mp3",
+        "dur": 30.64
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "14",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Mina (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128"
+       },
+       "params_short": "Mina · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall": 6.2
+       },
+       "out": {
+        "dur": 27.04,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Slightly robotic, slightly child-like",
+        "who": "owner"
+       },
+       "note": "Whisper: ijekavian \"provjera / provjeru\", a Croatian/Bosnian tint.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/14.mp3",
+        "dur": 27.04
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "17",
+       "model": "ElevenLabs eleven_v3",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v3",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128"
+       },
+       "params_short": "Nikola · stab 0.5",
+       "cost": {
+        "text": "plan credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. eleven_v3 credit use was not isolated."
+       },
+       "gen_s": {
+        "wall": 11.2
+       },
+       "out": {
+        "dur": 30.72,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Bad",
+        "who": "owner"
+       },
+       "note": "Whisper: \"bespotna\" ×2, \"polovnjih\": key words slurred.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/17.mp3",
+        "dur": 30.72
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "18",
+       "model": "ElevenLabs eleven_v3",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Milena (f)",
+       "params": {
+        "model_id": "eleven_v3",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128"
+       },
+       "params_short": "Milena · stab 0.5",
+       "cost": {
+        "text": "plan credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. eleven_v3 credit use was not isolated."
+       },
+       "gen_s": {
+        "wall": 15.4
+       },
+       "out": {
+        "dur": 33.04,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Bad",
+        "who": "owner"
+       },
+       "note": "Whisper: \"bezplatna\" once. 33.0 s raw, the longest ElevenLabs take.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/18.mp3",
+        "dur": 33.04
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      }
+     ]
+    },
+    {
+     "title": "Round 3: eleven_v4 stability sweep (0.3 / 0.5 / 0.7)",
+     "note": "Rows marked \"second take\" repeat round 2's settings, so you can hear take-to-take randomness.",
+     "rows": [
+      {
+       "id": "01",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Ivan (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Ivan · stab 0.3",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 28.72,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Whisper: \"polovnjih\" once, otherwise clean.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/01.mp3",
+        "dur": 28.72
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "03",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Ivan (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Ivan · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 28.88,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Second take at 0.5 (fresh generation). Whisper: clean, ekavian.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/03.mp3",
+        "dur": 28.88
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "04",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Ivan (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.7,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Ivan · stab 0.7",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 29.28,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Whisper: clean, ekavian.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/04.mp3",
+        "dur": 29.28
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "05",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Nikola · stab 0.3",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 29.28,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Machine check: dialect slip",
+        "who": "whisper"
+       },
+       "note": "Whisper: ijekavian ×3 (\"provjera / provjera / provjeru\").",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/05.mp3",
+        "dur": 29.28
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "07",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Nikola · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 28.8,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Machine check: dialect slip",
+        "who": "whisper"
+       },
+       "note": "Second take at 0.5. Whisper: ijekavian ×3, although take 1 was ekavian.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/07.mp3",
+        "dur": 28.8
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "08",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.7,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Nikola · stab 0.7",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 28.56,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Whisper: clean, ekavian.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/08.mp3",
+        "dur": 28.56
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "09",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Milena (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Milena · stab 0.3",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 30.16,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Not Whisper-checked.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/09.mp3",
+        "dur": 30.16
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "11",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Milena (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Milena · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 29.84,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Second take at 0.5. Not Whisper-checked.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/11.mp3",
+        "dur": 29.84
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "12",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Milena (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.7,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Milena · stab 0.7",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 30.88,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Not Whisper-checked.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/12.mp3",
+        "dur": 30.88
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "13",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Mina (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Mina · stab 0.3",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 27.6,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Not Whisper-checked.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/13.mp3",
+        "dur": 27.6
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "15",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Mina (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Mina · stab 0.5",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 26.96,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Second take at 0.5. Not Whisper-checked.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/15.mp3",
+        "dur": 26.96
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "16",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Mina (f)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.7,
+        "similarity_boost": 0.75,
+        "output_format": "mp3_44100_128",
+        "note": "style / speaker boost omitted (v4 ignores them)"
+       },
+       "params_short": "Mina · stab 0.7",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 27.52,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No separate owner verdict",
+        "who": "owner"
+       },
+       "note": "Not Whisper-checked.",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/16.mp3",
+        "dur": 27.52
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      }
+     ]
+    },
+    {
+     "title": "Round 4: background hiss and the cleaning chain",
+     "rows": [
+      {
+       "id": "21",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Ivan (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "wav_48000",
+        "post": "loudnorm −14 LUFS only"
+       },
+       "params_short": "Ivan · 0.3 · raw mix",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 30.72,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Hiss audible in pauses",
+        "who": "owner"
+       },
+       "note": "Pause noise floor −64.1 dB raw → −52.4 dB after loudnorm (hiss audible). Audio is the finished preview mix (loudness-normalised).",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/21.mp3",
+        "dur": 30.72
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "22",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Ivan (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "wav_48000",
+        "post": "highpass 70 Hz → afftdn nr 12 → soft gate → loudnorm"
+       },
+       "params_short": "Ivan · 0.3 · denoised",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 30.72,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "\"Savršeno\": adopted as the house chain",
+        "who": "owner"
+       },
+       "note": "Pause noise floor −64.1 dB raw → −78.9 dB after denoise + loudnorm. Audio is the finished preview mix (loudness-normalised).",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/22.mp3",
+        "dur": 30.72
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "23",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "wav_48000",
+        "post": "loudnorm −14 LUFS only"
+       },
+       "params_short": "Nikola · 0.3 · raw mix",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 30.72,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Hiss audible in pauses",
+        "who": "owner"
+       },
+       "note": "Pause noise floor −60.3 dB raw → −50.7 dB after loudnorm. Audio is the finished preview mix (loudness-normalised).",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/23.mp3",
+        "dur": 30.72
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      },
+      {
+       "id": "24",
+       "model": "ElevenLabs eleven_v4",
+       "endpoint": "elevenlabs: text-to-speech",
+       "voice": "Nikola (m)",
+       "params": {
+        "model_id": "eleven_v4",
+        "language_code": "sr",
+        "stability": 0.3,
+        "similarity_boost": 0.75,
+        "output_format": "wav_48000",
+        "post": "highpass 70 Hz → afftdn nr 12 → soft gate → loudnorm"
+       },
+       "params_short": "Nikola · 0.3 · denoised",
+       "cost": {
+        "text": "≈163 credits",
+        "usd": null,
+        "note": "ElevenLabs Starter plan. One 418-character eleven_v4 request reported character-cost 163."
+       },
+       "gen_s": {
+        "wall_range": "6.6–8.1"
+       },
+       "out": {
+        "dur": 30.72,
+        "res": null,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "\"Savršeno\": adopted as the house chain",
+        "who": "owner"
+       },
+       "note": "Pause noise floor −60.3 dB raw → −71.5 dB after denoise + loudnorm. Audio is the finished preview mix (loudness-normalised).",
+       "result": {
+        "type": "audio",
+        "src": "media/tts/24.mp3",
+        "dur": 30.72
+       },
+       "refs": [],
+       "prompt": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus, nula šest tri, sedam šest tri, osam tri tri tri.",
+       "prompt_label": "Script (418 characters)"
+      }
+     ]
+    }
+   ],
+   "slug": "serbian-tts"
+  },
+  {
+   "title": "Live Serbian TTS latency",
+   "subtitle": "How fast eleven_v4_turbo starts speaking a 100-word Serbian text when streamed, measured from a laptop in Belgrade.",
+   "date": "2026-12-07",
+   "kind": "numbers",
+   "summary": [
+    [
+     "Median first audio",
+     "≈356 ms"
+    ],
+    [
+     "Real-time factor",
+     "≈0.09"
+    ],
+    [
+     "Runs",
+     "3 + 1 played live"
+    ],
+    [
+     "Live choice",
+     "eleven_v4_turbo"
+    ]
+   ],
+   "intro": "This test has no media files: it measured timing only. Each run streamed the same ≈690-character text as raw PCM, timing response headers, the first byte, and the first chunk that is not silence. Ping to the API averaged 12.2 ms.",
+   "sections": [
+    {
+     "title": "Streaming runs (silent, no playback)",
+     "rows": [
+      {
+       "id": "R1",
+       "model": "ElevenLabs eleven_v4_turbo",
+       "endpoint": "elevenlabs: /stream (pcm_48000)",
+       "params": {
+        "voice": "Ivan",
+        "language_code": "sr",
+        "stability": 0.3,
+        "output_format": "pcm_48000",
+        "text": "≈690 characters / 100 words",
+        "client": "Python http.client, new TLS connection per request",
+        "headers_ms": 332,
+        "first_byte_ms": 337,
+        "first_audible_chunk_ms": 339,
+        "rtf": 0.087
+       },
+       "params_short": "first audio 339 ms · RTF 0.087",
+       "cost": {
+        "text": "127 credits"
+       },
+       "gen_s": {
+        "wall": 4.18
+       },
+       "out": {
+        "dur": 47.8,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Live preference",
+        "who": "owner"
+       },
+       "note": "Time to first audible chunk 339 ms; whole 47 s file streamed in 4.18 s.",
+       "result": null,
+       "refs": []
+      },
+      {
+       "id": "R2",
+       "model": "ElevenLabs eleven_v4_turbo",
+       "endpoint": "elevenlabs: /stream (pcm_48000)",
+       "params": {
+        "voice": "Ivan",
+        "language_code": "sr",
+        "stability": 0.3,
+        "output_format": "pcm_48000",
+        "text": "≈690 characters / 100 words",
+        "client": "Python http.client, new TLS connection per request",
+        "headers_ms": 346,
+        "first_byte_ms": 356,
+        "first_audible_chunk_ms": 359,
+        "rtf": 0.09
+       },
+       "params_short": "first audio 359 ms · RTF 0.09",
+       "cost": {
+        "text": "127 credits"
+       },
+       "gen_s": {
+        "wall": 4.31
+       },
+       "out": {
+        "dur": 47.7,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Live preference",
+        "who": "owner"
+       },
+       "note": "Time to first audible chunk 359 ms; whole 47 s file streamed in 4.31 s.",
+       "result": null,
+       "refs": []
+      },
+      {
+       "id": "R3",
+       "model": "ElevenLabs eleven_v4_turbo",
+       "endpoint": "elevenlabs: /stream (pcm_48000)",
+       "params": {
+        "voice": "Ivan",
+        "language_code": "sr",
+        "stability": 0.3,
+        "output_format": "pcm_48000",
+        "text": "≈690 characters / 100 words",
+        "client": "Python http.client, new TLS connection per request",
+        "headers_ms": 376,
+        "first_byte_ms": 396,
+        "first_audible_chunk_ms": 397,
+        "rtf": 0.085
+       },
+       "params_short": "first audio 397 ms · RTF 0.085",
+       "cost": {
+        "text": "127 credits"
+       },
+       "gen_s": {
+        "wall": 4.01
+       },
+       "out": {
+        "dur": 47.1,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Live preference",
+        "who": "owner"
+       },
+       "note": "Time to first audible chunk 397 ms; whole 47 s file streamed in 4.01 s.",
+       "result": null,
+       "refs": []
+      },
+      {
+       "id": "F",
+       "model": "ElevenLabs eleven_flash_v2_5",
+       "endpoint": "elevenlabs: /stream",
+       "params": {
+        "voice": "Ivan",
+        "language_code": "hr (flash has no Serbian)"
+       },
+       "params_short": "Croatian, played live",
+       "cost": {
+        "text": "n/m"
+       },
+       "gen_s": {},
+       "out": {},
+       "verdict": {
+        "kind": "bad",
+        "text": "\"Sounded like shit\": stopped mid-play",
+        "who": "owner"
+       },
+       "note": "Stopping playback killed the script, so neither the timing nor the audio was saved.",
+       "result": null,
+       "refs": []
+      }
+     ]
+    }
+   ],
+   "slug": "live-tts-latency"
+  },
+  {
+   "title": "Talking head: one actor, one Serbian script, five pipelines",
+   "subtitle": "A 25-second Serbian presenter shot made five ways: a model that invents its own voice vs three models driven by our ElevenLabs voice.",
+   "date": "2026-12-07",
+   "kind": "video",
+   "summary": [
+    [
+     "Outputs",
+     "5"
+    ],
+    [
+     "Spend",
+     "$8.05"
+    ],
+    [
+     "Cheapest full 25 s",
+     "$0.20 (V5)"
+    ],
+    [
+     "Winner",
+     "P-Video, 2 clips"
+    ]
+   ],
+   "intro": "Every row starts from the same generated actor photo. V1 gets the Serbian text in its prompt and must speak itself; V2–V5 receive the same 25.24 s ElevenLabs voice file and only have to move the mouth. <b>Cost</b> is what RunPod billed; <b>Gen</b> is model execution time (queue excluded). Tick two or more rows and press <b>Compare</b> to play them side by side.",
+   "sections": [
+    {
+     "title": "Pipelines",
+     "rows": [
+      {
+       "id": "V1",
+       "model": "Seedance 2.5 I2V (native audio)",
+       "endpoint": "runpod: seedance 2.5 i2v",
+       "params": {
+        "image": "(earlier output, sent by URL)",
+        "duration": 25,
+        "resolution": "480p",
+        "aspect_ratio": "9:16",
+        "generate_audio": true,
+        "seed": 4242
+       },
+       "params_short": "480p · 25 s · own voice",
+       "cost": {
+        "usd": 4.5
+       },
+       "gen_s": {
+        "exec": 268.6,
+        "wall": 283.3
+       },
+       "out": {
+        "type": "video",
+        "src": "media/talking/V1.mp4",
+        "poster": "media/talking/V1.jpg",
+        "dur": 25.06,
+        "audio": true,
+        "res": "484×846",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Serbian voice completely broken",
+        "who": "owner"
+       },
+       "note": "The model makes picture and voice from the prompt. Face, motion and lip sync are fine, but the Serbian sounds Czech or Polish (Whisper: \"Provira stadanja… kapasit…\").",
+       "result": {
+        "type": "video",
+        "src": "media/talking/V1.mp4",
+        "poster": "media/talking/V1.jpg",
+        "dur": 25.06,
+        "audio": true,
+        "res": "484×846",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/talking/actor.jpg",
+         "poster": "media/talking/actor.jpg",
+         "res": "768×1344",
+         "label": "Start image",
+         "caption": "RunPod P-Image (text-to-image), seed 4242, $0.005",
+         "prompt": "Vertical medium close-up portrait photo, realistic, natural soft daylight. Head and shoulders of a friendly Serbian male car technician, mid-30s, short dark hair, light stubble, clean dark-navy work polo shirt with no logos. His face fills the upper third of the frame, eyes looking straight into the camera lens, relaxed confident expression, lips gently closed. Background: a bright modern electric-vehicle service workshop, softly blurred, a white electric car with an open charging flap and a diagnostic laptop visible behind his shoulder. 85mm lens, shallow depth of field, clean commercial advertising look. No text, no logos, no watermarks."
+        }
+       ],
+       "prompt": "Vertical 9:16 advertising video, realistic live-action, one continuous shot. The man from the start image, a friendly car technician in a navy polo shirt, stands in a bright electric-vehicle service workshop and speaks directly to the camera in Serbian, in a warm, confident, clear male voice at a natural conversational pace, like a trusted mechanic explaining something to a customer.\n\nHe says, in Serbian: \"Vozite električni auto? Znate li koliko je zdrava vaša baterija? Kilometraža i godište ne govore koliko je baterija istrošena. Provera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu. Za vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna. Zakažite besplatnu proveru baterije. E Ve Servis Maksus.\"\n\nPerformance: accurate lip sync to every word, natural blinking, small nods and an open-hand gesture on \"besplatna\", a friendly smile on the last line. Camera: locked-off medium close-up at eye level with a very slow, subtle push-in over the whole shot. Lighting: soft daylight from large workshop windows, clean and bright. Background: the white electric car with its charging flap open stays softly out of focus. Audio: only his voice plus a quiet, low workshop room tone; no music.\n",
+       "script": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus."
+      },
+      {
+       "id": "V2",
+       "model": "InfiniteTalk",
+       "endpoint": "runpod: infinitetalk",
+       "params": {
+        "image": "(earlier output, sent by URL)",
+        "audio": "(local file, sent inline)",
+        "size": "720p",
+        "enable_safety_checker": true
+       },
+       "params_short": "720p asked · our voice",
+       "cost": {
+        "usd": 0.25
+       },
+       "gen_s": {
+        "exec": 259.5,
+        "wall": 263.3
+       },
+       "out": {
+        "type": "video",
+        "src": "media/talking/V2.mp4",
+        "poster": "media/talking/V2.jpg",
+        "dur": 25.24,
+        "audio": true,
+        "res": "464×832",
+        "fps": 25.0
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Video OK, lip sync fine",
+        "who": "owner"
+       },
+       "note": "Identity stable over 25 s, natural head motion. Asked for 720p, delivered 464×832.",
+       "result": {
+        "type": "video",
+        "src": "media/talking/V2.mp4",
+        "poster": "media/talking/V2.jpg",
+        "dur": 25.24,
+        "audio": true,
+        "res": "464×832",
+        "fps": 25.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/talking/actor.jpg",
+         "poster": "media/talking/actor.jpg",
+         "res": "768×1344",
+         "label": "Start image",
+         "caption": "RunPod P-Image (text-to-image), seed 4242, $0.005",
+         "prompt": "Vertical medium close-up portrait photo, realistic, natural soft daylight. Head and shoulders of a friendly Serbian male car technician, mid-30s, short dark hair, light stubble, clean dark-navy work polo shirt with no logos. His face fills the upper third of the frame, eyes looking straight into the camera lens, relaxed confident expression, lips gently closed. Background: a bright modern electric-vehicle service workshop, softly blurred, a white electric car with an open charging flap and a diagnostic laptop visible behind his shoulder. 85mm lens, shallow depth of field, clean commercial advertising look. No text, no logos, no watermarks."
+        },
+        {
+         "type": "audio",
+         "src": "media/talking/voice-ivan.mp3",
+         "dur": 25.24,
+         "label": "Input voice",
+         "caption": "ElevenLabs eleven_v4 · Ivan · stability 0.3 · denoised · 25.24 s"
+        }
+       ],
+       "prompt": "A friendly male car technician in a navy polo shirt talks directly to the camera in a bright electric-vehicle service workshop, explaining a free battery check to a customer. Natural, confident delivery with clear lip movements, relaxed head motion, occasional nods and small hand gestures, a warm smile at the end. Static medium close-up camera, soft daylight, blurred white electric car in the background. Realistic, commercial video quality.\n",
+       "script": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus."
+      },
+      {
+       "id": "V3",
+       "model": "P-Video (Pruna), 1 clip",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(earlier output, sent by URL)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "720p · our voice · 1 clip",
+       "cost": {
+        "usd": 0.1
+       },
+       "gen_s": {
+        "exec": 34.0,
+        "wall": 51.0
+       },
+       "out": {
+        "type": "video",
+        "src": "media/talking/V3.mp4",
+        "poster": "media/talking/V3.jpg",
+        "dur": 20.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Cut at 20 s: last sentence lost",
+        "who": "machine"
+       },
+       "note": "Sharpest output, natural gestures. P-Video stops audio-driven video at 20 s, so a 25 s voice must be split (see V5).",
+       "result": {
+        "type": "video",
+        "src": "media/talking/V3.mp4",
+        "poster": "media/talking/V3.jpg",
+        "dur": 20.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/talking/actor.jpg",
+         "poster": "media/talking/actor.jpg",
+         "res": "768×1344",
+         "label": "Start image",
+         "caption": "RunPod P-Image (text-to-image), seed 4242, $0.005",
+         "prompt": "Vertical medium close-up portrait photo, realistic, natural soft daylight. Head and shoulders of a friendly Serbian male car technician, mid-30s, short dark hair, light stubble, clean dark-navy work polo shirt with no logos. His face fills the upper third of the frame, eyes looking straight into the camera lens, relaxed confident expression, lips gently closed. Background: a bright modern electric-vehicle service workshop, softly blurred, a white electric car with an open charging flap and a diagnostic laptop visible behind his shoulder. 85mm lens, shallow depth of field, clean commercial advertising look. No text, no logos, no watermarks."
+        },
+        {
+         "type": "audio",
+         "src": "media/talking/voice-ivan.mp3",
+         "dur": 25.24,
+         "label": "Input voice",
+         "caption": "ElevenLabs eleven_v4 · Ivan · stability 0.3 · denoised · 25.24 s"
+        }
+       ],
+       "prompt": "A friendly male car technician in a navy polo shirt speaks directly to the camera in a bright electric-vehicle service workshop, explaining a free battery check. Accurate lip sync to the voice, natural blinking, relaxed head motion, small nods and an open-hand gesture, warm smile at the end. Static medium close-up, eye level, soft daylight, white electric car softly blurred behind him. Realistic commercial footage.\n",
+       "script": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus."
+      },
+      {
+       "id": "V4",
+       "model": "Wan 2.6 I2V, 2 clips",
+       "endpoint": "runpod: wan-2-6-i2v",
+       "params": {
+        "image": "(earlier output, sent by URL)",
+        "audio": "(local file, sent inline)",
+        "negative_prompt": "text, subtitles, logos, watermark, distorted face, extra fingers, blurry",
+        "duration": 15,
+        "shot_type": "single",
+        "seed": 4242,
+        "enable_prompt_expansion": false,
+        "enable_safety_checker": true,
+        "resolution": "720p",
+        "clips": "0–14.37 s + 14.37–25.24 s; clip 2 starts from clip 1's last frame"
+       },
+       "params_short": "720p · 2 × 15 s · joined",
+       "cost": {
+        "usd": 3.0
+       },
+       "gen_s": {
+        "exec": 308.5,
+        "wall": 324.0,
+        "parts": [
+         141.6,
+         166.9
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/talking/V4.mp4",
+        "poster": "media/talking/V4.jpg",
+        "dur": 25.24,
+        "audio": true,
+        "res": "726×1270",
+        "fps": 30.0
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Smooth join; face drifts older",
+        "who": "machine"
+       },
+       "note": "Two 15 s clips trimmed to the speech and joined, with the original voice laid back on top. The most expensive way to get 25 s.",
+       "result": {
+        "type": "video",
+        "src": "media/talking/V4.mp4",
+        "poster": "media/talking/V4.jpg",
+        "dur": 25.24,
+        "audio": true,
+        "res": "726×1270",
+        "fps": 30.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/talking/actor.jpg",
+         "poster": "media/talking/actor.jpg",
+         "res": "768×1344",
+         "label": "Start image",
+         "caption": "RunPod P-Image (text-to-image), seed 4242, $0.005",
+         "prompt": "Vertical medium close-up portrait photo, realistic, natural soft daylight. Head and shoulders of a friendly Serbian male car technician, mid-30s, short dark hair, light stubble, clean dark-navy work polo shirt with no logos. His face fills the upper third of the frame, eyes looking straight into the camera lens, relaxed confident expression, lips gently closed. Background: a bright modern electric-vehicle service workshop, softly blurred, a white electric car with an open charging flap and a diagnostic laptop visible behind his shoulder. 85mm lens, shallow depth of field, clean commercial advertising look. No text, no logos, no watermarks."
+        },
+        {
+         "type": "audio",
+         "src": "media/talking/voice-ivan.mp3",
+         "dur": 25.24,
+         "label": "Input voice",
+         "caption": "ElevenLabs eleven_v4 · Ivan · stability 0.3 · denoised · 25.24 s"
+        }
+       ],
+       "prompt": "A friendly male car technician in a navy polo shirt talks directly to the camera in a bright electric-vehicle service workshop, lips moving in sync with his speech. Natural blinking, relaxed head movement, small nods and a light open-hand gesture, calm confident expression. Static medium close-up camera at eye level, soft daylight, white electric car softly blurred in the background. Realistic, clean commercial look.\n",
+       "script": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus."
+      },
+      {
+       "id": "V5",
+       "model": "P-Video (Pruna), 2 clips",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(earlier output, sent by URL)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true,
+        "clips": "0–14.37 s + 14.37–25.24 s; clip 2 starts from clip 1's last frame"
+       },
+       "params_short": "720p · 2 clips · joined",
+       "cost": {
+        "usd": 0.2
+       },
+       "gen_s": {
+        "exec": 46.5,
+        "wall": 61.4,
+        "parts": [
+         26.1,
+         20.4
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/talking/V5.mp4",
+        "poster": "media/talking/V5.jpg",
+        "dur": 25.24,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "\"Flawless\": house pipeline",
+        "who": "owner"
+       },
+       "note": "Same split as V4. The model's audio onset matches our WAV exactly, so trimming and re-laying the voice is safe. Full 25 s, sharpest result, lowest price.",
+       "result": {
+        "type": "video",
+        "src": "media/talking/V5.mp4",
+        "poster": "media/talking/V5.jpg",
+        "dur": 25.24,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/talking/actor.jpg",
+         "poster": "media/talking/actor.jpg",
+         "res": "768×1344",
+         "label": "Start image",
+         "caption": "RunPod P-Image (text-to-image), seed 4242, $0.005",
+         "prompt": "Vertical medium close-up portrait photo, realistic, natural soft daylight. Head and shoulders of a friendly Serbian male car technician, mid-30s, short dark hair, light stubble, clean dark-navy work polo shirt with no logos. His face fills the upper third of the frame, eyes looking straight into the camera lens, relaxed confident expression, lips gently closed. Background: a bright modern electric-vehicle service workshop, softly blurred, a white electric car with an open charging flap and a diagnostic laptop visible behind his shoulder. 85mm lens, shallow depth of field, clean commercial advertising look. No text, no logos, no watermarks."
+        },
+        {
+         "type": "audio",
+         "src": "media/talking/voice-ivan.mp3",
+         "dur": 25.24,
+         "label": "Input voice",
+         "caption": "ElevenLabs eleven_v4 · Ivan · stability 0.3 · denoised · 25.24 s"
+        }
+       ],
+       "prompt": "A friendly male car technician in a navy polo shirt speaks directly to the camera in a bright electric-vehicle service workshop, explaining a free battery check. Accurate lip sync to the voice, natural blinking, relaxed head motion, small nods and an open-hand gesture, warm smile at the end. Static medium close-up, eye level, soft daylight, white electric car softly blurred behind him. Realistic commercial footage.\n",
+       "script": "Vozite električni auto? Znate li koliko je zdrava vaša baterija?\n\nKilometraža i godište ne govore koliko je baterija istrošena.\n\nProvera stanja baterije pokazuje koliki je kapacitet ostao u odnosu na novu.\n\nZa vlasnike električnih automobila, posebno starijih i polovnih, provera je kod nas besplatna.\n\nZakažite besplatnu proveru baterije. E Ve Servis Maksus."
+      }
+     ]
+    }
+   ],
+   "slug": "talking-head"
+  },
+  {
+   "title": "Scene tests on P-Video: action and two-person dialogue",
+   "subtitle": "Can the cheap talking-head model also handle a technician working on a car, and a short conversation between two people?",
+   "date": "2026-12-07",
+   "kind": "video",
+   "summary": [
+    [
+     "Outputs",
+     "7"
+    ],
+    [
+     "Spend",
+     "$2.20 RunPod (incl. 1 discarded image)"
+    ],
+    [
+     "Model",
+     "P-Video 720p"
+    ],
+    [
+     "Good",
+     "A1 · A2 · B1s · B1l"
+    ]
+   ],
+   "intro": "Pipeline for every row: ElevenLabs eleven_v4 voices (Ivan 0.3, Mina 0.7) → a start image edited from the V-series actor with Nano Banana 2 → P-Video 720p, seed 4242 → trim each clip to its speech, join, lay the original voice back on top. Rows ending in <b>v2</b> are the fixes made after the owner's review. Click a row to expand its start images, voice files and script.",
+   "sections": [
+    {
+     "title": "Scenes",
+     "rows": [
+      {
+       "id": "A1",
+       "model": "P-Video · inspection, short",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "1 clip · 13 s",
+       "cost": {
+        "usd": 0.1875,
+        "note": "P-Video 1 × $0.10 + start images $0.0875"
+       },
+       "gen_s": {
+        "exec": 27.9,
+        "wall": 62.2,
+        "parts": [
+         27.9
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/A1.mp4",
+        "poster": "media/scenes/A1.jpg",
+        "dur": 13.16,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Good",
+        "who": "owner"
+       },
+       "note": "Technician talks while working on the car.",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/A1.mp4",
+        "poster": "media/scenes/A1.jpg",
+        "dur": 13.16,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-inspect.jpg",
+         "poster": "media/scenes/img-inspect.jpg",
+         "res": "768×1376",
+         "label": "inspect",
+         "caption": "Nano Banana 2 edit with the V-series actor as reference, $0.0875",
+         "prompt": "Keep this exact same man (same face, hair, stubble, navy polo shirt) in the same bright electric-vehicle service workshop. New pose: he crouches beside the front of the white electric car, a diagnostic cable plugged into the car's open charging port, holding a rugged diagnostic tablet in both hands at chest height. He looks up toward the camera with a friendly, focused expression, mouth closed. Vertical 9:16 medium shot, camera at his eye level, his face large and clearly visible in the upper third, tablet and cable visible in the lower half. Realistic photo, soft daylight. No text, no logos on the screen or clothes."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-a-short.mp3",
+         "dur": 13.16,
+         "label": "Input voice",
+         "caption": "Ivan 0.3 · 12.96 s"
+        }
+       ],
+       "prompt": "The technician, crouched beside the white electric car, talks to the camera while he works: he glances down at the diagnostic tablet, taps the screen, checks the cable plugged into the charging port, then looks back up at the camera to explain. Near the end he turns the tablet screen toward the camera and gives a warm smile. Accurate lip sync to his voice, natural blinking, realistic hand movements. Static camera at eye level, soft daylight, bright EV workshop. Realistic commercial footage.",
+       "script": "Ovo je provera baterije. Povezujem dijagnostiku na auto, i za par minuta vidimo stanje svake ćelije. Evo: kapacitet devedeset jedan posto. Baterija je u odličnom stanju."
+      },
+      {
+       "id": "A2",
+       "model": "P-Video · inspection, 34 s",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "2 clips · 34 s",
+       "cost": {
+        "usd": 0.2,
+        "note": "P-Video 2 × $0.10"
+       },
+       "gen_s": {
+        "exec": 69.3,
+        "wall": 102.9,
+        "parts": [
+         34.4,
+         34.9
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/A2.mp4",
+        "poster": "media/scenes/A2.jpg",
+        "dur": 34.36,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Good; tablet screen generic",
+        "who": "owner"
+       },
+       "note": "Real action: plugs in the cable, uses the tablet, turns the screen to camera. The screen shows a generic graphic, not what he describes.",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/A2.mp4",
+        "poster": "media/scenes/A2.jpg",
+        "dur": 34.36,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-inspect.jpg",
+         "poster": "media/scenes/img-inspect.jpg",
+         "res": "768×1376",
+         "label": "inspect",
+         "caption": "Nano Banana 2 edit with the V-series actor as reference, $0.0875",
+         "prompt": "Keep this exact same man (same face, hair, stubble, navy polo shirt) in the same bright electric-vehicle service workshop. New pose: he crouches beside the front of the white electric car, a diagnostic cable plugged into the car's open charging port, holding a rugged diagnostic tablet in both hands at chest height. He looks up toward the camera with a friendly, focused expression, mouth closed. Vertical 9:16 medium shot, camera at his eye level, his face large and clearly visible in the upper third, tablet and cable visible in the lower half. Realistic photo, soft daylight. No text, no logos on the screen or clothes."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-a-long.mp3",
+         "dur": 34.36,
+         "label": "Input voice",
+         "caption": "Ivan 0.3 · 34.16 s, split at 15.80 s"
+        }
+       ],
+       "prompt": "The technician, crouched beside the white electric car, talks to the camera while he works: he glances down at the diagnostic tablet, taps the screen, checks the cable plugged into the charging port, then looks back up at the camera to explain. Near the end he turns the tablet screen toward the camera and gives a warm smile. Accurate lip sync to his voice, natural blinking, realistic hand movements. Static camera at eye level, soft daylight, bright EV workshop. Realistic commercial footage.\n\n— part 2 —\nContinue the same shot: the technician looks at the results on the diagnostic tablet, nods, then turns the tablet screen toward the camera and explains the result, finishing with a confident, friendly smile. Accurate lip sync to his voice, natural blinking, realistic hand movements. Static camera at eye level, soft daylight. Realistic commercial footage.",
+       "script": "Ovo je provera baterije električnog automobila. Prvo povezujem dijagnostiku na auto. Uređaj čita podatke iz sistema baterije: napon, temperaturu i stanje svake ćelije. Za par minuta imamo kompletnu sliku.\n\nEvo rezultata. Kapacitet je devedeset jedan posto u odnosu na novu bateriju, a ćelije su ujednačene. To znači da je baterija u odličnom stanju. Ako kupujete polovan električni auto, ovo je provera koju treba uraditi pre kupovine. Kod nas je besplatna."
+      },
+      {
+       "id": "A2v2",
+       "model": "P-Video · inspection, tablet fixed",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true,
+        "part_1": "reused from A2"
+       },
+       "params_short": "part 2 redone · 34 s",
+       "cost": {
+        "usd": 0.275,
+        "note": "P-Video 1 × $0.10 + start images $0.1750"
+       },
+       "gen_s": {
+        "exec": 49.2,
+        "wall": 71.8,
+        "parts": [
+         49.2
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/A2v2.mp4",
+        "poster": "media/scenes/A2v2.jpg",
+        "dur": 34.36,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "Fix round: frame check only",
+        "who": "machine"
+       },
+       "note": "Part 1 reused from A2. Part 2 starts from an image that already shows the results screen (91 %, \"Odlično\"), so the screen stays stable. Tiny UI text has typos.",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/A2v2.mp4",
+        "poster": "media/scenes/A2v2.jpg",
+        "dur": 34.36,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-tablet_screen2.jpg",
+         "poster": "media/scenes/img-tablet_screen2.jpg",
+         "res": "768×1376",
+         "label": "tablet_screen2",
+         "caption": "Nano Banana 2 edit, $0.0875: ONE tablet with the result screen already in the image",
+         "prompt": "Use image 1 as the scene: the same man crouching beside the same white electric car, cable in the charging port. Edit only his hands and the tablet: he holds exactly ONE tablet (the same rugged tablet) in both hands at chest height, with its screen turned toward the camera, showing exactly the screen from image 2 (91%, Stanje baterije, green cell bars, Odlično). There is only one tablet and no floating panels or extra screens anywhere. He looks into the camera with a confident smile, mouth closed. Keep his face, clothes, pose, background and lighting the same. Vertical 9:16 realistic photo."
+        },
+        {
+         "type": "image",
+         "src": "media/scenes/img-insert_tablet.jpg",
+         "poster": "media/scenes/img-insert_tablet.jpg",
+         "res": "768×1376",
+         "label": "insert_tablet",
+         "caption": "Nano Banana 2 edit, $0.0875: used as the screen reference",
+         "prompt": "Close-up insert shot, vertical 9:16: the technician's hands (navy polo sleeves, same man) holding the rugged diagnostic tablet in the same bright EV workshop, a diagnostic cable leading from the tablet to the open charging port of the white electric car in the softly blurred background. The screen faces the camera and shows a clean battery-diagnostics app in Serbian: a header 'Izveštaj o bateriji', a large '91%' with 'Stanje baterije', a grid of 12 evenly-high green cell bars labeled 'Ćelije', and a green check 'Odlično'. Screen sharp, readable, no glare. Realistic photo, shallow depth of field."
+        },
+        {
+         "type": "image",
+         "src": "media/scenes/img-inspect.jpg",
+         "poster": "media/scenes/img-inspect.jpg",
+         "res": "768×1376",
+         "label": "inspect",
+         "caption": "Nano Banana 2 edit with the V-series actor as reference, $0.0875",
+         "prompt": "Keep this exact same man (same face, hair, stubble, navy polo shirt) in the same bright electric-vehicle service workshop. New pose: he crouches beside the front of the white electric car, a diagnostic cable plugged into the car's open charging port, holding a rugged diagnostic tablet in both hands at chest height. He looks up toward the camera with a friendly, focused expression, mouth closed. Vertical 9:16 medium shot, camera at his eye level, his face large and clearly visible in the upper third, tablet and cable visible in the lower half. Realistic photo, soft daylight. No text, no logos on the screen or clothes."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-a-long.mp3",
+         "dur": 34.36,
+         "label": "Input voice",
+         "caption": "Ivan 0.3 · 34.16 s, split at 15.80 s"
+        }
+       ],
+       "prompt": "Single continuous shot, no camera cuts. The technician crouches beside the white electric car and holds the diagnostic tablet steady with its screen facing the camera the whole time; the screen content stays exactly the same (91%, Stanje baterije, green cell bars, Odlično). He explains the result to the camera with accurate lip sync, natural blinking, small nods, and a confident friendly smile at the end. Static camera, eye level, soft daylight. Realistic commercial footage.",
+       "script": "Ovo je provera baterije električnog automobila. Prvo povezujem dijagnostiku na auto. Uređaj čita podatke iz sistema baterije: napon, temperaturu i stanje svake ćelije. Za par minuta imamo kompletnu sliku.\n\nEvo rezultata. Kapacitet je devedeset jedan posto u odnosu na novu bateriju, a ćelije su ujednačene. To znači da je baterija u odličnom stanju. Ako kupujete polovan električni auto, ovo je provera koju treba uraditi pre kupovine. Kod nas je besplatna."
+      },
+      {
+       "id": "B1s",
+       "model": "P-Video · two people, both in shot, short",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "1 clip · 16 s · 2 voices",
+       "cost": {
+        "usd": 0.1875,
+        "note": "P-Video 1 × $0.10 + start images $0.0875"
+       },
+       "gen_s": {
+        "exec": 42.1,
+        "wall": 72.3,
+        "parts": [
+         42.1
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/B1s.mp4",
+        "poster": "media/scenes/B1s.jpg",
+        "dur": 16.44,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Good",
+        "who": "owner"
+       },
+       "note": "Tests whether the right mouth moves when both voices share one audio track.",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/B1s.mp4",
+        "poster": "media/scenes/B1s.jpg",
+        "dur": 16.44,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-twoshot.jpg",
+         "poster": "media/scenes/img-twoshot.jpg",
+         "res": "768×1376",
+         "label": "twoshot",
+         "caption": "Nano Banana 2 edit, $0.0875",
+         "prompt": "Keep this exact same man (same face, hair, stubble, navy polo shirt). Place him in the same bright electric-vehicle service workshop next to the white electric car, talking with a female customer: a Serbian woman in her early 30s, shoulder-length brown hair, light beige trench coat over a dark sweater, holding car keys. They stand facing each other at a three-quarter angle toward the camera, about one meter apart, both faces fully visible and evenly lit, both mouths closed, friendly expressions. Vertical 9:16 medium two-shot from the waist up, camera at eye level. Realistic photo, soft daylight. No text, no logos."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-b-short.mp3",
+         "dur": 16.44,
+         "label": "Input voice",
+         "caption": "Mina 0.7 + Ivan 0.3, lines joined with 0.25 s gaps · 16.44 s"
+        }
+       ],
+       "prompt": "A female customer in a beige trench coat and a male technician in a navy polo talk next to a white electric car in a bright workshop. The woman speaks first and asks a question while the man listens and nods; then the man answers while she listens; then she reacts briefly with pleased surprise; then he answers again with a smile. Only the person who is speaking moves their lips; the listener keeps their mouth closed and reacts with small nods. Natural eye contact between them. Static camera, eye level, soft daylight. Realistic commercial footage.",
+       "script": "1|mina|Kupila sam polovan električni auto. Kako da znam da baterija nije istrošena?\n2|ivan|Uradimo proveru. Traje petnaest minuta, i besplatna je.\n3|mina|Stvarno besplatna?\n4|ivan|Stvarno. Dobijete izveštaj sa tačnim kapacitetom."
+      },
+      {
+       "id": "B1l",
+       "model": "P-Video · two people, both in shot, 33 s",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "2 clips · 33 s · 2 voices",
+       "cost": {
+        "usd": 0.2,
+        "note": "P-Video 2 × $0.10"
+       },
+       "gen_s": {
+        "exec": 62.8,
+        "wall": 82.3,
+        "parts": [
+         29.8,
+         33.0
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/B1l.mp4",
+        "poster": "media/scenes/B1l.jpg",
+        "dur": 32.54,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Good",
+        "who": "owner"
+       },
+       "note": "Both people stay consistent across the join; hand gestures and eye contact.",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/B1l.mp4",
+        "poster": "media/scenes/B1l.jpg",
+        "dur": 32.54,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-twoshot.jpg",
+         "poster": "media/scenes/img-twoshot.jpg",
+         "res": "768×1376",
+         "label": "twoshot",
+         "caption": "Nano Banana 2 edit, $0.0875",
+         "prompt": "Keep this exact same man (same face, hair, stubble, navy polo shirt). Place him in the same bright electric-vehicle service workshop next to the white electric car, talking with a female customer: a Serbian woman in her early 30s, shoulder-length brown hair, light beige trench coat over a dark sweater, holding car keys. They stand facing each other at a three-quarter angle toward the camera, about one meter apart, both faces fully visible and evenly lit, both mouths closed, friendly expressions. Vertical 9:16 medium two-shot from the waist up, camera at eye level. Realistic photo, soft daylight. No text, no logos."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-b-long-p1.mp3",
+         "dur": 17.43,
+         "label": "Input voice",
+         "caption": "Part 1 (lines 1–3)"
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-b-long-p2.mp3",
+         "dur": 15.11,
+         "label": "Input voice",
+         "caption": "Part 2 (lines 4–6)"
+        }
+       ],
+       "prompt": "A female customer in a beige trench coat and a male technician in a navy polo talk next to a white electric car in a bright workshop. The woman speaks first and asks a question while the man listens and nods; then the man answers while she listens; then she asks a short follow-up question. Only the person who is speaking moves their lips; the listener keeps their mouth closed and reacts with small nods. Natural eye contact between them. Static camera, eye level, soft daylight. Realistic commercial footage.\n\n— part 2 —\nContinue the same conversation: the man explains with a small hand gesture while the woman listens and nods; then the woman responds happily; then the man answers briefly with a smile. Only the person who is speaking moves their lips; the listener keeps their mouth closed. Natural eye contact. Static camera, eye level, soft daylight. Realistic commercial footage.",
+       "script": "1|mina|Kupila sam polovan električni auto, star je pet godina. Kako da znam da baterija nije istrošena?\n2|ivan|Najbolje je da uradimo proveru baterije. Traje petnaestak minuta, i kod nas je besplatna.\n3|mina|Stvarno besplatna? A šta tačno proveravate?\n4|ivan|Kapacitet, stanje svake ćelije i istoriju punjenja. Na kraju dobijete izveštaj sa tačnim procentom.\n5|mina|Odlično. Mogu li da dođem već sutra?\n6|ivan|Naravno. Samo zakažite termin, i vidimo se."
+      },
+      {
+       "id": "B2",
+       "model": "P-Video · shot / reverse shot",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "4 clips · one per line",
+       "cost": {
+        "usd": 0.575,
+        "note": "P-Video 4 × $0.10 + start images $0.1750"
+       },
+       "gen_s": {
+        "exec": 71.1,
+        "wall": 125.5,
+        "parts": [
+         16.5,
+         13.3,
+         25.4,
+         15.9
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/B2.mp4",
+        "poster": "media/scenes/B2.jpg",
+        "dur": 16.44,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Unusable: reads as two men talking",
+        "who": "owner"
+       },
+       "note": "P-Video added its own over-the-shoulder cuts inside the man's clips; a male shoulder in frame makes it look like he is talking to another man.",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/B2.mp4",
+        "poster": "media/scenes/B2.jpg",
+        "dur": 16.44,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-woman.jpg",
+         "poster": "media/scenes/img-woman.jpg",
+         "res": "768×1376",
+         "label": "woman",
+         "caption": "Nano Banana 2 edit, $0.0875: man's shoulder still in frame",
+         "prompt": "Close-up of the woman from this image (exact same face, brown shoulder-length hair, beige trench coat, dark sweater) in the same workshop. She is looking slightly to the right of the camera, as if talking to the technician standing just off-frame. Vertical 9:16 medium close-up, head and shoulders, face large in the upper half, mouth closed, natural friendly expression. Softly blurred white electric car and wall chargers behind her. Realistic photo, soft daylight. No text, no logos."
+        },
+        {
+         "type": "image",
+         "src": "media/scenes/img-man.jpg",
+         "poster": "media/scenes/img-man.jpg",
+         "res": "768×1376",
+         "label": "man",
+         "caption": "Nano Banana 2 edit, $0.0875",
+         "prompt": "Close-up of the technician (exact same man as in both images: face, hair, stubble, navy polo shirt) in the same workshop as the first image. He is looking slightly to the left of the camera, as if talking to the woman customer standing just off-frame. Vertical 9:16 medium close-up, head and shoulders, face large in the upper half, mouth closed, calm friendly expression. Softly blurred workshop, tool wall and white electric car behind him. Realistic photo, soft daylight. No text, no logos."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-b-short.mp3",
+         "dur": 16.44,
+         "label": "Input voice",
+         "caption": "Mina 0.7 + Ivan 0.3, lines joined with 0.25 s gaps · 16.44 s"
+        }
+       ],
+       "prompt": "WOMAN lines:\nOver-the-shoulder close-up: the woman in the beige trench coat speaks to the technician standing just off-frame, natural expressive face, accurate lip sync to her voice, natural blinking, small head movements. Static camera, soft daylight, blurred workshop behind her. Realistic commercial footage.\n\nMAN lines:\nClose-up: the technician in the navy polo answers the customer standing just off-frame to the left, calm friendly expression, accurate lip sync to his voice, natural blinking, small nods. Static camera, soft daylight, blurred workshop behind him. Realistic commercial footage.",
+       "script": "1|mina|Kupila sam polovan električni auto. Kako da znam da baterija nije istrošena?\n2|ivan|Uradimo proveru. Traje petnaest minuta, i besplatna je.\n3|mina|Stvarno besplatna?\n4|ivan|Stvarno. Dobijete izveštaj sa tačnim kapacitetom."
+      },
+      {
+       "id": "B2v2",
+       "model": "P-Video · shot / reverse shot, no cuts",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "4 clips · clean close-ups",
+       "cost": {
+        "usd": 0.4875,
+        "note": "P-Video 4 × $0.10 + start images $0.0875"
+       },
+       "gen_s": {
+        "exec": 94.5,
+        "wall": 186.1,
+        "parts": [
+         18.4,
+         25.4,
+         26.2,
+         24.5
+        ]
+       },
+       "out": {
+        "type": "video",
+        "src": "media/scenes/B2v2.mp4",
+        "poster": "media/scenes/B2v2.jpg",
+        "dur": 16.44,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "Fix round: no self-cuts on frame check",
+        "who": "machine"
+       },
+       "note": "Woman re-edited so she is alone; prompt starts \"Single continuous shot, no camera cuts\".",
+       "result": {
+        "type": "video",
+        "src": "media/scenes/B2v2.mp4",
+        "poster": "media/scenes/B2v2.jpg",
+        "dur": 16.44,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/scenes/img-woman_clean.jpg",
+         "poster": "media/scenes/img-woman_clean.jpg",
+         "res": "768×1376",
+         "label": "woman_clean",
+         "caption": "Nano Banana 2 edit, $0.0875: woman alone",
+         "prompt": "Same woman, same face, hair, beige trench coat and dark sweater, same workshop and lighting. Remove the man's shoulder and head from the foreground completely: she is alone in the frame. Vertical 9:16 medium close-up, head and shoulders, face large in the upper half, she looks slightly to the right of the camera as if listening to someone just off-frame, mouth closed, friendly expression. Softly blurred white electric car and wall chargers behind her. Realistic photo. No text, no logos."
+        },
+        {
+         "type": "image",
+         "src": "media/scenes/img-man.jpg",
+         "poster": "media/scenes/img-man.jpg",
+         "res": "768×1376",
+         "label": "man",
+         "caption": "Nano Banana 2 edit, $0.0875",
+         "prompt": "Close-up of the technician (exact same man as in both images: face, hair, stubble, navy polo shirt) in the same workshop as the first image. He is looking slightly to the left of the camera, as if talking to the woman customer standing just off-frame. Vertical 9:16 medium close-up, head and shoulders, face large in the upper half, mouth closed, calm friendly expression. Softly blurred workshop, tool wall and white electric car behind him. Realistic photo, soft daylight. No text, no logos."
+        },
+        {
+         "type": "audio",
+         "src": "media/scenes/vo-b-short.mp3",
+         "dur": 16.44,
+         "label": "Input voice",
+         "caption": "Mina 0.7 + Ivan 0.3, lines joined with 0.25 s gaps · 16.44 s"
+        }
+       ],
+       "prompt": "WOMAN lines:\nSingle continuous shot, no camera cuts, no angle changes, no other person visible. Medium close-up of the woman in the beige trench coat speaking to someone just off-frame to the right: natural expressive face, accurate lip sync to her voice, natural blinking, small head movements. Static camera, soft daylight, blurred workshop behind her. Realistic commercial footage.\n\nMAN lines:\nSingle continuous shot, no camera cuts, no angle changes, no other person visible. Medium close-up of the technician in the navy polo answering someone just off-frame to the left: calm friendly expression, accurate lip sync to his voice, natural blinking, small nods. Static camera, soft daylight, blurred workshop behind him. Realistic commercial footage.",
+       "script": "1|mina|Kupila sam polovan električni auto. Kako da znam da baterija nije istrošena?\n2|ivan|Uradimo proveru. Traje petnaest minuta, i besplatna je.\n3|mina|Stvarno besplatna?\n4|ivan|Stvarno. Dobijete izveštaj sa tačnim kapacitetom."
+      }
+     ]
+    }
+   ],
+   "slug": "scene-tests"
+  },
+  {
+   "title": "Full 26-second ad, end to end",
+   "subtitle": "Every piece of a vertical ad generated by models (voice, music, four shots) and cut together, to see what a finished result costs and where it breaks.",
+   "date": "2026-12-07",
+   "kind": "video",
+   "summary": [
+    [
+     "Length",
+     "26.5 s"
+    ],
+    [
+     "RunPod spend",
+     "$1.49"
+    ],
+    [
+     "Shots",
+     "4 generated + end card"
+    ],
+    [
+     "Voice",
+     "ElevenLabs v4 Ivan"
+    ]
+   ],
+   "intro": "The first row is the finished ad. The rows below it are the raw pieces it was cut from, each with its start image, voice line and prompt. The ad advertises a real Belgrade EV service; its name and phone number appear on purpose.",
+   "sections": [
+    {
+     "title": "Finished ad and its parts",
+     "rows": [
+      {
+       "id": "AD",
+       "model": "Finished ad (all shots below)",
+       "endpoint": "ffmpeg edit + PIL end card",
+       "params": {
+        "length": "26.46 s",
+        "size": "720×1280, 24 fps",
+        "loudness": "−14.4 LUFS integrated",
+        "music": "ducked with sidechaincompress, one loudnorm pass"
+       },
+       "params_short": "26.5 s · 9:16 · −14 LUFS",
+       "cost": {
+        "usd": 1.49,
+        "note": "RunPod: 2 × Veo $0.60 + 2 × P-Video $0.10 + hook image $0.0875. Start images from the scene-test fix round not counted again."
+       },
+       "gen_s": {},
+       "out": {
+        "type": "video",
+        "src": "media/ad/final.mp4",
+        "poster": "media/ad/final.jpg",
+        "dur": 26.46,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "pending",
+        "text": "No final owner verdict",
+        "who": "owner"
+       },
+       "note": "Hook → technician → tablet insert → call to action → end card.",
+       "result": {
+        "type": "video",
+        "src": "media/ad/final.mp4",
+        "poster": "media/ad/final.jpg",
+        "dur": 26.46,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "refs": [],
+       "prompt": "S1 (glas preko kadra vožnje): Domet vašeg električnog auta je sve kraći?\nS2 (tehničar u kadru): Baterija se vremenom troši, a kilometraža ne govori koliko. Zato radimo proveru stanja baterije. Za petnaest minuta znate tačan kapacitet.\nS3 (glas preko krupnog kadra tableta): Dobijete izveštaj sa stanjem svake ćelije.\nS4 (tehničar u kadru, poziv): Provera je besplatna. Zakažite termin u E Ve Servisu Maksus.\n[odjavna kartica: Besplatna provera baterije · EV Servis Maxus · 063 763 8333]",
+       "prompt_label": "Script"
+      },
+      {
+       "id": "H",
+       "model": "Veo 3.1 Fast I2V · 0–4 s hook",
+       "endpoint": "runpod: google-veo3-1-fast-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "aspect_ratio": "9:16",
+        "duration": 4,
+        "resolution": "720p",
+        "generate_audio": true,
+        "negative_prompt": "music, speech, subtitles, text overlays, distorted hands, extra fingers",
+        "seed": 4242
+       },
+       "params_short": "4 s · 720p · ambient audio",
+       "cost": {
+        "usd": 0.6
+       },
+       "gen_s": {
+        "exec": 54.6,
+        "wall": 71.9
+       },
+       "out": {
+        "type": "video",
+        "src": "media/ad/shot-H.mp4",
+        "poster": "media/ad/shot-H.jpg",
+        "dur": 4.01,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Shot in the ad",
+        "who": "machine"
+       },
+       "note": "Cabin ambience at −9 dB + voice line 1",
+       "result": {
+        "type": "video",
+        "src": "media/ad/shot-H.mp4",
+        "poster": "media/ad/shot-H.jpg",
+        "dur": 4.01,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/ad/img-hook_dash.jpg",
+         "poster": "media/ad/img-hook_dash.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Nano Banana 2 edit with the actor as reference"
+        },
+        {
+         "type": "audio",
+         "src": "media/ad/ad-s1.mp3",
+         "dur": 3.32,
+         "label": "Voice line",
+         "caption": "ElevenLabs eleven_v4 · Ivan 0.3"
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic. Audio: quiet electric-car cabin hum and soft city traffic outside. No music, no speech."
+      },
+      {
+       "id": "T",
+       "model": "P-Video · 4–14.6 s technician",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "720p · voice line 2",
+       "cost": {
+        "usd": 0.1
+       },
+       "gen_s": {
+        "exec": 23.2,
+        "wall": 41.3
+       },
+       "out": {
+        "type": "video",
+        "src": "media/ad/shot-T.mp4",
+        "poster": "media/ad/shot-T.jpg",
+        "dur": 11.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Shot in the ad",
+        "who": "machine"
+       },
+       "note": "Raw model output before trimming and mixing.",
+       "result": {
+        "type": "video",
+        "src": "media/ad/shot-T.mp4",
+        "poster": "media/ad/shot-T.jpg",
+        "dur": 11.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/ad/img-talk1_actor.jpg",
+         "poster": "media/ad/img-talk1_actor.jpg",
+         "res": "768×1344",
+         "label": "Start image",
+         "caption": "Nano Banana 2 edit with the actor as reference"
+        },
+        {
+         "type": "audio",
+         "src": "media/ad/ad-s2.mp3",
+         "dur": 10.6,
+         "label": "Voice line",
+         "caption": "ElevenLabs eleven_v4 · Ivan 0.3"
+        }
+       ],
+       "prompt": "Single continuous shot, no camera cuts. The technician in the navy polo stands in the bright EV workshop and speaks directly to the camera like a trusted mechanic: accurate lip sync, natural blinking, small nods, one open-hand gesture, calm confident expression. Static medium close-up at eye level, soft daylight, white electric car softly blurred behind him. Realistic commercial footage."
+      },
+      {
+       "id": "I",
+       "model": "Veo 3.1 Fast I2V · 14.6–18.6 s tablet insert",
+       "endpoint": "runpod: google-veo3-1-fast-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "aspect_ratio": "9:16",
+        "duration": 4,
+        "resolution": "720p",
+        "generate_audio": true,
+        "negative_prompt": "music, speech, subtitles, text overlays, distorted hands, extra fingers",
+        "seed": 4242
+       },
+       "params_short": "4 s · 720p · room tone + beep",
+       "cost": {
+        "usd": 0.6
+       },
+       "gen_s": {
+        "exec": 41.9,
+        "wall": 51.4
+       },
+       "out": {
+        "type": "video",
+        "src": "media/ad/shot-I.mp4",
+        "poster": "media/ad/shot-I.jpg",
+        "dur": 4.01,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Shot in the ad",
+        "who": "machine"
+       },
+       "note": "Voice line 3 over the insert",
+       "result": {
+        "type": "video",
+        "src": "media/ad/shot-I.mp4",
+        "poster": "media/ad/shot-I.jpg",
+        "dur": 4.01,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/ad/img-insert_tablet.jpg",
+         "poster": "media/ad/img-insert_tablet.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Nano Banana 2 edit with the actor as reference"
+        },
+        {
+         "type": "audio",
+         "src": "media/ad/ad-s3.mp3",
+         "dur": 3.24,
+         "label": "Voice line",
+         "caption": "ElevenLabs eleven_v4 · Ivan 0.3"
+        }
+       ],
+       "prompt": "Vertical close-up insert. The technician's finger taps the diagnostic tablet screen once; the green cell bars light up one by one from left to right, and the '91%' result and the words on screen stay sharp and unchanged. Shallow depth of field, very slow push-in, bright EV workshop softly blurred behind. Realistic. Audio: soft workshop room tone and one quiet confirmation beep. No music, no speech."
+      },
+      {
+       "id": "C",
+       "model": "P-Video · 18.6–23.4 s call to action",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "audio": "(local file, sent inline)",
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false,
+        "save_audio": true
+       },
+       "params_short": "720p · voice line 4",
+       "cost": {
+        "usd": 0.1
+       },
+       "gen_s": {
+        "exec": 17.7,
+        "wall": 31.0
+       },
+       "out": {
+        "type": "video",
+        "src": "media/ad/shot-C.mp4",
+        "poster": "media/ad/shot-C.jpg",
+        "dur": 5.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Shot in the ad",
+        "who": "machine"
+       },
+       "note": "Raw model output before trimming and mixing.",
+       "result": {
+        "type": "video",
+        "src": "media/ad/shot-C.mp4",
+        "poster": "media/ad/shot-C.jpg",
+        "dur": 5.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/ad/img-cta_tablet.jpg",
+         "poster": "media/ad/img-cta_tablet.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Nano Banana 2 edit with the actor as reference"
+        },
+        {
+         "type": "audio",
+         "src": "media/ad/ad-s4.mp3",
+         "dur": 4.84,
+         "label": "Voice line",
+         "caption": "ElevenLabs eleven_v4 · Ivan 0.3"
+        }
+       ],
+       "prompt": "Single continuous shot, no camera cuts. The technician crouches beside the white electric car and holds the diagnostic tablet steady with the screen facing the camera; the screen content stays exactly the same. He delivers the offer to the camera with a warm, confident smile, accurate lip sync, natural blinking, a small nod at the end. Static camera, eye level, soft daylight. Realistic commercial footage."
+      },
+      {
+       "id": "E",
+       "model": "End card · 23.4–26.5 s",
+       "endpoint": "PIL over the blurred last frame",
+       "params": {
+        "why": "this ffmpeg build has no drawtext"
+       },
+       "params_short": "text drawn locally",
+       "cost": {
+        "usd": 0
+       },
+       "gen_s": {},
+       "out": {
+        "res": "720×1280"
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Exact text, no model",
+        "who": "machine"
+       },
+       "note": "On-screen text is never left to a video model.",
+       "result": {
+        "type": "image",
+        "src": "media/ad/endcard.jpg",
+        "poster": "media/ad/endcard.jpg",
+        "res": "720×1280"
+       },
+       "refs": []
+      },
+      {
+       "id": "M",
+       "model": "ElevenLabs Music · bed",
+       "endpoint": "elevenlabs: POST /v1/music",
+       "params": {
+        "length": "30 s",
+        "format": "mp3_44100_128"
+       },
+       "params_short": "30 s · no vocals",
+       "cost": {
+        "text": "plan credits",
+        "note": "Not isolated; works on the Starter plan."
+       },
+       "gen_s": {},
+       "out": {
+        "dur": 30.04,
+        "audio": true
+       },
+       "verdict": {
+        "kind": "info",
+        "text": "Used under the voice",
+        "who": "machine"
+       },
+       "note": "Ducked under the voice with sidechaincompress.",
+       "result": {
+        "type": "audio",
+        "src": "media/ad/music.mp3",
+        "dur": 30.04
+       },
+       "refs": [],
+       "prompt": "optimistic corporate electronic, ~100 BPM, no vocals"
+      }
+     ]
+    }
+   ],
+   "slug": "full-ad"
+  },
+  {
+   "title": "B-roll shootout: six image-to-video models, one driving shot",
+   "subtitle": "Same start image, same prompt, six models on RunPod: Veo 3.1 Fast, P-Video, Seedance 1.5 Pro, Hailuo 02, Wan 2.2 and Vidu Q3. Run at 8 s from a better start image, and earlier at ~4 s.",
+   "date": "2026-12-07",
+   "kind": "video",
+   "summary": [
+    [
+     "Videos",
+     "12"
+    ],
+    [
+     "Start images",
+     "6"
+    ],
+    [
+     "Spend",
+     "$5.84 (+ Veo baseline from the ad)"
+    ],
+    [
+     "Cheapest/s",
+     "P-Video $0.02"
+    ]
+   ],
+   "intro": "Each video row shows the price per second of output in the Cost column. <b>Gen</b> is model execution time. Tick rows and press <b>Compare</b> to play them side by side with labels. Verdicts on video rows are first-look notes from frame sheets; the owner has not ranked them yet, so judge for yourself.",
+   "sections": [
+    {
+     "title": "Start-image variants (pick one before generating video)",
+     "rows": [
+      {
+       "id": "A",
+       "model": "Nano Banana 2 edit",
+       "endpoint": "runpod: google-nano-banana-2-edit",
+       "params": {
+        "images": "1 image(s)",
+        "resolution": "1k",
+        "aspect_ratio": "9:16",
+        "output_format": "jpeg"
+       },
+       "params_short": "1K · 9:16 · actor ref",
+       "cost": {
+        "usd": 0.0875
+       },
+       "gen_s": {
+        "exec": 21.4,
+        "wall": 51.4
+       },
+       "out": {
+        "res": "768×1376"
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Has flaws",
+        "who": "owner"
+       },
+       "note": "",
+       "result": {
+        "type": "image",
+        "src": "media/broll/variant-A.jpg",
+        "poster": "media/broll/variant-A.jpg",
+        "res": "768×1376"
+       },
+       "refs": [],
+       "prompt": "Photorealistic photo taken inside a real modern electric compact SUV, shot from the rear seat directly behind and slightly to the right of the driver, looking forward over the driver's RIGHT shoulder. The driver is the man from the reference image (same short dark hair, navy polo shirt), seen from behind: back of his head, right ear, right shoulder and both hands on the steering wheel. Real car interior proportions: the steering wheel, the digital instrument cluster behind it, the windshield, the rear-view mirror and the A-pillars; the roof lining is only a thin dark strip at the very top edge of the frame or not visible at all. The instrument cluster clearly shows an orange battery icon and the range '87 km'. Natural exposure like a real camera: the cabin is darker than the street outside, soft highlights on the wheel and his hands, slight film grain, no CGI look, no fisheye distortion. No brand logos, no other text. Dusk on a wide city boulevard, warm street lights and car tail lights softly blurred through the windshield. 35mm lens at f/2, focus on the instrument cluster and his hands."
+      },
+      {
+       "id": "B",
+       "model": "Nano Banana 2 edit",
+       "endpoint": "runpod: google-nano-banana-2-edit",
+       "params": {
+        "images": "1 image(s)",
+        "resolution": "1k",
+        "aspect_ratio": "9:16",
+        "output_format": "jpeg"
+       },
+       "params_short": "1K · 9:16 · actor ref",
+       "cost": {
+        "usd": 0.0875
+       },
+       "gen_s": {
+        "exec": 24.3,
+        "wall": 51.4
+       },
+       "out": {
+        "res": "768×1376"
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Best: picked",
+        "who": "owner"
+       },
+       "note": "",
+       "result": {
+        "type": "image",
+        "src": "media/broll/variant-B.jpg",
+        "poster": "media/broll/variant-B.jpg",
+        "res": "768×1376"
+       },
+       "refs": [],
+       "prompt": "Photorealistic photo taken inside a real modern electric compact SUV, shot from the rear seat directly behind and slightly to the right of the driver, looking forward over the driver's RIGHT shoulder. The driver is the man from the reference image (same short dark hair, navy polo shirt), seen from behind: back of his head, right ear, right shoulder and both hands on the steering wheel. Real car interior proportions: the steering wheel, the digital instrument cluster behind it, the windshield, the rear-view mirror and the A-pillars; the roof lining is only a thin dark strip at the very top edge of the frame or not visible at all. The instrument cluster clearly shows an orange battery icon and the range '87 km'. Natural exposure like a real camera: the cabin is darker than the street outside, soft highlights on the wheel and his hands, slight film grain, no CGI look, no fisheye distortion. No brand logos, no other text. Tighter framing: his right shoulder fills the left edge of the frame, the instrument cluster and steering wheel are large and sharp in the center, the windshield and evening city lights are a soft bokeh. 50mm lens at f/1.8."
+      },
+      {
+       "id": "C",
+       "model": "Nano Banana 2 edit",
+       "endpoint": "runpod: google-nano-banana-2-edit",
+       "params": {
+        "images": "1 image(s)",
+        "resolution": "1k",
+        "aspect_ratio": "9:16",
+        "output_format": "jpeg"
+       },
+       "params_short": "1K · 9:16 · actor ref",
+       "cost": {
+        "usd": 0.0875
+       },
+       "gen_s": {
+        "exec": 25.1,
+        "wall": 31.0
+       },
+       "out": {
+        "res": "768×1376"
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Has flaws",
+        "who": "owner"
+       },
+       "note": "",
+       "result": {
+        "type": "image",
+        "src": "media/broll/variant-C.jpg",
+        "poster": "media/broll/variant-C.jpg",
+        "res": "768×1376"
+       },
+       "refs": [],
+       "prompt": "Photorealistic photo taken inside a real modern electric compact SUV, shot from the rear seat directly behind and slightly to the right of the driver, looking forward over the driver's RIGHT shoulder. The driver is the man from the reference image (same short dark hair, navy polo shirt), seen from behind: back of his head, right ear, right shoulder and both hands on the steering wheel. Real car interior proportions: the steering wheel, the digital instrument cluster behind it, the windshield, the rear-view mirror and the A-pillars; the roof lining is only a thin dark strip at the very top edge of the frame or not visible at all. The instrument cluster clearly shows an orange battery icon and the range '87 km'. Natural exposure like a real camera: the cabin is darker than the street outside, soft highlights on the wheel and his hands, slight film grain, no CGI look, no fisheye distortion. No brand logos, no other text. The car also has a large central touchscreen on the dashboard to the right of the wheel showing a simple battery screen with '87 km' and an orange battery bar. Early evening, city traffic ahead. 28mm lens, natural perspective."
+      },
+      {
+       "id": "D",
+       "model": "Nano Banana 2 edit",
+       "endpoint": "runpod: google-nano-banana-2-edit",
+       "params": {
+        "images": "1 image(s)",
+        "resolution": "1k",
+        "aspect_ratio": "9:16",
+        "output_format": "jpeg"
+       },
+       "params_short": "1K · 9:16 · actor ref",
+       "cost": {
+        "usd": 0.0875
+       },
+       "gen_s": {
+        "exec": 27.8,
+        "wall": 31.0
+       },
+       "out": {
+        "res": "768×1376"
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Over the LEFT shoulder",
+        "who": "owner"
+       },
+       "note": "",
+       "result": {
+        "type": "image",
+        "src": "media/broll/variant-D.jpg",
+        "poster": "media/broll/variant-D.jpg",
+        "res": "768×1376"
+       },
+       "refs": [],
+       "prompt": "Photorealistic photo taken inside a real modern electric compact SUV, shot from the rear seat directly behind and slightly to the right of the driver, looking forward over the driver's RIGHT shoulder. The driver is the man from the reference image (same short dark hair, navy polo shirt), seen from behind: back of his head, right ear, right shoulder and both hands on the steering wheel. Real car interior proportions: the steering wheel, the digital instrument cluster behind it, the windshield, the rear-view mirror and the A-pillars; the roof lining is only a thin dark strip at the very top edge of the frame or not visible at all. The instrument cluster clearly shows an orange battery icon and the range '87 km'. Natural exposure like a real camera: the cabin is darker than the street outside, soft highlights on the wheel and his hands, slight film grain, no CGI look, no fisheye distortion. No brand logos, no other text. Late afternoon daylight on a tree-lined city boulevard in Belgrade, soft sun through the side window, realistic reflections on the windshield. 35mm lens at f/2.8."
+      },
+      {
+       "id": "E",
+       "model": "Nano Banana 2 edit",
+       "endpoint": "runpod: google-nano-banana-2-edit",
+       "params": {
+        "images": "1 image(s)",
+        "resolution": "1k",
+        "aspect_ratio": "9:16",
+        "output_format": "jpeg"
+       },
+       "params_short": "1K · 9:16 · actor ref",
+       "cost": {
+        "usd": 0.0875
+       },
+       "gen_s": {
+        "exec": 16.7,
+        "wall": 41.1
+       },
+       "out": {
+        "res": "768×1376"
+       },
+       "verdict": {
+        "kind": "bad",
+        "text": "Left shoulder, right-hand drive",
+        "who": "owner"
+       },
+       "note": "",
+       "result": {
+        "type": "image",
+        "src": "media/broll/variant-E.jpg",
+        "poster": "media/broll/variant-E.jpg",
+        "res": "768×1376"
+       },
+       "refs": [],
+       "prompt": "Photorealistic photo taken inside a real modern electric compact SUV, shot from the rear seat directly behind and slightly to the right of the driver, looking forward over the driver's RIGHT shoulder. The driver is the man from the reference image (same short dark hair, navy polo shirt), seen from behind: back of his head, right ear, right shoulder and both hands on the steering wheel. Real car interior proportions: the steering wheel, the digital instrument cluster behind it, the windshield, the rear-view mirror and the A-pillars; the roof lining is only a thin dark strip at the very top edge of the frame or not visible at all. The instrument cluster clearly shows an orange battery icon and the range '87 km'. Natural exposure like a real camera: the cabin is darker than the street outside, soft highlights on the wheel and his hands, slight film grain, no CGI look, no fisheye distortion. No brand logos, no other text. Night after light rain: wet road reflecting traffic lights and street lamps, a few raindrops on the windshield, moody but realistic. 35mm lens at f/1.8."
+      },
+      {
+       "id": "F",
+       "model": "Nano Banana 2 edit",
+       "endpoint": "runpod: google-nano-banana-2-edit",
+       "params": {
+        "images": "1 image(s)",
+        "resolution": "1k",
+        "aspect_ratio": "9:16",
+        "output_format": "jpeg"
+       },
+       "params_short": "1K · 9:16 · actor ref",
+       "cost": {
+        "usd": 0.0875
+       },
+       "gen_s": {
+        "exec": 24.7,
+        "wall": 61.6
+       },
+       "out": {
+        "res": "768×1376"
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Usable (logo is fine)",
+        "who": "owner"
+       },
+       "note": "",
+       "result": {
+        "type": "image",
+        "src": "media/broll/variant-F.jpg",
+        "poster": "media/broll/variant-F.jpg",
+        "res": "768×1376"
+       },
+       "refs": [],
+       "prompt": "Photorealistic photo taken inside a real modern electric compact SUV, shot from the rear seat directly behind and slightly to the right of the driver, looking forward over the driver's RIGHT shoulder. The driver is the man from the reference image (same short dark hair, navy polo shirt), seen from behind: back of his head, right ear, right shoulder and both hands on the steering wheel. Real car interior proportions: the steering wheel, the digital instrument cluster behind it, the windshield, the rear-view mirror and the A-pillars; the roof lining is only a thin dark strip at the very top edge of the frame or not visible at all. The instrument cluster clearly shows an orange battery icon and the range '87 km'. Natural exposure like a real camera: the cabin is darker than the street outside, soft highlights on the wheel and his hands, slight film grain, no CGI look, no fisheye distortion. No brand logos, no other text. Dusk, slightly higher camera position from the middle of the rear seat looking between the two front seats, the driver's right shoulder and head on the left side of the frame, city traffic ahead. 35mm lens at f/2."
+      }
+     ]
+    },
+    {
+     "title": "8-second shots from variant B",
+     "rows": [
+      {
+       "id": "B0",
+       "model": "Veo 3.1 Fast",
+       "endpoint": "runpod: google-veo3-1-fast-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "aspect_ratio": "9:16",
+        "duration": 8,
+        "resolution": "720p",
+        "generate_audio": true,
+        "negative_prompt": "music, speech, distorted hands, extra fingers, warped steering wheel, subtitles, text overlays",
+        "seed": 4242
+       },
+       "params_short": "8 s · audio",
+       "cost": {
+        "usd": 1.2,
+        "per_s": 0.15
+       },
+       "gen_s": {
+        "exec": 60.3,
+        "wall": 71.8
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/8s-B0.mp4",
+        "poster": "media/broll/8s-B0.jpg",
+        "dur": 8.0,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Steady; natural steering",
+        "who": "machine"
+       },
+       "note": "Cluster stays stable. Owner verdict pending.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/8s-B0.mp4",
+        "poster": "media/broll/8s-B0.jpg",
+        "dur": 8.0,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-B.jpg",
+         "poster": "media/broll/start-B.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Variant B (owner's pick)"
+        }
+       ],
+       "prompt": "Realistic footage filmed from the rear seat, looking over the driver's right shoulder. The man drives the electric car smoothly along a city street in light evening traffic. The car keeps a steady speed; the street, cars ahead and city lights move past naturally through the windshield. His hands rest on the steering wheel and make one small, natural steering correction; his head turns slightly toward the road ahead. The instrument cluster stays readable the whole time, showing the orange battery icon and the range '87 km'. Camera held steady by a passenger with only a slight natural sway, no cuts. Natural light, real car interior, no CGI look."
+      },
+      {
+       "id": "B1",
+       "model": "P-Video",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "duration": 8,
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false
+       },
+       "params_short": "8 s · audio",
+       "cost": {
+        "usd": 0.16,
+        "per_s": 0.02
+       },
+       "gen_s": {
+        "exec": 39.2,
+        "wall": 51.6
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/8s-B1.mp4",
+        "poster": "media/broll/8s-B1.jpg",
+        "dur": 8.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Steady; cheapest",
+        "who": "machine"
+       },
+       "note": "Traffic moves ahead, cluster stable. No audio from this model. Owner verdict pending.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/8s-B1.mp4",
+        "poster": "media/broll/8s-B1.jpg",
+        "dur": 8.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-B.jpg",
+         "poster": "media/broll/start-B.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Variant B (owner's pick)"
+        }
+       ],
+       "prompt": "Realistic footage filmed from the rear seat, looking over the driver's right shoulder. The man drives the electric car smoothly along a city street in light evening traffic. The car keeps a steady speed; the street, cars ahead and city lights move past naturally through the windshield. His hands rest on the steering wheel and make one small, natural steering correction; his head turns slightly toward the road ahead. The instrument cluster stays readable the whole time, showing the orange battery icon and the range '87 km'. Camera held steady by a passenger with only a slight natural sway, no cuts. Natural light, real car interior, no CGI look."
+      },
+      {
+       "id": "B2",
+       "model": "Seedance 1.5 Pro",
+       "endpoint": "runpod: seedance-v1-5-pro-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "duration": 8,
+        "resolution": "720p",
+        "aspect_ratio": "9:16",
+        "camera_fixed": false,
+        "generate_audio": true,
+        "seed": 4242
+       },
+       "params_short": "8 s · audio",
+       "cost": {
+        "usd": 0.416,
+        "per_s": 0.052
+       },
+       "gen_s": {
+        "exec": 86.4,
+        "wall": 91.9
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/8s-B2.mp4",
+        "poster": "media/broll/8s-B2.jpg",
+        "dur": 8.0,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Most traffic motion",
+        "who": "machine"
+       },
+       "note": "Cars cut in ahead; driver stays stable. Has audio. Owner verdict pending.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/8s-B2.mp4",
+        "poster": "media/broll/8s-B2.jpg",
+        "dur": 8.0,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-B.jpg",
+         "poster": "media/broll/start-B.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Variant B (owner's pick)"
+        }
+       ],
+       "prompt": "Realistic footage filmed from the rear seat, looking over the driver's right shoulder. The man drives the electric car smoothly along a city street in light evening traffic. The car keeps a steady speed; the street, cars ahead and city lights move past naturally through the windshield. His hands rest on the steering wheel and make one small, natural steering correction; his head turns slightly toward the road ahead. The instrument cluster stays readable the whole time, showing the orange battery icon and the range '87 km'. Camera held steady by a passenger with only a slight natural sway, no cuts. Natural light, real car interior, no CGI look."
+      },
+      {
+       "id": "B3",
+       "model": "Hailuo 02 Std",
+       "endpoint": "runpod: minimax-hailuo-02-std",
+       "params": {
+        "image": "(local file, sent inline)",
+        "duration": 10,
+        "enable_prompt_expansion": false
+       },
+       "params_short": "10 s · silent",
+       "cost": {
+        "usd": 0.383,
+        "per_s": 0.038
+       },
+       "gen_s": {
+        "exec": 130.6,
+        "wall": 142.4
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/8s-B3.mp4",
+        "poster": "media/broll/8s-B3.jpg",
+        "dur": 10.12,
+        "audio": false,
+        "res": "768×1376",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Driver turns to profile",
+        "who": "machine"
+       },
+       "note": "Identity risk in the first second; camera pulls back to show a centre screen. Minimum length 10 s. Owner verdict pending.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/8s-B3.mp4",
+        "poster": "media/broll/8s-B3.jpg",
+        "dur": 10.12,
+        "audio": false,
+        "res": "768×1376",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-B.jpg",
+         "poster": "media/broll/start-B.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Variant B (owner's pick)"
+        }
+       ],
+       "prompt": "Realistic footage filmed from the rear seat, looking over the driver's right shoulder. The man drives the electric car smoothly along a city street in light evening traffic. The car keeps a steady speed; the street, cars ahead and city lights move past naturally through the windshield. His hands rest on the steering wheel and make one small, natural steering correction; his head turns slightly toward the road ahead. The instrument cluster stays readable the whole time, showing the orange battery icon and the range '87 km'. Camera held steady by a passenger with only a slight natural sway, no cuts. Natural light, real car interior, no CGI look."
+      },
+      {
+       "id": "B4",
+       "model": "Wan 2.2 I2V 720p",
+       "endpoint": "runpod: wan-2-2-i2v-720",
+       "params": {
+        "image": "(local file, sent inline)",
+        "negative_prompt": "distorted hands, extra fingers, warped steering wheel, subtitles, text overlays",
+        "size": "720*1280",
+        "num_inference_steps": 30,
+        "guidance": 5,
+        "duration": 8,
+        "flow_shift": 5,
+        "seed": 4242
+       },
+       "params_short": "8 s · silent",
+       "cost": {
+        "usd": 0.48,
+        "per_s": 0.06
+       },
+       "gen_s": {
+        "exec": 221.9,
+        "wall": 233.3
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/8s-B4.mp4",
+        "poster": "media/broll/8s-B4.jpg",
+        "dur": 8.03,
+        "audio": false,
+        "res": "704×1280",
+        "fps": 30.0
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Steady, subtle; slowest",
+        "who": "machine"
+       },
+       "note": "Took 3.7 minutes. Owner verdict pending.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/8s-B4.mp4",
+        "poster": "media/broll/8s-B4.jpg",
+        "dur": 8.03,
+        "audio": false,
+        "res": "704×1280",
+        "fps": 30.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-B.jpg",
+         "poster": "media/broll/start-B.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Variant B (owner's pick)"
+        }
+       ],
+       "prompt": "Realistic footage filmed from the rear seat, looking over the driver's right shoulder. The man drives the electric car smoothly along a city street in light evening traffic. The car keeps a steady speed; the street, cars ahead and city lights move past naturally through the windshield. His hands rest on the steering wheel and make one small, natural steering correction; his head turns slightly toward the road ahead. The instrument cluster stays readable the whole time, showing the orange battery icon and the range '87 km'. Camera held steady by a passenger with only a slight natural sway, no cuts. Natural light, real car interior, no CGI look."
+      },
+      {
+       "id": "B5",
+       "model": "Vidu Q3",
+       "endpoint": "runpod: vidu-q3-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "resolution": "720p",
+        "duration": 8,
+        "movement_amplitude": "auto",
+        "generate_audio": true,
+        "bgm": false,
+        "seed": 4242
+       },
+       "params_short": "8 s · audio",
+       "cost": {
+        "usd": 1.2,
+        "per_s": 0.15
+       },
+       "gen_s": {
+        "exec": 118.0,
+        "wall": 132.3
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/8s-B5.mp4",
+        "poster": "media/broll/8s-B5.jpg",
+        "dur": 8.04,
+        "audio": true,
+        "res": "716×1284",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Cockpit changes mid-shot",
+        "who": "machine"
+       },
+       "note": "Camera moves and the head turns. Owner verdict pending.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/8s-B5.mp4",
+        "poster": "media/broll/8s-B5.jpg",
+        "dur": 8.04,
+        "audio": true,
+        "res": "716×1284",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-B.jpg",
+         "poster": "media/broll/start-B.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "Variant B (owner's pick)"
+        }
+       ],
+       "prompt": "Realistic footage filmed from the rear seat, looking over the driver's right shoulder. The man drives the electric car smoothly along a city street in light evening traffic. The car keeps a steady speed; the street, cars ahead and city lights move past naturally through the windshield. His hands rest on the steering wheel and make one small, natural steering correction; his head turns slightly toward the road ahead. The instrument cluster stays readable the whole time, showing the orange battery icon and the range '87 km'. Camera held steady by a passenger with only a slight natural sway, no cuts. Natural light, real car interior, no CGI look."
+      }
+     ]
+    },
+    {
+     "title": "First round: ~4-second shots from the original hook image",
+     "rows": [
+      {
+       "id": "S0",
+       "model": "Veo 3.1 Fast (baseline)",
+       "endpoint": "runpod: google-veo3-1-fast-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "aspect_ratio": "9:16",
+        "duration": 4,
+        "resolution": "720p",
+        "generate_audio": true,
+        "negative_prompt": "music, speech, subtitles, text overlays, distorted hands, extra fingers",
+        "seed": 4242
+       },
+       "params_short": "4 s · audio",
+       "cost": {
+        "usd": 0.6,
+        "per_s": 0.15
+       },
+       "gen_s": {
+        "exec": 54.6,
+        "wall": 71.9
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/4s-S0.mp4",
+        "poster": "media/broll/4s-S0.jpg",
+        "dur": 4.01,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Stable; \"87 km\" holds",
+        "who": "machine"
+       },
+       "note": "The ad's hook shot; owner found the image unreal (car ceiling).",
+       "result": {
+        "type": "video",
+        "src": "media/broll/4s-S0.mp4",
+        "poster": "media/broll/4s-S0.jpg",
+        "dur": 4.01,
+        "audio": true,
+        "res": "720×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-hook.jpg",
+         "poster": "media/broll/start-hook.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "First driving image (used in the ad)",
+         "prompt": "Vertical 9:16 realistic photo from the driver's seat of a modern electric car at dusk on a city boulevard: the man from the reference image is driving, seen from behind his right shoulder, only his hands on the steering wheel and the side of his face slightly visible; sharp focus on the digital instrument cluster that shows a battery icon in orange and the range reading '87 km', city lights softly blurred through the windshield. Moody, cinematic, warm street-light glow. No brand logos, no other text."
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic."
+      },
+      {
+       "id": "S1",
+       "model": "P-Video",
+       "endpoint": "runpod: p-video",
+       "params": {
+        "image": "(local file, sent inline)",
+        "duration": 4,
+        "resolution": "720p",
+        "fps": 24,
+        "seed": 4242,
+        "prompt_upsampling": false
+       },
+       "params_short": "4 s · audio",
+       "cost": {
+        "usd": 0.08,
+        "per_s": 0.02
+       },
+       "gen_s": {
+        "exec": 15.5,
+        "wall": 52.5
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/4s-S1.mp4",
+        "poster": "media/broll/4s-S1.jpg",
+        "dur": 4.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Stable, little motion; cheapest",
+        "who": "machine"
+       },
+       "note": "Shortest length each model allows near 4 s.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/4s-S1.mp4",
+        "poster": "media/broll/4s-S1.jpg",
+        "dur": 4.04,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-hook.jpg",
+         "poster": "media/broll/start-hook.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "First driving image (used in the ad)",
+         "prompt": "Vertical 9:16 realistic photo from the driver's seat of a modern electric car at dusk on a city boulevard: the man from the reference image is driving, seen from behind his right shoulder, only his hands on the steering wheel and the side of his face slightly visible; sharp focus on the digital instrument cluster that shows a battery icon in orange and the range reading '87 km', city lights softly blurred through the windshield. Moody, cinematic, warm street-light glow. No brand logos, no other text."
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic."
+      },
+      {
+       "id": "S2",
+       "model": "Seedance 1.5 Pro",
+       "endpoint": "runpod: seedance-v1-5-pro-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "duration": 5,
+        "resolution": "720p",
+        "aspect_ratio": "9:16",
+        "camera_fixed": false,
+        "generate_audio": true,
+        "seed": 4242
+       },
+       "params_short": "5 s · audio",
+       "cost": {
+        "usd": 0.26,
+        "per_s": 0.052
+       },
+       "gen_s": {
+        "exec": 81.6,
+        "wall": 92.3
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/4s-S2.mp4",
+        "poster": "media/broll/4s-S2.jpg",
+        "dur": 5.17,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "good",
+        "text": "Most lively traffic; has audio",
+        "who": "machine"
+       },
+       "note": "Shortest length each model allows near 4 s.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/4s-S2.mp4",
+        "poster": "media/broll/4s-S2.jpg",
+        "dur": 5.17,
+        "audio": true,
+        "res": "704×1280",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-hook.jpg",
+         "poster": "media/broll/start-hook.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "First driving image (used in the ad)",
+         "prompt": "Vertical 9:16 realistic photo from the driver's seat of a modern electric car at dusk on a city boulevard: the man from the reference image is driving, seen from behind his right shoulder, only his hands on the steering wheel and the side of his face slightly visible; sharp focus on the digital instrument cluster that shows a battery icon in orange and the range reading '87 km', city lights softly blurred through the windshield. Moody, cinematic, warm street-light glow. No brand logos, no other text."
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic."
+      },
+      {
+       "id": "S3",
+       "model": "Hailuo 02 Std",
+       "endpoint": "runpod: minimax-hailuo-02-std",
+       "params": {
+        "image": "(local file, sent inline)",
+        "duration": 6,
+        "enable_prompt_expansion": false
+       },
+       "params_short": "6 s · silent",
+       "cost": {
+        "usd": 0.2298,
+        "per_s": 0.038
+       },
+       "gen_s": {
+        "exec": 85.0,
+        "wall": 122.9
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/4s-S3.mp4",
+        "poster": "media/broll/4s-S3.jpg",
+        "dur": 5.88,
+        "audio": false,
+        "res": "768×1376",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Cluster digits drift",
+        "who": "machine"
+       },
+       "note": "Shortest length each model allows near 4 s.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/4s-S3.mp4",
+        "poster": "media/broll/4s-S3.jpg",
+        "dur": 5.88,
+        "audio": false,
+        "res": "768×1376",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-hook.jpg",
+         "poster": "media/broll/start-hook.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "First driving image (used in the ad)",
+         "prompt": "Vertical 9:16 realistic photo from the driver's seat of a modern electric car at dusk on a city boulevard: the man from the reference image is driving, seen from behind his right shoulder, only his hands on the steering wheel and the side of his face slightly visible; sharp focus on the digital instrument cluster that shows a battery icon in orange and the range reading '87 km', city lights softly blurred through the windshield. Moody, cinematic, warm street-light glow. No brand logos, no other text."
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic."
+      },
+      {
+       "id": "S4",
+       "model": "Wan 2.2 I2V 720p",
+       "endpoint": "runpod: wan-2-2-i2v-720",
+       "params": {
+        "image": "(local file, sent inline)",
+        "negative_prompt": "distorted hands, extra fingers, text overlays, subtitles, logos",
+        "size": "720*1280",
+        "num_inference_steps": 30,
+        "guidance": 5,
+        "duration": 5,
+        "flow_shift": 5,
+        "seed": 4242
+       },
+       "params_short": "5 s · silent",
+       "cost": {
+        "usd": 0.3,
+        "per_s": 0.06
+       },
+       "gen_s": {
+        "exec": 114.6,
+        "wall": 132.5
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/4s-S4.mp4",
+        "poster": "media/broll/4s-S4.jpg",
+        "dur": 5.37,
+        "audio": false,
+        "res": "704×1280",
+        "fps": 30.0
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Subtle, stable",
+        "who": "machine"
+       },
+       "note": "Shortest length each model allows near 4 s.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/4s-S4.mp4",
+        "poster": "media/broll/4s-S4.jpg",
+        "dur": 5.37,
+        "audio": false,
+        "res": "704×1280",
+        "fps": 30.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-hook.jpg",
+         "poster": "media/broll/start-hook.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "First driving image (used in the ad)",
+         "prompt": "Vertical 9:16 realistic photo from the driver's seat of a modern electric car at dusk on a city boulevard: the man from the reference image is driving, seen from behind his right shoulder, only his hands on the steering wheel and the side of his face slightly visible; sharp focus on the digital instrument cluster that shows a battery icon in orange and the range reading '87 km', city lights softly blurred through the windshield. Moody, cinematic, warm street-light glow. No brand logos, no other text."
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic."
+      },
+      {
+       "id": "S5",
+       "model": "Vidu Q3",
+       "endpoint": "runpod: vidu-q3-i2v",
+       "params": {
+        "image": "(local file, sent inline)",
+        "resolution": "720p",
+        "duration": 4,
+        "movement_amplitude": "small",
+        "generate_audio": true,
+        "bgm": false,
+        "seed": 4242
+       },
+       "params_short": "4 s · audio",
+       "cost": {
+        "usd": 0.6,
+        "per_s": 0.15
+       },
+       "gen_s": {
+        "exec": 61.1,
+        "wall": 72.4
+       },
+       "out": {
+        "type": "video",
+        "src": "media/broll/4s-S5.mp4",
+        "poster": "media/broll/4s-S5.jpg",
+        "dur": 4.04,
+        "audio": true,
+        "res": "716×1284",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "warn",
+        "text": "Steering wheel changes shape",
+        "who": "machine"
+       },
+       "note": "Shortest length each model allows near 4 s.",
+       "result": {
+        "type": "video",
+        "src": "media/broll/4s-S5.mp4",
+        "poster": "media/broll/4s-S5.jpg",
+        "dur": 4.04,
+        "audio": true,
+        "res": "716×1284",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/broll/start-hook.jpg",
+         "poster": "media/broll/start-hook.jpg",
+         "res": "768×1376",
+         "label": "Start image",
+         "caption": "First driving image (used in the ad)",
+         "prompt": "Vertical 9:16 realistic photo from the driver's seat of a modern electric car at dusk on a city boulevard: the man from the reference image is driving, seen from behind his right shoulder, only his hands on the steering wheel and the side of his face slightly visible; sharp focus on the digital instrument cluster that shows a battery icon in orange and the range reading '87 km', city lights softly blurred through the windshield. Moody, cinematic, warm street-light glow. No brand logos, no other text."
+        }
+       ],
+       "prompt": "Vertical shot inside an electric car at dusk. The man drives slowly through city traffic; the camera stays fixed on the digital instrument cluster, where the orange battery icon gently blinks and the range reading stays '87 km'. Subtle real car motion, passing street lights sweep across the dashboard and his hands on the wheel. Cinematic, moody, realistic."
+      }
+     ]
+    }
+   ],
+   "slug": "broll-shootout"
+  },
+  {
+   "title": "Scene recreation and video editing",
+   "subtitle": "Two capabilities beyond image-to-video: recreating a scene from a reference video with our characters (Kling O1), and editing an existing clip (P-Video-Edit).",
+   "date": "2026-12-07",
+   "kind": "video",
+   "summary": [
+    [
+     "Outputs",
+     "2"
+    ],
+    [
+     "Spend",
+     "$1.75"
+    ],
+    [
+     "Self-hosted",
+     "deferred (needs ≥80 GB GPU)"
+    ]
+   ],
+   "intro": "Open <b>Ref</b> on each row to see every input the model received, including the reference or source video. Compare an output with its input to judge how much changed.",
+   "sections": [
+    {
+     "title": "Reference and edit models",
+     "rows": [
+      {
+       "id": "K1",
+       "model": "Kling O1 R2V (reference to video)",
+       "endpoint": "runpod: kling-video-o1-r2v",
+       "params": {
+        "images": "3 image(s)",
+        "aspect_ratio": "9:16",
+        "duration": 5,
+        "negative_prompt": "distorted hands, extra fingers, text overlays, subtitles, logos",
+        "seed": 4242,
+        "video": "(earlier output, sent by URL)"
+       },
+       "params_short": "3 images + 1 video · 5 s",
+       "cost": {
+        "usd": 1.25,
+        "note": "Docs say $0.112/s ($0.56); billing appears to include the reference video's length."
+       },
+       "gen_s": {
+        "exec": 382.1,
+        "wall": 384.4
+       },
+       "out": {
+        "type": "video",
+        "src": "media/refs/K1.mp4",
+        "poster": "media/refs/K1.jpg",
+        "dur": 5.04,
+        "audio": false,
+        "res": "1080×1920",
+        "fps": 24.0
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Replays the reference action",
+        "who": "machine"
+       },
+       "note": "Re-creates the reference clip's action (crouch, cable, tablet) with the referenced person. Face close to the actor, not exact. 1080×1920, silent. The <code>video</code> field is required although the docs call it optional.",
+       "result": {
+        "type": "video",
+        "src": "media/refs/K1.mp4",
+        "poster": "media/refs/K1.jpg",
+        "dur": 5.04,
+        "audio": false,
+        "res": "1080×1920",
+        "fps": 24.0
+       },
+       "refs": [
+        {
+         "type": "image",
+         "src": "media/refs/actor.jpg",
+         "poster": "media/refs/actor.jpg",
+         "res": "768×1344",
+         "label": "Image 1",
+         "caption": "Actor close-up"
+        },
+        {
+         "type": "image",
+         "src": "media/refs/inspect.jpg",
+         "poster": "media/refs/inspect.jpg",
+         "res": "768×1376",
+         "label": "Image 2",
+         "caption": "Inspection scene"
+        },
+        {
+         "type": "image",
+         "src": "media/refs/twoshot.jpg",
+         "poster": "media/refs/twoshot.jpg",
+         "res": "768×1376",
+         "label": "Image 3",
+         "caption": "Two-shot"
+        },
+        {
+         "type": "video",
+         "src": "media/refs/K1-ref-video.mp4",
+         "poster": "media/refs/K1-ref-video.jpg",
+         "dur": 16.04,
+         "audio": true,
+         "res": "704×1280",
+         "fps": 24.0,
+         "label": "Reference video",
+         "caption": "Scene test A2, part 1 (P-Video)"
+        }
+       ],
+       "prompt": "Vertical 9:16, realistic commercial footage in the bright electric-vehicle service workshop from the reference images. The technician from the reference images (same face, short dark hair, stubble, navy polo shirt) walks up to the white electric car, opens the charging flap, plugs in the diagnostic cable, and glances confidently at the camera. Smooth handheld camera, soft daylight."
+      },
+      {
+       "id": "E1",
+       "model": "P-Video-Edit (video to video)",
+       "endpoint": "runpod: p-video-edit",
+       "params": {
+        "video": "(earlier output, sent by URL)",
+        "prompt_upsampling": false,
+        "save_audio": false,
+        "seed": 4242
+       },
+       "params_short": "shirt swap · 11 s",
+       "cost": {
+        "usd": 0.4968,
+        "per_s": 0.045
+       },
+       "gen_s": {
+        "exec": 204.2,
+        "wall": 212.6
+       },
+       "out": {
+        "type": "video",
+        "src": "media/refs/E1.mp4",
+        "poster": "media/refs/E1.jpg",
+        "dur": 10.6,
+        "audio": true,
+        "res": "464×848",
+        "fps": 25.0
+       },
+       "verdict": {
+        "kind": "usable",
+        "text": "Shirt changes; chest text garbled",
+        "who": "machine"
+       },
+       "note": "Navy polo → green polo with \"EV SERVIS\" embroidery. Lip motion preserved; output drops to 464×848. The original voice was muxed back on. A data-URI video gives 400; a URL works.",
+       "result": {
+        "type": "video",
+        "src": "media/refs/E1.mp4",
+        "poster": "media/refs/E1.jpg",
+        "dur": 10.6,
+        "audio": true,
+        "res": "464×848",
+        "fps": 25.0
+       },
+       "refs": [
+        {
+         "type": "video",
+         "src": "media/refs/E1-input.mp4",
+         "poster": "media/refs/E1-input.jpg",
+         "dur": 11.04,
+         "audio": true,
+         "res": "704×1280",
+         "fps": 24.0,
+         "label": "Input video",
+         "caption": "Technician shot from the full ad (P-Video, 11 s)"
+        }
+       ],
+       "prompt": "Change only his shirt: replace the plain navy polo with a bright green work polo shirt that has small white embroidered text 'EV SERVIS' on the left chest. Keep his face, lip movements, gestures, the background, lighting and camera exactly the same."
+      }
+     ]
+    }
+   ],
+   "slug": "references-and-edit"
+  }
+ ]
+}

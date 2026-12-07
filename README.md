@@ -26,6 +26,10 @@ Both purposes share one schema, one prompt set, one methodology.
 
 The [Predator media campaign](https://benchmarks.weeyuga.com/benchmarks/predator-media-20261021.html) now retains 153 generated files and 160 attempt records, including poor outputs and no-output failures. Read the [findings article](https://benchmarks.weeyuga.com/findings/images-video-music-on-6gb.html). The full media evidence lives in `runs/3cc53336-2555-5e90-99c3-7b94dcb40acc/`; its per-group records also follow the existing `runs/<id>/` layout. These records use a media-generation schema rather than invented token-throughput metrics. Measurements and prose follow the archive data license; generated media and upstream model material are excluded from a blanket license grant and retain the applicable terms linked in the campaign README and dataset.
 
+## December 2026: Serbian voice, talking heads and B-roll for an ad
+
+Seven browsable reports from one day of tests on RunPod public endpoints and ElevenLabs, building a 26-second Serbian ad: TTS voices, live TTS latency, five talking-head pipelines, P-Video scene tests, the finished ad, a six-model B-roll shootout, and Kling O1 / P-Video-Edit. Open `runs/fab25252-d98b-4d4b-b7a2-207bb2835521/index.html` locally; it needs no server. Each report has a compact table (model, parameters, cost, generation time) with an in-place viewer for result, references and prompt, and closes with a findings article. Generated media keep their model terms, as for the October campaign.
+
 ## Quick start — for friends contributing a benchmark
 
 ```bash
