@@ -1,5 +1,7 @@
 # weeyuga-benchmarks-public
 
+[![Support me](https://img.shields.io/badge/Support%20me-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/slobodanmargetic988)
+
 > **Status: PUBLIC** — anonymous-readable since 2026-05-06. Pre-launch
 > security audit signed off (G2 P0-1 through P0-4 cleared on the live
 > site at SHA `0ba4451`). Welcome — see `CLAUDE.md` / `AGENTS.md` if
