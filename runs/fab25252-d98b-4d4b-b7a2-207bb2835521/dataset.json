@@ -2560,11 +2560,11 @@
      "$5.84 (+ Veo baseline from the ad)"
     ],
     [
-     "Cheapest/s",
-     "P-Video $0.02"
+     "Winner",
+     "P-Video ($0.02/s)"
     ]
    ],
-   "intro": "Each video row shows the price per second of output in the Cost column. <b>Gen</b> is model execution time. Tick rows and press <b>Compare</b> to play them side by side with labels. Verdicts on video rows are first-look notes from frame sheets; the owner has not ranked them yet, so judge for yourself.",
+   "intro": "Each video row shows the price per second of output in the Cost column. <b>Gen</b> is model execution time. Tick rows and press <b>Compare</b> to play them side by side with labels. In the 8-second section, rows marked <b>owner</b> carry the owner's verdict; the others are first-look notes from frame sheets. The owner picked P-Video; play the set yourself and see if you agree.",
    "sections": [
     {
      "title": "Start-image variants (pick one before generating video)",
@@ -2822,11 +2822,11 @@
         "fps": 24.0
        },
        "verdict": {
-        "kind": "good",
-        "text": "Steady; natural steering",
-        "who": "machine"
+        "kind": "usable",
+        "text": "Looks good; 7.5× P-Video's price",
+        "who": "owner"
        },
-       "note": "Cluster stays stable. Owner verdict pending.",
+       "note": "Steady, natural steering, cluster stable.",
        "result": {
         "type": "video",
         "src": "media/broll/8s-B0.mp4",
@@ -2880,10 +2880,10 @@
        },
        "verdict": {
         "kind": "good",
-        "text": "Steady; cheapest",
-        "who": "machine"
+        "text": "Winner: most realistic",
+        "who": "owner"
        },
-       "note": "Traffic moves ahead, cluster stable. No audio from this model. Owner verdict pending.",
+       "note": "Slight camera shake and a single car passing feel like real driving. Cheapest by far. P-Video adds its own ambience and music when given no audio; replace or duck it under the voiceover.",
        "result": {
         "type": "video",
         "src": "media/broll/8s-B1.mp4",
@@ -2937,11 +2937,11 @@
         "fps": 24.0
        },
        "verdict": {
-        "kind": "good",
-        "text": "Most traffic motion",
-        "who": "machine"
+        "kind": "warn",
+        "text": "Traffic too busy to believe",
+        "who": "owner"
        },
-       "note": "Cars cut in ahead; driver stays stable. Has audio. Owner verdict pending.",
+       "note": "Three cars pass in 8 s, so our car looks unusually slow or the next lane far too fast. Lively, but less believable.",
        "result": {
         "type": "video",
         "src": "media/broll/8s-B2.mp4",
@@ -2995,7 +2995,7 @@
         "text": "Driver turns to profile",
         "who": "machine"
        },
-       "note": "Identity risk in the first second; camera pulls back to show a centre screen. Minimum length 10 s. Owner verdict pending.",
+       "note": "Identity risk in the first second; camera pulls back to show a centre screen. Minimum length 10 s. Owner: \"all of them look good\"; P-Video picked on realism and price.",
        "result": {
         "type": "video",
         "src": "media/broll/8s-B3.mp4",
@@ -3054,7 +3054,7 @@
         "text": "Steady, subtle; slowest",
         "who": "machine"
        },
-       "note": "Took 3.7 minutes. Owner verdict pending.",
+       "note": "Took 3.7 minutes. Owner: \"all of them look good\"; P-Video picked on realism and price.",
        "result": {
         "type": "video",
         "src": "media/broll/8s-B4.mp4",
@@ -3112,7 +3112,7 @@
         "text": "Cockpit changes mid-shot",
         "who": "machine"
        },
-       "note": "Camera moves and the head turns. Owner verdict pending.",
+       "note": "Camera moves and the head turns. Owner: \"all of them look good\"; P-Video picked on realism and price.",
        "result": {
         "type": "video",
         "src": "media/broll/8s-B5.mp4",
@@ -3230,7 +3230,7 @@
        },
        "verdict": {
         "kind": "good",
-        "text": "Stable, little motion; cheapest",
+        "text": "Stable, little motion; cheapest; own sound",
         "who": "machine"
        },
        "note": "Shortest length each model allows near 4 s.",
