@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-hosted video models on an H200 vs P-Video · Weeyuga benchmarks</title>
+<meta name="description" content="MiniMax H3, LTX-2.5 and LongCat-Video-Avatar on a rented H200, against the $0.02/s P-Video API on the same scenarios, start images, prompts and Serbian voices.">
+<link rel="stylesheet" href="assets/report.css">
+</head>
+<body>
+<main id="main">
+<div class="mrep" id="app"><div class="wrap">
+<p class="crumb"><a href="index.html">← All reports</a> · 2026-12-07/08</p>
+<h1>Self-hosted video models on an H200 vs P-Video</h1>
+<p class="sub">MiniMax H3, LTX-2.5 and LongCat-Video-Avatar on a rented H200, against the $0.02/s P-Video API on the same scenarios, start images, prompts and Serbian voices.</p>
+<div class="stats"><div class="stat"><span>Clips</span><b>45</b></div><div class="stat"><span>H200 pod</span><b>$13.37 (2 h 31 min)</b></div><div class="stat"><span>P-Video baselines</span><b>$2.68</b></div><div class="stat"><span>Start images</span><b>$0.83</b></div><div class="stat"><span>Owner</span><b>H3 best of the pod; LTX and LongCat rejected</b></div></div>
+<p class="intro">One section per scenario. Every row in a section used the same start image, prompt and voice. Tick the rows and press <b>Compare</b> to play P-Video next to the pod models. Pod rows show the H200 time for that job converted to dollars, so prices are comparable per clip and per second. <b>Gen</b> is P-Video's execution time and the pod job's wall clock. Verdicts on pod rows are the owner's verdict on the model; per-clip verdicts will be added after the owner's review.</p>
+<div id="report-tables"><noscript><p>The results table needs JavaScript. The same data is in <code>data/pod-vs-pvideo.js</code> and <code>dataset.json</code>.</p></noscript></div>
+<article>
+<h2>Cost and speed per model</h2>
+<table class="costtbl"><thead><tr><th>Model</th><th>Clips</th><th>$ per video second</th><th>Time per clip</th><th>Sum of clip costs</th><th>Owner</th></tr></thead><tbody><tr><td>P-Video (API)</td><td>19</td><td>$0.006–0.020</td><td>21–184 s</td><td>$2.68</td><td>picked on 7 Dec; this set pending</td></tr><tr><td>MiniMax H3 33B</td><td>8</td><td>$0.063–0.115</td><td>221–627 s</td><td>$4.41</td><td>most real; not as good as hoped</td></tr><tr><td>LTX-2.5 22B</td><td>15</td><td>$0.006–0.026</td><td>34–288 s</td><td>$1.86</td><td>rejected</td></tr><tr><td>LongCat-Video-Avatar 1.5</td><td>3</td><td>$0.031–0.158</td><td>401–1082 s</td><td>$3.28</td><td>rejected</td></tr></tbody></table><p class="small">P-Video: billed price and wall time per job, including queue. Pod models: H200 time per job × $5.29/h, without the 40 minutes of downloads and loads, so the real pod price per clip was higher.</p>
+<h2>Findings</h2>
+<ul>
+<li><b>Quality.</b> The owner rejected LTX-2.5 ("completely useless AI slop": broken physics, stretched talking faces, audio out of sync) and LongCat-Video-Avatar ("just as bad as LTX"). MiniMax H3 was the most realistic of the three, "super real" at first sight, but in the end "not as good as I had hoped".</li>
+<li><b>Price.</b> On an H200 at $5.29/h, a model must make one second of video in under <b>13.6 GPU-seconds</b> to match P-Video's $0.02/s. H3 needed 43–78, so even at its fastest (FlashAttention 3) it costs <b>3–4× P-Video per second</b>, and 4–6× with the slower SDPA attention. That is before rejected takes and the 40 minutes of downloads and loads.</li>
+<li><b>Only LTX is cheap enough</b> (5–12 GPU-seconds per video second), and it was rejected on quality. LongCat needed about 21 GPU-seconds per second at 480p.</li>
+<li><b>P-Video is even cheaper with a voice.</b> With an audio track it billed $0.10 per part of up to 16 s, so the talking clips (T1–T6) came to $0.006–0.012 per second instead of $0.02.</li>
+<li><b>Speed.</b> P-Video returned a single clip in 20–70 s, and the chained 50 s post in about 3 minutes. H3 took 3.7–10.5 minutes per clip; LongCat took 18 minutes for the 50 s one-take.</li>
+<li><b>What a pod adds.</b> H3 and LTX can take a last frame (B4), so a before/after shot lands exactly on the clean car; P-Video can only start from the dirty one. LongCat holds one face for 50 s in a single take, where P-Video chains four parts.</li>
+<li><b>H3 setup lessons</b> for a future run: reference audio at 32 kHz; at most 345 frames (14.4 s); text encoder offloaded to CPU so the 62 GB transformer, VAEs and activations fit in 141 GB; FlashAttention 3 needs torch 2.10.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>P-Video stays the default for talking heads and B-roll. None of the self-hosted models justified 3–4× the price per second on this hardware. H3 is the only candidate worth another look, and only for shots P-Video cannot make (first-to-last-frame transitions, native sound), once its talking-head mode (Ref2VA with our voice) has been tested.</p>
+<h2>Limits</h2>
+<p>One seed per scenario. H3 did not reach the talking scenarios T1–T6, B6 or B7; Helios (real-time video) was not run. Pod prices use the secure H200 rate because community stock was empty. LongCat ran at 480p only.</p>
+</article>
+<p class="foot">Data: <code>data/pod-vs-pvideo.js</code> and <code>dataset.json</code> in this folder. Costs are what the provider billed for each job; generation time is the provider's execution time (queue excluded) unless marked wall clock. Previews are re-encoded for the web (at most 960 px tall); the Output column gives the size the model actually delivered. Measurements and prose follow the archive's CC-BY-4.0 data licence. Generated media are excluded from that licence and keep the terms of the models that made them.</p>
+</div></div>
+</main>
+<script src="data/pod-vs-pvideo.js"></script>
+<script src="assets/report.js"></script>
+</body>
+</html>

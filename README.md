@@ -30,7 +30,7 @@ The [Predator media campaign](https://benchmarks.weeyuga.com/benchmarks/predator
 
 ## December 2026: Serbian voice, talking heads and B-roll for an ad
 
-Seven browsable reports from one day of tests on RunPod public endpoints and ElevenLabs, building a 26-second Serbian ad: TTS voices, live TTS latency, five talking-head pipelines, P-Video scene tests, the finished ad, a six-model B-roll shootout, and Kling O1 / P-Video-Edit. Open `runs/fab25252-d98b-4d4b-b7a2-207bb2835521/index.html` locally; it needs no server. Each report has a compact table (model, parameters, cost, generation time) with an in-place viewer for result, references and prompt, and closes with a findings article. Generated media keep their model terms, as for the October campaign.
+Eight browsable reports from two days of tests on RunPod and ElevenLabs, building a 26-second Serbian ad: TTS voices, live TTS latency, five talking-head pipelines, P-Video scene tests, the finished ad, a six-model B-roll shootout, Kling O1 / P-Video-Edit, and self-hosted MiniMax H3, LTX-2.5 and LongCat on an H200 against P-Video. Open `runs/fab25252-d98b-4d4b-b7a2-207bb2835521/index.html` locally; it needs no server. Each report has a compact table (model, parameters, cost, generation time) with an in-place viewer for result, references and prompt, and closes with a findings article. Generated media keep their model terms, as for the October campaign.
 
 ## Quick start — for friends contributing a benchmark
 

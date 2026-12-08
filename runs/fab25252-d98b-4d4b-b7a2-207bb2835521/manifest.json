@@ -1,12 +1,26 @@
 {
   "schema_version": "media-report-1",
   "archive_run_id": "fab25252-d98b-4d4b-b7a2-207bb2835521",
-  "date": "2026-12-07",
-  "source": "RunPod public endpoints and ElevenLabs API; retained job records and media from one test day",
+  "date": "2026-12-07/08",
+  "source": "RunPod public endpoints, ElevenLabs API and one rented RunPod H200 pod; retained job records and media from two test days",
   "entry_page": "index.html",
-  "reports": ["serbian-tts.html", "live-tts-latency.html", "talking-head.html", "scene-tests.html", "full-ad.html", "broll-shootout.html", "references-and-edit.html"],
-  "outputs_shown": 63,
+  "reports": [
+    "serbian-tts.html",
+    "live-tts-latency.html",
+    "talking-head.html",
+    "scene-tests.html",
+    "full-ad.html",
+    "broll-shootout.html",
+    "references-and-edit.html",
+    "pod-vs-pvideo.html"
+  ],
+  "outputs_shown": 125,
   "dataset": "dataset.json",
-  "private_inputs_excluded": ["original client ad video and its OpenAI voice", "API keys", "provider result URLs (expire after 7 days)", "inline request payloads"],
+  "private_inputs_excluded": [
+    "original client ad video and its OpenAI voice",
+    "API keys",
+    "provider result URLs (expire after 7 days)",
+    "inline request payloads"
+  ],
   "generated_media_terms": "Generated media are excluded from the archive's CC-BY-4.0 data licence and keep the terms of the models that made them."
 }

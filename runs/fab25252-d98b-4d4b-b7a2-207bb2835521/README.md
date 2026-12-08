@@ -1,4 +1,4 @@
-# Generative media for a Serbian ad (2026-12-07)
+# Generative media for a Serbian ad (2026-12-07/08)
 
 One day of tests building a 26-second vertical ad in Serbian for a real electric-vehicle service in Belgrade:
 voice, talking heads, two-person scenes, B-roll, scene recreation and editing. Every output is kept, including
@@ -16,6 +16,7 @@ no build step and no network requests beyond the files in this folder.
 | `full-ad.html` | The finished 26 s ad and every shot it was cut from |
 | `broll-shootout.html` | Six image-to-video models on one driving shot, at 8 s and ~4 s, and the start-image variants |
 | `references-and-edit.html` | Kling O1 reference-to-video and P-Video-Edit |
+| `pod-vs-pvideo.html` | MiniMax H3, LTX-2.5 and LongCat-Video-Avatar self-hosted on an H200 against P-Video on 14 scenarios (8 Dec) |
 
 Each report has a compact table: model, key parameters, cost, generation time, output length and size, and a
 verdict that says who made it (the owner by ear and eye, a first look at frame sheets, or a Whisper check).
@@ -36,6 +37,7 @@ labelled. A findings article closes each report.
 - **Cost** is what the provider billed per job (`output.cost` on RunPod). ElevenLabs runs on a subscription,
   so its rows show credits where the API reported them.
 - **Gen** is the provider's execution time, queue excluded. Rows marked "wall clock" were timed by the client.
+- **Pod rows** (`pod-vs-pvideo.html`) show the H200 time of each job × $5.29/h; model downloads and loads are not included.
 - One seed (4242) per model and scene; no repeats unless a row says "take 2". This is a practical
   comparison for one use case, not a leaderboard.
 - Verdicts marked **owner** are the project owner's own judgement (a native Serbian speaker). Others are
