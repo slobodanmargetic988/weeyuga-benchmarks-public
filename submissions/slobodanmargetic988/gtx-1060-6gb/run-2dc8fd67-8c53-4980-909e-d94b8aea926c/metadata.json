@@ -1,0 +1,44 @@
+{
+  "schema_version": "metadata-1.0",
+  "run_id": "2dc8fd67-8c53-4980-909e-d94b8aea926c",
+  "submitter_handle": "slobodanmargetic988",
+  "device_tag": "gtx-1060-6gb",
+  "computed_at_utc": "2026-05-09T07:55:00Z",
+  "computed_by": "agent (Claude Code Sonnet 4.7) — ad-hoc bench, see run.md §Methodology",
+  "cells": [
+    {
+      "cell_id": "predator:llamacpp:gemma-4-26b-a4b-it-iq2_xxs",
+      "phase": "single-call-cold",
+      "n_calls": 1,
+      "n_errors": 0,
+      "duration_ms_p50": 22770,
+      "duration_ms_p95": 22770,
+      "duration_ms_mean": 22770,
+      "tokens_per_sec_p50": 8.78,
+      "tokens_per_sec_p95": 8.78,
+      "tokens_per_sec_mean": 8.78,
+      "tokens_per_sec_max": 8.78,
+      "completion_tokens_total": 200,
+      "format_ok_rate": null,
+      "marker_hit_rate_mean": null,
+      "notes": "wall-clock TPS includes prompt processing. Server-side timings: prompt 13.25 t/s (34 prompt tok / 2566 ms), decode 10.01 t/s (200 gen tok / 19980 ms). VRAM 4012 MiB / 6030 MiB total at peak."
+    },
+    {
+      "cell_id": "predator:llamacpp:gemma-4-26b-a4b-it-q4_k_m",
+      "phase": "single-call-cold",
+      "n_calls": 1,
+      "n_errors": 0,
+      "duration_ms_p50": 24720,
+      "duration_ms_p95": 24720,
+      "duration_ms_mean": 24720,
+      "tokens_per_sec_p50": 8.09,
+      "tokens_per_sec_p95": 8.09,
+      "tokens_per_sec_mean": 8.09,
+      "tokens_per_sec_max": 8.09,
+      "completion_tokens_total": 200,
+      "format_ok_rate": null,
+      "marker_hit_rate_mean": null,
+      "notes": "wall-clock TPS includes prompt processing. Server-side timings: prompt 15.01 t/s (34 prompt tok / 2266 ms), decode 9.03 t/s (200 gen tok / 22156 ms). VRAM 5823 MiB / 6030 MiB total at peak (only 207 MiB free — tight)."
+    }
+  ]
+}

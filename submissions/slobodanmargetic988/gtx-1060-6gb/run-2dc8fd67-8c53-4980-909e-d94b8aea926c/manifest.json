@@ -1,0 +1,31 @@
+{
+  "schema_version": "manifest-1.0",
+  "run_id": "2dc8fd67-8c53-4980-909e-d94b8aea926c",
+  "harness_version": "ad-hoc-moe-cpu-offload-2026-05-09",
+  "submitter_handle": "slobodanmargetic988",
+  "device_tag": "gtx-1060-6gb",
+  "cell_id_prefix": "predator:llamacpp",
+  "target_url": "http://127.0.0.1:11439",
+  "phases_run": ["single-call-cold"],
+  "models_run": [
+    "gemma-4-26B-A4B-it-UD-IQ2_XXS.gguf",
+    "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf"
+  ],
+  "canonical_options": {
+    "temperature": 0.0,
+    "max_tokens": 200,
+    "ctx_size": 4096,
+    "ngl": 99,
+    "override_tensor": "exps=CPU",
+    "threads": 4
+  },
+  "canonical_options_overrides": {
+    "rationale": "Off-canonical run: NOT the public-1 5q/20q suite. Single chat-completions call per model. Goal was to validate MoE-CPU-offload pattern (--override-tensor exps=CPU) on Vulkan llama.cpp / Pascal architecture with a 26B/A4B model that exceeds VRAM in dense form."
+  },
+  "timeout_seconds": 600,
+  "started_at_utc": "2026-05-09T07:35:00Z",
+  "host_hostname_short": "DESKTOP-02M21DO",
+  "platform_system": "Windows",
+  "platform_release": "10",
+  "python_version": "3.10.6"
+}
